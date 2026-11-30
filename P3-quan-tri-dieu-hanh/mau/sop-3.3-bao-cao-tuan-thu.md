@@ -27,6 +27,7 @@ Trạng thái: **KHUNG – chờ chạy thử** (tạo 21/11/2026). Căn cứ n�
 - Tra cứu: CRM `/ctr/contracts?q=<SĐT>` (fetch trong trang) → trang `/sascontracts/<id>` có "Địa điểm ký", "Ngày ký", link file HĐ (có khi là thư mục Drive) → đọc trang 1 bằng Drive `get_file_metadata` (snippet BRIEF); bản scan không có chữ thì mở Drive viewer trên Chrome và phóng to trang 1.
 - Ngày ký: lấy theo HĐ; HĐ để trống ngày → suy từ số HĐ dạng ngày (VD 23092024 → 23/09/2024); số không theo dạng ngày → lấy ngày ký HĐ (HĐ đào tạo/HĐ TVDH) lưu trên CRM. Lệch HĐ–CRM thì ghi note ô G, tô vàng để PC xem.
 - HĐ TVDH ký **trước ngày cơ sở được cấp giấy phép TVDH** (HN 18/03/2024 · ĐN 03/06/2024 · HCM 21/05/2024) → tô đỏ G:H, ghi note để PC xem xét.
+- HV **không phải du học** (cột "Trình độ đào tạo" = 18B / Visa lao động / Chuyển đổi bằng; loại HĐ CRM "visa 18B", "work") → tô tím G:H, note "LOẠI RA" để loại khỏi BC TVDH.
 
 1. Mỗi lần rà soát: đối chiếu quy định mới (thay đổi bộ máy, nghị định thay thế) → trình người dùng danh sách thay đổi → ghi khi được đồng ý.
 2. Mỗi kỳ: checklist số liệu cần lấy → dự thảo báo cáo → người dùng nộp → cập nhật trạng thái, ngày nộp, link trong tab năm.
