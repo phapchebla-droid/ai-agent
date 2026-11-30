@@ -20,6 +20,12 @@ Trạng thái: **KHUNG – chờ chạy thử** (tạo 21/11/2026). Căn cứ n�
 - Mẫu Excel: dữ liệu từ **dòng 20**, xóa dòng mẫu, không sửa dòng tiêu đề/cột; chèn dòng trước dòng "…" khi >8 người, chừa 1 dòng trống trước "…". Ngày là giá trị ngày (hiển thị dd/mm/yyyy); CCCD, mã BHXH để dạng Text. Ngày bắt đầu đóng BHXH là ngày thực tế (không ghi 01/01, 01/07 hàng loạt).
 - Kỹ thuật: máy không có Python → dùng Excel qua PowerShell COM; gán số qua chuỗi (gán số trực tiếp báo lỗi ép kiểu); file .ps1 có tiếng Việt phải lưu UTF-8 **có BOM**. Bảng HĐ HRM: đọc bằng `fetch('/hrm/hrm-working-contract?page=N')` trong trang, đối chiếu tên ngay trong trình duyệt, trả kết quả ngắn (công cụ cắt kết quả ~1.000 ký tự).
 
+**GD-xx Báo cáo hoạt động TVDH – lọc học viên bay theo cơ sở (làm lần đầu 30/11/2026):**
+- Nguồn: Sheet "Danh sách HV bay" (tab `HV bay YYYY`), cột G = Cơ sở BLA, cột H = Ngày ký HĐ TVDH. Mỗi cơ sở (HN/ĐN/HCM) lập 1 báo cáo riêng.
+- Quy tắc phân loại (PC chốt): **HCM** = HĐ TVDH ký với pháp nhân CN HCM (MST 0109832038-004) – mở trang 1 HĐ để kiểm tra, đối chiếu thêm DS do QL cơ sở HCM gửi; **ĐN** = địa chỉ tại Đà Nẵng (không ký HĐ riêng với pháp nhân ĐN); **HN** = còn lại. HĐ soạn nhầm Bên A nhưng đóng dấu CN HCM → tính HCM.
+- Tra cứu: CRM `/ctr/contracts?q=<SĐT>` (fetch trong trang) → trang `/sascontracts/<id>` có "Địa điểm ký", "Ngày ký", link file HĐ (có khi là thư mục Drive) → đọc trang 1 bằng Drive `get_file_metadata` (snippet BRIEF); bản scan không có chữ thì mở Drive viewer trên Chrome và phóng to trang 1.
+- Ngày ký: lấy theo HĐ; HĐ để trống ngày → suy từ số HĐ dạng ngày (VD 23092024 → 23/09/2024); số không theo dạng ngày → lấy ngày ký HĐ (HĐ đào tạo/HĐ TVDH) lưu trên CRM. Lệch HĐ–CRM thì ghi note ô G, tô vàng để PC xem.
+
 1. Mỗi lần rà soát: đối chiếu quy định mới (thay đổi bộ máy, nghị định thay thế) → trình người dùng danh sách thay đổi → ghi khi được đồng ý.
 2. Mỗi kỳ: checklist số liệu cần lấy → dự thảo báo cáo → người dùng nộp → cập nhật trạng thái, ngày nộp, link trong tab năm.
 
