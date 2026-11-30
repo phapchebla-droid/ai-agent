@@ -75,3 +75,11 @@ Người dùng ghi hầu hết công việc tuần/tháng vào Todolist → đâ
 2. Có đặt lịch tự động soạn nháp (VD 9h sáng thứ Bảy, hoặc chiều thứ Sáu) không? Chỉ soạn nháp + nhắc, không tự ghi Sheet.
 3. (Đã chốt 30/11/2026: hạn thứ Ba tuần đầu tháng sau; trình bày tổng quan.)
 4. Các hạng mục cố định trong mục B có giữ đúng như bảng mục 2 không.
+
+## 6. Mẹo thao tác bảng Canva qua Chrome (rút ra 30/11/2026)
+- Nhấp đúp vào ô → `Ctrl+A` → gõ để thay chữ; **`Tab`** để lưu và sang ô kế (thứ tự trái→phải, hết dòng xuống dòng sau). `Tab` ở ô cuối bảng **thêm dòng mới**.
+- **Không dùng `Esc` để thoát ô** – Esc hủy nội dung vừa gõ. Lưu bằng `Tab` hoặc nhấp ra ngoài.
+- Không bấm phím căn lề (`Ctrl+Shift+C/L`) sau `Ctrl+A` – sẽ áp cho **cả bảng**. Muốn căn 1 ô: nhấp đúp ô rồi bấm phím căn lề ngay (không Ctrl+A).
+- Ô trống mặc định chữ thường, căn trái → sau khi gõ cần `Ctrl+B` và căn giữa cho khớp ô bên cạnh.
+- Ô hẹp: viết ngắn để vừa 1–2 dòng; chiều cao dòng không tự giãn hết, chữ dài bị che.
+- Số HĐLĐ & hồ sơ nhân sự: đếm file tạo trong tháng ở Drive `07. HỢP ĐỒNG LAO ĐỘNG` (`createdTime`, bỏ mẫu trống, bản scan trùng, file HĐ kinh tế lưu nhầm) – chính xác hơn Todolist.
