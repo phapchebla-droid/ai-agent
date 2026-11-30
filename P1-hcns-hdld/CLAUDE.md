@@ -11,6 +11,7 @@ Pháp lý lao động và hồ sơ nhân sự: HĐLĐ, HĐDV giảng dạy, ph�
 | 1.1 | Nhân sự mới – HĐLĐ/HĐDV | Form → HRM → HĐ thử việc + Cam kết bảo mật → lưu đúng thư mục phòng ban → báo Todolist | **Tự động 9h00 hằng ngày** (tạm bỏ lượt 14h – người dùng chốt 20/11/2026) (SOP: `mau/sop-1.1-nhan-su-moi.md`) |
 | 1.2 | Tái ký HĐ hết hạn | Lọc HĐ sắp hết hạn (HĐLĐ 30 ngày, thử việc 15 ngày) → TB review trên HRM → ghi Sheet theo dõi → PC điền kết quả → HĐ mới (không CKBM) / chuyển 1.3 nếu không tái ký | **Tự động 9h45 thứ Hai–thứ Bảy** (SOP: `mau/sop-1.2-tai-ky.md`); ủy quyền tự chạy sau khi PC duyệt chạy thử |
 | 1.3 | QĐ nhân sự & báo cáo LĐ | QĐ khen thưởng, kỷ luật, chấm dứt; báo cáo lao động, BHTN | Theo lệnh |
+| 1.4 | Báo cáo công việc Pháp chế | Tuần: mục B trên Sheet BC tuần Phòng HCNS (trước 12h thứ Bảy) · Tháng: phần Pháp chế trên Canva TP HCNS gửi | Theo lệnh – SOP khung, chờ trao đổi (SOP: `mau/sop-1.4-bao-cao-cong-viec.md`) |
 
 ## Ủy quyền tự động – luồng 1.1 (người dùng chốt 19/11/2026)
 Ngoại lệ cho quy tắc 6.1 "Xác nhận trước khi ghi" của `../CLAUDE.md`, **chỉ trong luồng 1.1** và chỉ các thao tác theo `mau/sop-1.1-nhan-su-moi.md`:
