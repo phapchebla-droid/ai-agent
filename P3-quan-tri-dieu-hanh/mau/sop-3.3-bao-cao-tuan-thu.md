@@ -22,7 +22,8 @@ Trạng thái: **KHUNG – chờ chạy thử** (tạo 21/11/2026). Căn cứ n�
 
 **GD-xx Báo cáo hoạt động TVDH – lọc học viên bay theo cơ sở (làm lần đầu 30/11/2026):**
 - Nguồn: Sheet "Danh sách HV bay" (tab `HV bay YYYY`), cột G = Cơ sở BLA, cột H = Ngày ký HĐ TVDH. Mỗi cơ sở (HN/ĐN/HCM) lập 1 báo cáo riêng.
-- Quy tắc phân loại (PC chốt): **HCM** = HĐ TVDH ký với pháp nhân CN HCM (MST 0109832038-004) – mở trang 1 HĐ để kiểm tra, đối chiếu thêm DS do QL cơ sở HCM gửi; **ĐN** = địa chỉ tại Đà Nẵng (không ký HĐ riêng với pháp nhân ĐN); **HN** = còn lại. HĐ soạn nhầm Bên A nhưng đóng dấu CN HCM → tính HCM.
+- Quy tắc phân loại (PC chốt): **HCM** = HĐ TVDH ký với pháp nhân CN HCM (MST 0109832038-004) – mở trang 1 HĐ để kiểm tra, đối chiếu thêm DS do QL cơ sở HCM gửi; **ĐN** = địa chỉ Đà Nẵng hoặc các tỉnh quanh Đà Nẵng (Huế, Quảng Bình, Quảng Ngãi), hoặc địa điểm ký trên CRM là "BLA Đà Nẵng" (không ký HĐ riêng với pháp nhân ĐN); **HN** = còn lại. HĐ soạn nhầm Bên A nhưng đóng dấu CN HCM → tính HCM.
+- **Trước khi chốt, đối chiếu DS đã báo ở kỳ trước của từng cơ sở** (VD BC 6 tháng đầu 2026 của ĐN số 0126/BC-BLADN): HV đã báo ở cơ sở nào thì giữ cơ sở đó để không báo trùng; trường hợp xung đột với pháp nhân HĐ thì ghi note cho PC.
 - Tra cứu: CRM `/ctr/contracts?q=<SĐT>` (fetch trong trang) → trang `/sascontracts/<id>` có "Địa điểm ký", "Ngày ký", link file HĐ (có khi là thư mục Drive) → đọc trang 1 bằng Drive `get_file_metadata` (snippet BRIEF); bản scan không có chữ thì mở Drive viewer trên Chrome và phóng to trang 1.
 - Ngày ký: lấy theo HĐ; HĐ để trống ngày → suy từ số HĐ dạng ngày (VD 23092024 → 23/09/2024); số không theo dạng ngày → lấy ngày ký HĐ (HĐ đào tạo/HĐ TVDH) lưu trên CRM. Lệch HĐ–CRM thì ghi note ô G, tô vàng để PC xem.
 
