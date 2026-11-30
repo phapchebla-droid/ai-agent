@@ -8,7 +8,7 @@
 | Loại | Người nhận | Hạn | Nơi làm | Phần Pháp chế làm |
 |---|---|---|---|---|
 | Tuần | TP HCNS | **Trước 12h trưa thứ Bảy** hằng tuần | Google Sheet "1. Báo cáo kết quả hoạt động tuần_Phòng HCNS" – ID `1OOtrRnT9dmaZdjEsYeYxu0ZWClWlaXIz9_XzVxKhTW4` | Mục **B. BAN PHÁP CHẾ VÀ KIỂM SOÁT NỘI BỘ** + (nếu có) **II. ĐỀ XUẤT/KIẾN NGHỊ** |
-| Tháng | TP HCNS → Ban Lãnh đạo | Chưa chốt (hỏi người dùng) | Canva – mỗi tháng TP HCNS gửi link mới. Mẫu tham khảo T10/2026: https://www.canva.com/design/DAHcEvxtlw4/07bHVPc1fgxMFHpz-xg6RQ/edit | Các trang phần Pháp chế |
+| Tháng | TP HCNS → Ban Lãnh đạo | **Thứ Ba của tuần đầu tiên tháng sau** | Canva – mỗi tháng TP HCNS gửi link mới. Mẫu tham khảo T10/2026: https://www.canva.com/design/DAHcEvxtlw4/07bHVPc1fgxMFHpz-xg6RQ/edit | Các trang phần Pháp chế |
 
 ## 2. Báo cáo tuần – cấu trúc Sheet
 
@@ -54,13 +54,24 @@ Người dùng ghi hầu hết công việc tuần/tháng vào Todolist → đâ
 ## 4. Báo cáo tháng – Canva (chờ trao đổi)
 
 - Mỗi tháng TP HCNS gửi link Canva → người dùng chuyển cho Claude.
+- **Cách trình bày (người dùng chốt 30/11/2026)**: tổng quan – số liệu – thống kê theo mảng; **không** kể chi tiết từng việc, từng trường hợp cá biệt, không nêu tên người.
+- Bố cục bản T11/2026 (`BC P.HCNS T11.2026`, 11 trang) – các trang Pháp chế:
+
+| Trang | Nội dung | Ai làm |
+|---|---|---|
+| 3 | 1. Tổng quan – dòng 9 "Công tác pháp chế" = số VB ban hành 3 tháng | Người dùng cập nhật số |
+| 6 | 4.1 Công tác quản lý – ban hành văn bản (biểu đồ cột 3 tháng) | Người dùng cập nhật số |
+| 7 | 4.2 Công tác pháp chế khác – bảng `STT · Một số công tác nổi bật · Kết quả/Khối lượng` (~7 dòng, kết quả ghi % hoặc số lượng) | Claude soạn |
+| 9 | 6. Todo list tháng này & kế hoạch tháng sau – bảng chung cả phòng; Pháp chế điền Trạng thái + Tỉ lệ cho các dòng pháp chế của tháng này và thêm dòng pháp chế vào kế hoạch tháng sau | Claude soạn, không sửa dòng của HCNS |
+
+- Đọc Canva: kết nối Canva API không có quyền với design của TP → đọc qua **Claude in Chrome** (phiên đăng nhập của người dùng), `get_page_text` sau khi cuộn tới trang cần đọc.
 - Nội dung dự kiến: từ Todolist cả tháng + tổng hợp 4–5 báo cáo tuần trong tháng (mục B) → nhóm theo mảng (HĐ học viên, HĐ kinh tế, HĐLĐ & nhân sự, văn bản điều hành, pháp lý doanh nghiệp/dự án, báo cáo định kỳ), kèm số liệu cả tháng.
 - Cách làm: Claude soạn nội dung chữ cho từng trang Pháp chế (theo bố cục bản tháng trước) → người dùng duyệt → Claude sửa trực tiếp trên Canva (nếu kết nối có quyền) hoặc người dùng dán.
-- ⚠ **30/11/2026: Claude chưa đọc được bản T10** – kết nối Canva báo "Not allowed to access design". Cần: TP/người dùng chia sẻ quyền chỉnh sửa design cho tài khoản Canva đang kết nối với Claude (hoặc tạo bản sao trong tài khoản đó).
+- Sửa trên Canva: chỉ khi người dùng duyệt nội dung; thao tác qua Chrome.
 
 ## 5. Việc cần trao đổi trước khi chạy thử
 
 1. Tab tuần mới: HCNS tạo sẵn hay Claude nhân bản từ tuần trước?
 2. Có đặt lịch tự động soạn nháp (VD 9h sáng thứ Bảy, hoặc chiều thứ Sáu) không? Chỉ soạn nháp + nhắc, không tự ghi Sheet.
-3. Hạn báo cáo tháng và bố cục trang Pháp chế trên Canva (sau khi mở được quyền).
+3. (Đã chốt 30/11/2026: hạn thứ Ba tuần đầu tháng sau; trình bày tổng quan.)
 4. Các hạng mục cố định trong mục B có giữ đúng như bảng mục 2 không.
