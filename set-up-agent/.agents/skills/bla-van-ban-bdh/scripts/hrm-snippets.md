@@ -21,6 +21,8 @@ inp.remove(); JSON.stringify(out)
 ```
 Kiểm tra: `fetch(url,{method:'HEAD',credentials:'omit'})` → 200, `application/pdf`.
 
+**Kiểm tra dung lượng TRƯỚC khi tải** (`ls -la`; người dùng chốt 01/12/2026). Ô đính kèm trên form HRM giới hạn 2 MB; đường tải CKEditor ở bước (b) vẫn nhận file lớn hơn (đã nhận 2,4 MB). Chọn cách nhanh, ít token nhất: ≤ 500 KB → tải thẳng; lớn hơn → cắt nhỏ như dưới (làm trên máy, không gửi file ra ngoài). Không dùng trang nén PDF trên mạng cho văn bản nội bộ có mức giá/nhân sự (dữ liệu mật) – nếu cần nén thì hỏi người dùng hoặc nhờ họ xuất lại scan chất lượng thấp hơn.
+
 **File lớn (> ~500 KB) làm Chrome rớt kết nối khi `file_upload`** (gặp 01/12/2026 với scan 2,4 MB): `split -b 250k -d <pdf> parts/q` → gán `inp.onchange=()=>{for(const f of inp.files) window.__parts.push(f); inp.value=""}` → `file_upload` từng phần, MỖI LẦN MỘT LỆNH (không gộp browser_batch) → `new File([new Blob(window.__parts)],"<tên>.pdf",{type:"application/pdf"})` → kiểm tra kích thước khớp, đầu `%PDF-`, cuối `%%EOF` → gửi như bước (b) → xóa thư mục parts.
 
 ## 2. Điền form tạo bài (`/hrm-new-create`)
