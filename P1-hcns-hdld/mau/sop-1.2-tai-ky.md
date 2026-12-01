@@ -29,7 +29,7 @@ Chạy sau lượt 1.1 (9h00, thực tế ~9h14 do trễ ngẫu nhiên) để kh
 | A. Kiểm tra nhanh | Mở 1 trang lọc `expires_in=30`, so Số HĐ với cột J của Sheet. Không có HĐ mới vượt ngưỡng → chuyển bước C | 1 lần tải trang |
 | B. Xử lý HĐ mới | Chỉ khi bước A thấy HĐ mới: mục 1.1–1.4, 2, 3, 4 | theo số người |
 | C. Quét kết quả | Đọc cột T của Sheet (dòng trạng thái 1, 2) → mục 5 | 1 lần đọc Sheet |
-| D. Lưới an toàn (chỉ thứ Hai) | Lọc `expires_in=60` báo trước trong Todolist các HĐ sắp vào ngưỡng tuần tới; lọc trạng thái `Hết hạn` + nhân sự còn đang làm (HĐ đã hết hạn mà chưa có HĐ mới) → cảnh báo Todolist | 2 lần tải trang |
+| D. Lưới an toàn (chỉ thứ Hai) | Lọc `expires_in=60` báo trước trong Todolist các HĐ sắp vào ngưỡng tuần tới; lọc trạng thái `Hết hạn` + nhân sự còn đang làm (HĐ đã hết hạn mà chưa có HĐ mới) → cảnh báo Todolist **chỉ những trường hợp chưa từng báo** (đã báo ở thứ Hai trước → bỏ qua) | 2 lần tải trang |
 
 Không có gì mới → chỉ ghi 1 dòng nhật ký. Người dùng cũng có thể ra lệnh "quét 1.2" bất kỳ lúc nào (VD sau khi điền xong kết quả review).
 
@@ -132,6 +132,8 @@ Thêm 1 dòng/nhân sự vào tab `Theo dõi tái ký (AI)`, điền cột A–S
 Todolist: `[1.2] Đã gửi TB review [sau thử việc | tái ký] – [Họ tên] – [Phòng] – hạn nộp [dd/mm/yyyy] – [link tin HRM]`.
 
 > **Quy tắc báo Todolist (người dùng chốt 20/11/2026):** mỗi việc làm xong (gửi TB review, tạo HĐ mới, soạn TB chấm dứt, đánh dấu quá hạn, cảnh báo lưới an toàn) đều thêm 1 dòng Todolist (tab `T11/2026` (sheetId `1882124751` – tên tab có thể đổi, tìm theo sheetId), cách tìm dòng trống như SOP 1.1) với Trạng thái = `AI đã làm - chờ kiểm tra` để PC kiểm tra. Lượt không có gì mới thì không ghi Todolist, chỉ ghi nhật ký.
+>
+> **Chỉ báo 1 lần (người dùng chốt 01/12/2026):** việc/cảnh báo nào đã ghi Todolist rồi thì các lượt sau **không ghi lại** (kể cả sang ngày khác, kể cả lưới an toàn thứ Hai tuần sau) – PC nhận 1 lần là đã biết. Trước khi ghi, đối chiếu nhật ký `../nhat-ky/1.2-theo-doi.md` (bảng "Lượt chạy") và Todolist: cùng nhân sự + cùng nội dung đã báo → bỏ qua, chỉ ghi nhật ký "đã báo ngày …". Chỉ ghi dòng mới khi có **thay đổi thật** (VD: PC đã điền kết quả, có HĐ mới vào ngưỡng, trạng thái chuyển bước).
 
 | Cột | Ai điền | Nội dung |
 |---|---|---|
@@ -192,7 +194,7 @@ Todolist: `[1.2] Đã gửi TB review [sau thử việc | tái ký] – [Họ t�
 6. PC kiểm tra xong tự chuyển Z = `5. Hoàn tất`.
 
 ## 6c. Tái ký HĐ dịch vụ giảng dạy (HĐDV) – người dùng chốt 20/11/2026
-**Thời hạn không theo quy tắc nào – lấy đúng quyết định review PC nhập ở cột X.** X trống → **không làm HĐ**, Z giữ `1`, ghi Todolist "PC điền thời hạn HĐDV mới cho [Họ tên]" (mỗi người nhắc 1 lần/ngày, không nhắc lặp nếu đã ghi hôm đó).
+**Thời hạn không theo quy tắc nào – lấy đúng quyết định review PC nhập ở cột X.** X trống → **không làm HĐ**, Z giữ `1`, ghi Todolist "PC điền thời hạn HĐDV mới cho [Họ tên]" (mỗi người chỉ nhắc 1 lần duy nhất – không nhắc lại các ngày sau, người dùng chốt 01/12/2026; trước đây: không nhắc lặp nếu đã ghi hôm đó).
 
 | Bước | Cách làm |
 |---|---|

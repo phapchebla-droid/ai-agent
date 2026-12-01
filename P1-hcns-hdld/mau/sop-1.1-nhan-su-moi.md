@@ -104,6 +104,7 @@ Thư mục phòng ban (con của `01. Bản soạn thảo`):
 1. **Kiểm tra pháp lý**: lương thử việc phải ≥ 85% lương chính thức (Điều 26 BLLĐ 2019); thưởng hiệu quả < 0; thiếu/không đọc được dữ liệu → vẫn làm, nhưng ghi **cảnh báo** vào Todolist.
 2. Ghi Todolist (tab sheetId `1882124751`, dòng trống đầu tiên sau dòng cuối có dữ liệu ở cột B–E – đọc lại ngay trước khi ghi vì session 1.2 cũng ghi vào tab này): Ngày = hôm nay · Mô tả = `[1.1] HĐTV + CKBM – [Họ tên] – [Phòng] – Mã NV [..] – [link thư mục] – Cần HCNS điền: số CCCD, STK ngân hàng` (+ cảnh báo nếu có) · Trạng thái = `AI đã làm - chờ kiểm tra`.
 3. Cập nhật `../nhat-ky/1.1-theo-doi.md` và nhật ký ngày `../nhat-ky/YYYY-MM-DD.md`.
+4. **Chỉ báo 1 lần** (người dùng chốt 01/12/2026): việc/cảnh báo đã ghi Todolist (CHỜ HRM, lỗi, lệch dữ liệu…) thì các lượt sau không ghi lại; chỉ ghi dòng mới khi có thay đổi thật (VD đã bổ sung HRM xong).
 
 ## 6. Trường hợp NLĐ chưa đăng ký tài khoản HRM
 1. Bỏ qua bước HRM, ghi trạng thái `CHỜ HRM` trong file theo dõi.
