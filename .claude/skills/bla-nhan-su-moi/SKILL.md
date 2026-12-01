@@ -37,7 +37,8 @@ Không cần hỏi từng lần, **chỉ trong phạm vi SOP**: thêm/cập nh�
 
 ## 4. Các bước
 
-1. **Phát hiện**: dòng Form sau mốc, chưa có trong file theo dõi, không phải TEST; cộng các dòng `CHỜ HRM`/`CHỜ HCNS` để thử lại. Không có gì → ghi 1 dòng nhật ký ngày, dừng.
+1. **Phát hiện**: dòng Form sau mốc, chưa có trong file theo dõi, không phải TEST; cộng các dòng `CHỜ HRM`/`CHỜ HCNS` để thử lại. Không có gì → **không ghi nhật ký ngày, không ghi Todolist**, chỉ sửa đè dòng `Lần quét gần nhất` trong file theo dõi, báo cáo 1 câu "Không có nhân sự mới." rồi dừng.
+   - **Báo một lần** (người dùng chốt 01/12/2026): mỗi việc/cảnh báo/phát hiện (dòng TEST, ô trống trong Sheet, cảnh báo lương, tên lệch, thiếu quyền, dòng CHỜ HRM…) chỉ báo 1 lần; đối chiếu mục `Đã báo` trong file theo dõi trước khi ghi, đã có thì bỏ qua. Lần thử lại dòng CHỜ HRM về sau **im lặng**, chỉ báo khi có thay đổi (đã đăng ký/xử lý xong hoặc thành LỖI). Chi tiết: SOP mục 1a.
 2. **HRM – nhân sự**:
    - Kiểm tra trùng (không dùng URL). Đã có → không thêm, chỉ cập nhật (đổi Kiểu NV qua biểu tượng "Cập nhật trạng thái Nhân viên").
    - Chưa có → "Thêm" → nhập SĐT: ô Mã người dùng trống = **chưa đăng ký** → nhánh `CHỜ HRM` (vẫn làm HĐ, để trống mã NV, báo Todolist nhờ NLĐ đăng ký).
@@ -51,7 +52,7 @@ Không cần hỏi từng lần, **chỉ trong phạm vi SOP**: thêm/cập nh�
    - **Bắt buộc gán thẳng ô lương ẩn** (`salary_basic`, `salary_kpi`, `allowance_total`, `salary_insurance`, `salary_official`, `salary_probation`) ngay trước khi bấm "Thêm mới" – ô hiển thị không tự đồng bộ. HĐTV: basic = official = lương chính thức, insurance = mức BH, probation = lương thử việc. HĐDV: basic = official = phí/giờ, còn lại 0.
    - Tạo xong mở `/hrm-working-contract/<id>` kiểm tra; "Lương đóng BHXH" có thể vẫn 0 → ghi Todolist.
 5. **HRM – Lương**: đã có quyền (27/11/2026) → AI tự "Tạo mới lương" theo SOP mục 6a (cơ bản = lương thử việc, KPI 0, BH = mức BH, phụ cấp 0, hiệu lực = ngày bắt đầu). Bị báo không có quyền → ghi Todolist số liệu để HCNS tạo.
-6. **Báo cáo**: Todolist (Sheet `1pZZVTGRzqW6Txwb2Y2GgtJdL_KUwuLdJMDRk0ge2Iso`, tab theo **sheetId `1882124751`** – tên tab có thể đổi; đọc lại dòng trống cuối ngay trước khi ghi vì luồng 1.2 cũng ghi) – trạng thái `AI đã làm - chờ kiểm tra`, mô tả `[1.1] … – [Họ tên] – [Phòng] – Mã NV – [link thư mục]` + cảnh báo + "Cần HCNS điền: số CCCD, STK ngân hàng". Cập nhật file theo dõi và `nhat-ky/YYYY-MM-DD.md`.
+6. **Báo cáo**: Todolist (Sheet `1pZZVTGRzqW6Txwb2Y2GgtJdL_KUwuLdJMDRk0ge2Iso`, tab theo **sheetId `1882124751`** – tên tab có thể đổi; đọc lại dòng trống cuối ngay trước khi ghi vì luồng 1.2 cũng ghi) – trạng thái `AI đã làm - chờ kiểm tra`, mô tả `[1.1] … – [Họ tên] – [Phòng] – Mã NV – [link thư mục]` + cảnh báo + "Cần HCNS điền: số CCCD, STK ngân hàng". Cập nhật file theo dõi (bảng Đã xử lý, mục `Đã báo`, `Lần quét gần nhất`) và `nhat-ky/YYYY-MM-DD.md` – chỉ ghi những gì **mới**, không lặp lại điều đã báo ngày trước.
 
 ## 5. Kỹ thuật hay vấp (chi tiết ở SOP mục 6a)
 - Google Docs: chỗ "…" không khớp khi tìm nguyên văn → `replaceAllText` dạng **regex**; ô bảng trống → `insertText` theo index (đọc `read_doc`, chèn từ index lớn về nhỏ).

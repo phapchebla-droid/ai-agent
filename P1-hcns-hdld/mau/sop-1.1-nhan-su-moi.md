@@ -17,7 +17,13 @@ Người dùng chốt ngày 19/11/2026. Áp dụng cho mỗi lần quét tự đ
 ## 1. Phát hiện nhân sự mới
 1. Đọc toàn bộ Sheet phản hồi. Dòng mới = dòng có `Dấu thời gian` **sau mốc** ghi trong file theo dõi và chưa có trong bảng "Đã xử lý".
 2. Đồng thời lấy các dòng đang ở trạng thái `CHỜ HRM` trong file theo dõi để thử lại bước 2.
-3. Không có gì → ghi 1 dòng vào nhật ký ngày, kết thúc.
+3. Không có gì → **không ghi nhật ký ngày, không ghi Todolist**; chỉ sửa đè dòng `Lần quét gần nhất` trong file theo dõi; báo cáo cuối lượt đúng 1 câu "Không có nhân sự mới." rồi kết thúc.
+
+### 1a. Nguyên tắc BÁO MỘT LẦN (người dùng chốt 01/12/2026)
+- Mỗi việc/cảnh báo/phát hiện chỉ báo **1 lần** (Todolist, nhật ký, báo cáo cuối lượt). Người dùng nhận một lần là đã biết – các ngày sau **không nhắc lại**.
+- Trước khi ghi bất kỳ ghi chú nào, đối chiếu mục `Đã báo` trong file theo dõi; đã có → bỏ qua. Ghi mới → thêm 1 dòng vào `Đã báo` (ngày + nội dung ngắn).
+- Áp dụng cả cho: dòng TEST, ô trống/khoảng trắng trong Sheet phản hồi, cảnh báo lương, tên lệch, thiếu quyền tạo Lương, dòng `CHỜ HRM`/`CHỜ HCNS` (báo lần đầu khi phát hiện; các lần thử lại sau đó **im lặng**, chỉ báo thêm 1 lần khi đã xử lý xong hoặc chuyển sang LỖI).
+- Chỉ báo lại khi **có thay đổi mới** (VD: dòng CHỜ HRM nay đã đăng ký, phát sinh lỗi khác).
 
 ## 2. Thêm vào HRM
 1. Mở danh sách nhân sự → "Thêm mới nhân sự". Kiểm tra trùng trước (tìm theo SĐT/tên); đã có thì bỏ qua bước thêm, chỉ bổ sung thông tin.
@@ -103,7 +109,7 @@ Thư mục phòng ban (con của `01. Bản soạn thảo`):
 ## 5. Kiểm tra & báo cáo
 1. **Kiểm tra pháp lý**: lương thử việc phải ≥ 85% lương chính thức (Điều 26 BLLĐ 2019); thưởng hiệu quả < 0; thiếu/không đọc được dữ liệu → vẫn làm, nhưng ghi **cảnh báo** vào Todolist.
 2. Ghi Todolist (tab sheetId `1882124751`, dòng trống đầu tiên sau dòng cuối có dữ liệu ở cột B–E – đọc lại ngay trước khi ghi vì session 1.2 cũng ghi vào tab này): Ngày = hôm nay · Mô tả = `[1.1] HĐTV + CKBM – [Họ tên] – [Phòng] – Mã NV [..] – [link thư mục] – Cần HCNS điền: số CCCD, STK ngân hàng` (+ cảnh báo nếu có) · Trạng thái = `AI đã làm - chờ kiểm tra`.
-3. Cập nhật `../nhat-ky/1.1-theo-doi.md` và nhật ký ngày `../nhat-ky/YYYY-MM-DD.md`.
+3. Cập nhật `../nhat-ky/1.1-theo-doi.md` (bảng Đã xử lý, mục `Đã báo`, dòng `Lần quét gần nhất`) và nhật ký ngày `../nhat-ky/YYYY-MM-DD.md` – **chỉ khi có việc mới** (mục 1a).
 4. **Chỉ báo 1 lần** (người dùng chốt 01/12/2026): việc/cảnh báo đã ghi Todolist (CHỜ HRM, lỗi, lệch dữ liệu…) thì các lượt sau không ghi lại; chỉ ghi dòng mới khi có thay đổi thật (VD đã bổ sung HRM xong).
 
 ## 6. Trường hợp NLĐ chưa đăng ký tài khoản HRM
