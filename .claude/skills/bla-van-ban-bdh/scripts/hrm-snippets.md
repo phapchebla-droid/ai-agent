@@ -21,6 +21,8 @@ inp.remove(); JSON.stringify(out)
 ```
 Kiểm tra: `fetch(url,{method:'HEAD',credentials:'omit'})` → 200, `application/pdf`.
 
+**File lớn (> ~500 KB) làm Chrome rớt kết nối khi `file_upload`** (gặp 01/12/2026 với scan 2,4 MB): `split -b 250k -d <pdf> parts/q` → gán `inp.onchange=()=>{for(const f of inp.files) window.__parts.push(f); inp.value=""}` → `file_upload` từng phần, MỖI LẦN MỘT LỆNH (không gộp browser_batch) → `new File([new Blob(window.__parts)],"<tên>.pdf",{type:"application/pdf"})` → kiểm tra kích thước khớp, đầu `%PDF-`, cuối `%%EOF` → gửi như bước (b) → xóa thư mục parts.
+
 ## 2. Điền form tạo bài (`/hrm-new-create`)
 ```js
 const q=n=>document.querySelector('[name="'+n+'"]');
