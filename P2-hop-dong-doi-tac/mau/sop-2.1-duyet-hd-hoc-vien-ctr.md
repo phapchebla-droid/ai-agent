@@ -1,6 +1,6 @@
 # SOP 2.1 · DUYỆT HỢP ĐỒNG HỌC VIÊN TRÊN ERP CTR
 
-Trạng thái: **KHUNG – chờ chạy thử** (tạo 21/11/2026; cập nhật 26/11/2026 sau khi khảo sát CTR). Skill thực thi: `bla-ctr-review` (checklist chi tiết, bản đồ trang CTR).
+Trạng thái: **KHUNG – chờ chạy thử** (tạo 21/11/2026; cập nhật 26/11/2026 sau khi khảo sát CTR). Skill thực thi: `bla-hcns-pc-duyet-hd-ctr` (checklist chi tiết, bản đồ trang CTR).
 
 ## 0. Phạm vi & quyền hạn
 - Áp dụng cho HĐ học viên lập theo chính sách trên CTR (đào tạo tiếng Đức, TVDH, combo, KTX nếu có).
@@ -51,5 +51,7 @@ Khảo sát 25/11/2026 (chỉ đọc):
 - Đọc toàn văn HĐ: bản in `print?format=docx` – đọc ngay trong trình duyệt bằng script giải nén docx (không tải file về máy); PDF xem trước nhúng trong trang.
 - Ảnh CCCD: `/ctr/contracts/{id}/id-cards/student.front|back` (và `parent.*`); di chuột ra khỏi ảnh trước khi chụp để con trỏ không che số.
 - Văn bản ưu đãi tháng: link "Theo văn bản" trong Khuyến mại (bài HRM tin tức); có thể có văn bản bổ sung cùng tháng.
+- Đẩy lại HĐ đã duyệt (02/12/2026): Thao tác khác › Chọn lại chính sách (`/sascontracts/{id}/edit#change-package`), giữ nguyên gói/mã/khóa, lý do "trả lại admin sửa" → bấm Chọn lại gói → HĐ về Mới; khoản chưa thu bị xoá. Popup "Thành công – Đã chọn lại gói … Hợp đồng về Mới".
+- Trả lại hàng loạt trên hàng đợi: mỗi dòng có khối "Trả lại" (bấm để mở) → ô "Chỗ cần sửa" → nút "Trả lại Admin tuyển sinh"; sau mỗi lần trang tải lại, popup "Đã trả hợp đồng … kèm ghi chú", bấm Đóng.
 - Danh sách HĐ phân trang 30 dòng; lọc theo Trạng thái, Pháp nhân, Kiểu HĐ.
 *(Chạy thử 1 – 27/11/2026: 1 HĐ, đề xuất Đã rà, người dùng xác nhận, bấm thành công. Còn chờ: người dùng xác nhận chạy thử đạt để chuyển sang tự bấm; chốt quà tặng kèm có tính cộng dồn không; chưa thử thao tác Trả lại.)*

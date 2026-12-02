@@ -27,14 +27,14 @@
 # (người dùng chốt 20/11/2026)
 set-up-agent/docs/BLA_KNOWLEDGE_BASE.md
 set-up-agent/README.md
-set-up-agent/.agents/skills/bla-germany-intl/
-.claude/skills/bla-germany-intl/
+set-up-agent/.agents/skills/bla-hcns-pc-germany/
+P3-quan-tri-dieu-hanh/.claude/skills/bla-hcns-pc-germany/
 # Có khung giá phát hành cổ phần tăng vốn 2026
-set-up-agent/.agents/skills/bla-corporate-gov/
-.claude/skills/bla-corporate-gov/
+set-up-agent/.agents/skills/bla-hcns-pc-quan-tri-dn/
+P3-quan-tri-dieu-hanh/.claude/skills/bla-hcns-pc-quan-tri-dn/
 
 # Cấu hình máy cá nhân của Claude Code
-.claude/settings.local.json
+**/.claude/settings.local.json
 
 # Thư mục tạm
 New folder/
@@ -44,3 +44,5 @@ Thumbs.db
 desktop.ini
 # Bản đồ tri thức Pháp chế & HCNS – danh mục văn bản nội bộ, link Drive (tổng hợp 20/11/2026)
 set-up-agent/docs/BLA_TRI_THUC_PHAP_CHE_HCNS.md
+# Knowledge Base BLA Germany GmbH – tên người, cơ cấu vốn/cổ đông, HRB, VIN, khoản vay, mức phí (người dùng nạp 23/11/2026)
+set-up-agent/docs/BLA_GERMANY_KNOWLEDGE_BASE.md

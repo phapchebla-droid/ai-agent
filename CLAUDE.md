@@ -18,18 +18,39 @@ Bản đồ tri thức Pháp chế & HCNS (link Drive/ERP tới quy trình, văn
 - Tư vấn/thẩm định pháp chế: dùng **khung 6 phần** trong GEMINI.md.
 - Không bịa điều luật. Ghi rõ "chưa xác minh" khi chưa kiểm tra nguồn chính thức.
 
-## 3. Skill theo luồng công việc (`.claude/skills/`)
+## 2a. Các nhánh dự án (mỗi nhánh có `CLAUDE.md` riêng + `mau/` SOP + `nhat-ky/` + `dau-ra/`)
 
-| Luồng | Skill | Dùng khi |
-|---|---|---|
-| Hợp đồng & đối tác | `bla-contract-ops` | Soạn/rà soát HĐ đào tạo, du học, thuê nhà, hợp tác, thanh lý |
-| Thẩm định hợp đồng | `bla-legal-reviewer` | Rà soát 5 bước, lập Legal Review Memo |
-| HCNS & lao động | `bla-hr-compliance` | HĐLĐ, phụ lục lương, NDA, cam kết đào tạo, onboarding, QĐ nhân sự |
-| Văn bản điều hành BĐH | `bla-van-ban-bdh` | Soạn TB/QĐ/CV-BĐH → sổ 00C → tải scan lên HRM, đăng thông báo (P3 · 3.1) |
-| Quản trị & điều hành | `bla-corporate-gov` | QĐ ban hành quy trình, HĐQT/ĐHĐCĐ, tăng vốn, ĐKKD |
-| BLA Germany & quốc tế | `bla-germany-intl` | GmbH, chuyển nhượng vốn, mô hình BLA–AVT, TELC |
+| Nhánh | Thư mục | Session | Trạng thái |
+|---|---|---|---|
+| P1 · HCNS & HĐLĐ | `P1-hcns-hdld/` | 1.1 Nhân sự mới · 1.2 Tái ký · 1.3 QĐ nhân sự & báo cáo LĐ | 1.1, 1.2 tự động; 1.3 theo lệnh |
+| P2 · Hợp đồng & đối tác | `P2-hop-dong-doi-tac/` | 2.1 Duyệt HĐ học viên CTR · 2.2 Rà soát HĐ kinh tế · 2.3 Chấm dứt, thanh lý | SOP khung, chờ chạy thử (21/11/2026) |
+| P3 · Quản trị & điều hành | `P3-quan-tri-dieu-hanh/` | 3.1 Văn bản BĐH · 3.2 Thủ tục hành chính & giấy phép · 3.3 Báo cáo định kỳ & KTKS · 3.4 BLA Germany | 3.1 đã chạy thử; 3.2, 3.3, 3.4 SOP khung, chờ chạy thử |
 
-> Bản gốc skill: `set-up-agent/.agents/skills/`. Khi sửa skill, sửa bản gốc rồi chép lại sang `.claude/skills/` (hoặc nhờ Claude đồng bộ).
+Khi làm việc thuộc nhánh nào → đọc `CLAUDE.md` và SOP của nhánh đó trước.
+
+## 2b. Chuẩn cấu trúc thư mục & tên skill (sếp giao, chốt 02/12/2026)
+
+- **Mỗi thư mục = một dự án**: `P<số>-<ten-du-an>/` gồm `CLAUDE.md` (agent làm gì, chức năng, nhiệm vụ, cấu trúc thư mục) + `.claude/skills/` + `mau/` + `nhat-ky/` + `dau-ra/`.
+- **Skill đặt trong `.claude/skills/`**: skill riêng → trong dự án; skill dùng chung → `.claude/skills/` ở gốc. Bản cho Antigravity: `set-up-agent/.agents/skills/`.
+- **Tên skill `bla-[phòng ban]-[việc]`**: Pháp chế `bla-hcns-pc-` · HCNS `bla-hcns-` · Marketing `bla-mkt-` · Hợp tác quốc tế `bla-sas-` · Đào tạo `bla-aca-` · Tuyển sinh `bla-sale-`. `name:` trong SKILL.md trùng tên thư mục.
+- **Tạo dự án/skill mới** → dùng skill `bla-hcns-pc-khoi-tao-du-an` (có mẫu `CLAUDE.md`). Gõ `/init` trong thư mục dự án cũng được, sau đó Claude chỉnh lại theo mẫu.
+
+## 3. Skill theo luồng công việc
+
+| Luồng | Skill | Vị trí |  Dùng khi |
+|---|---|---|---|
+| Khởi tạo dự án | `bla-hcns-pc-khoi-tao-du-an` | `.claude/skills/` (chung) | Tạo dự án/agent mới, tạo skill mới đúng chuẩn |
+| Thẩm định hợp đồng | `bla-hcns-pc-tham-dinh-hd` | `.claude/skills/` (chung) | Rà soát 5 bước, lập Legal Review Memo |
+| HCNS & lao động | `bla-hcns-pc-lao-dong` | `P1-hcns-hdld/.claude/skills/` | HĐLĐ, phụ lục lương, NDA, cam kết đào tạo, QĐ nhân sự (kiến thức chung) |
+| Nhân sự mới (P1 · 1.1) | `bla-hcns-pc-nhan-su-moi` | `P1-hcns-hdld/.claude/skills/` | Form → HRM → HĐTV/HĐDV + CKBM → Drive → HĐ điện tử → Todolist (lịch 9h) |
+| Tái ký HĐ (P1 · 1.2) | `bla-hcns-pc-tai-ky-hdld` | `P1-hcns-hdld/.claude/skills/` | Lọc HĐ sắp hết hạn → review → HĐ mới / chấm dứt |
+| Duyệt HĐ học viên CTR (P2 · 2.1) | `bla-hcns-pc-duyet-hd-ctr` | `P2-hop-dong-doi-tac/.claude/skills/` | Quét hàng đợi "Chờ pháp chế rà" trên CTR |
+| Hợp đồng & đối tác | `bla-hcns-pc-hop-dong` | `P2-hop-dong-doi-tac/.claude/skills/` | Soạn/rà soát HĐ đào tạo, du học, thuê nhà, hợp tác, thanh lý |
+| Văn bản điều hành BĐH (P3 · 3.1) | `bla-hcns-pc-van-ban-bdh` | `P3-quan-tri-dieu-hanh/.claude/skills/` | Soạn TB/QĐ/CV-BĐH → sổ 00C → tải scan lên HRM, đăng thông báo |
+| Quản trị & điều hành | `bla-hcns-pc-quan-tri-dn` | `P3-quan-tri-dieu-hanh/.claude/skills/` | QĐ ban hành quy trình, HĐQT/ĐHĐCĐ, tăng vốn, ĐKKD |
+| BLA Germany & quốc tế | `bla-hcns-pc-germany` | `P3-quan-tri-dieu-hanh/.claude/skills/` | GmbH, chuyển nhượng vốn, mô hình BLA–AVT, TELC |
+
+> Bản gốc skill cho Antigravity: `set-up-agent/.agents/skills/<ten-skill>/`. Khi sửa skill, sửa cả hai bản (hoặc nhờ Claude đồng bộ). Skill của dự án chỉ tự hiện khi mở phiên trong thư mục dự án đó (hoặc khi làm việc với file trong đó).
 
 ## 4. Tài khoản Google
 
@@ -57,6 +78,6 @@ Workspace là kho git, nhánh `main`, đẩy lên repo **Private** https://githu
 
 - **Tự đẩy, không cần người dùng nhắc**: mỗi khi Claude sửa hoặc tạo file cấu hình/quy trình (các `CLAUDE.md`, skill, SOP trong `mau/`, `GEMINI.md`, `.gitignore`…), cuối lượt làm việc thì commit (ghi chú tiếng Việt, nói rõ thay đổi gì) và `git push`, rồi báo người dùng một dòng.
 - **Trước mỗi lần đẩy**: chạy `git status --ignored`, đọc phần thay đổi (`git diff --cached`). Không đẩy tên/SĐT/email/mã NV/lương của nhân sự, số CCCD/MST/BHXH/STK, tỷ lệ vốn, mức phí, giá phát hành. File mới có dữ liệu như vậy → thêm vào `.gitignore`, không commit, báo người dùng.
-- **Không bao giờ đẩy**: những gì `.gitignore` loại trừ (`nhat-ky/`, `dau-ra/`, `mau-goc/`, file Word/Excel/PDF/ảnh, `BLA_KNOWLEDGE_BASE.md`, `set-up-agent/README.md`, skill `bla-germany-intl`, `bla-corporate-gov`). Không dùng `git add -f`, không `push --force`, không xóa lịch sử.
+- **Không bao giờ đẩy**: những gì `.gitignore` loại trừ (`nhat-ky/`, `dau-ra/`, `mau-goc/`, file Word/Excel/PDF/ảnh, `BLA_KNOWLEDGE_BASE.md`, `set-up-agent/README.md`, skill `bla-hcns-pc-germany`, `bla-hcns-pc-quan-tri-dn`). Không dùng `git add -f`, không `push --force`, không xóa lịch sử.
 - Lượt chạy tự động 1.1 (9h hằng ngày) chỉ ghi `nhat-ky/` → không cần đẩy.
 - Đẩy lỗi vì cần đăng nhập → chạy lại lệnh push trong tab Terminal để hiện cửa sổ đăng nhập, nhờ người dùng đăng nhập.

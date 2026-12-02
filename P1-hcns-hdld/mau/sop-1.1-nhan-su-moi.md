@@ -68,6 +68,16 @@ Thư mục phòng ban (con của `01. Bản soạn thảo`):
 | Phòng Công tác học viên | Phòng CTHV | `1Sscq4pIymQBrZUqofUZHJ1iMWB1tvi5f` |
 | BLA Tech | BLA Tech | `1C8eg1wEZ0uISJSmM9fNKMVlI4YJ0mee5` |
 
+## 3b. Nhân sự BẢO VỆ – KHÔNG làm HĐ theo luồng này (người dùng chốt 01/12/2026)
+
+**Nhận diện**: `Vị trí trúng tuyển` (hoặc phòng ban/ghi chú trên Form) có chữ "bảo vệ" (không phân biệt hoa thường, có/không dấu: "Bảo vệ", "bao ve", "NV bảo vệ", "Security"…).
+
+Bảo vệ ký theo **dạng hồ sơ khác**; người dùng sẽ hướng dẫn mẫu sau. Đến khi có hướng dẫn:
+- **Không** tạo thư mục/HĐTV/HĐDV/CKBM trên Drive, **không** tạo HĐ điện tử, **không** tạo Lương, **không** thêm/cập nhật HRM.
+- Ghi file theo dõi trạng thái `BẢO VỆ – chờ mẫu` (lượt sau bỏ qua, không thử lại).
+- Báo Todolist **1 lần** (theo mục 1a): `[1.1] Nhân sự bảo vệ – [Họ tên] – dòng Form [n] – không làm HĐ theo luồng 1.1 (dạng HĐ khác), chờ PC xử lý/hướng dẫn mẫu`.
+- Vị trí mơ hồ (không chắc có phải bảo vệ) → không làm HĐ, ghi `LỖI` + lý do, báo 1 lần để người dùng quyết.
+
 ## 3a. Nhánh HĐ DỊCH VỤ GIẢNG DẠY (người dùng chốt 20/11/2026)
 
 **Áp dụng khi**: `Thuộc phòng ban` = Phòng Đào tạo **và** (`Hình thức làm việc` = Bán thời gian **hoặc** `Địa điểm làm việc` = Làm việc Online). Phòng Đào tạo toàn thời gian vẫn ký HĐ thử việc như cũ.

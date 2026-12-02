@@ -1,6 +1,6 @@
 # P1 · HCNS & HỢP ĐỒNG LAO ĐỘNG
 
-Kế thừa quy tắc chung tại `../CLAUDE.md`. Skill chính: `bla-hr-compliance`; luồng 1.1 nhân sự mới có skill riêng `bla-nhan-su-moi`; luồng 1.2 tái ký có skill riêng `bla-tai-ky-hdld`.
+Kế thừa quy tắc chung tại `../CLAUDE.md`. Skill chính: `bla-hcns-pc-lao-dong`; luồng 1.1 nhân sự mới có skill riêng `bla-hcns-pc-nhan-su-moi`; luồng 1.2 tái ký có skill riêng `bla-hcns-pc-tai-ky-hdld`.
 
 ## Phạm vi
 Pháp lý lao động và hồ sơ nhân sự: HĐLĐ, HĐDV giảng dạy, phụ lục lương, NDA, cam kết chi phí đào tạo, tái ký/không tái ký, QĐ khen thưởng/kỷ luật, báo cáo sử dụng lao động & BHTN.
@@ -24,9 +24,10 @@ Ngoại lệ cho quy tắc 6.1 "Xác nhận trước khi ghi" của `../CLAUDE.m
 - HRM: https://tiengduc.bla.vn/hrm/employees?status=active
 - Thư mục `07. HỢP ĐỒNG LAO ĐỘNG`: `1mqd2Tq1Bg3rgoD-4vHQObd_h_tZRBilM` (mẫu: `00. Mẫu Hợp đồng, Cam kết` `1PdZHxQESOAVOd1GznM3hV0pTjlxAj5Vo`)
 - Sheet `THÔNG TIN NHÂN SỰ MỚI`: `1cVomGHqKmhWB9Qwp5W9xShXEGwdj5kwfEYFazcH9vAo`
-- Cây thư mục lưu HĐ theo phòng ban: xem skill `bla-hr-compliance` mục 3.3
+- Cây thư mục lưu HĐ theo phòng ban: xem skill `bla-hcns-pc-lao-dong` mục 3.3
 
 ## Thư mục cục bộ
+- `.claude/skills/` – skill riêng của dự án: `bla-hcns-pc-lao-dong`, `bla-hcns-pc-nhan-su-moi`, `bla-hcns-pc-tai-ky-hdld`
 - `mau/` – bảng ánh xạ trường, ghi chú mẫu
 - `dau-ra/` – bản nháp xuất ra (nếu cần lưu cục bộ)
 - `nhat-ky/` – nhật ký công việc theo ngày (`YYYY-MM-DD.md`)
