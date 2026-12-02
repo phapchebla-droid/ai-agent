@@ -36,7 +36,7 @@ Mẫu ký hiệu: `[STT]/2026/TB-BĐH` · `[STT]/2026/QĐ-BĐH` · `[STT]/2026/C
 
 ### 2a. Nguyên tắc soạn (người dùng chốt 21/11/2026)
 Mẫu chỉ là khung thể thức; nội dung phải soạn bằng hiểu biết thực tế, vì nhiều văn bản chưa có mẫu hoặc mẫu cũ không còn phù hợp. Căn cứ:
-1. **Tri thức công ty**: `set-up-agent/docs/BLA_KNOWLEDGE_BASE.md`, bản đồ tri thức PC & HCNS, skill `bla-corporate-gov`; các văn bản **còn hiệu lực** trong 00C (chính sách giá & hoa hồng, cơ chế KTX, học bổng…) để không mâu thuẫn và ghi rõ "thay thế/bổ sung văn bản số…".
+1. **Tri thức công ty**: `set-up-agent/docs/BLA_KNOWLEDGE_BASE.md`, bản đồ tri thức PC & HCNS, skill `bla-hcns-pc-quan-tri-dn`; các văn bản **còn hiệu lực** trong 00C (chính sách giá & hoa hồng, cơ chế KTX, học bổng…) để không mâu thuẫn và ghi rõ "thay thế/bổ sung văn bản số…".
 2. **Thị trường & sản phẩm**: chương trình tiếng Đức, du học nghề, chuyển đổi bằng, mùa khai giảng, thông lệ ưu đãi tuyển sinh. Đề xuất cách diễn đạt rõ điều kiện, thời hạn, đối tượng, cách tính.
 3. **Pháp lý**: văn bản khuyến mại/giảm giá rà theo quy định về khuyến mại (Luật Thương mại 2005, Nghị định 81/2018/NĐ-CP – *chưa xác minh bản hiện hành*); văn bản lao động theo BLLĐ 2019; nêu rủi ro nếu có.
 4. Thể thức: header theo **[Mẫu] Thông báo** (`1htw92B0T8zItogizDQMqfP66xUIpzYyxz3HvC4Gm1Kk`); QĐ có căn cứ – điều khoản – hiệu lực – nơi nhận.
@@ -118,6 +118,7 @@ Phân loại: Nội quy, cơ chế, chế độ nhân viên · Hoạt động t�
 - Văn bản tuyển sinh đơn hàng có chính sách riêng: tách rõ **chính sách cho học viên BLA tuyển trực tiếp** và **chính sách cho đối tác** (giá bán đơn hàng ≠ phí học viên trả); thời điểm xét quà của HV đã ký HĐ TVDH = lúc đăng ký đơn với HTQT, HV mới = lúc hoàn thành phí ghi danh và đăng ký đơn với HTQT (người dùng chốt 25/11/2026).
 - Người dùng có thể tự sửa thẳng trên Doc giữa các lượt → mỗi lần sửa tiếp phải đọc lại bản mới (revision mới), giữ nguyên phần người dùng đã sửa.
 - Văn bản chính sách thưởng (VD thưởng giới thiệu ứng viên) chỉ ghi cơ chế thưởng, phạm vi, thời gian áp dụng và ngoại lệ; **không** đưa vị trí/tiêu chí tuyển dụng (thuộc chương trình tuyển dụng riêng của HCNS) – người dùng chốt 25/11/2026.
+- QĐ nhân sự cho một cá nhân (giao phụ trách, cơ chế thưởng/chế độ riêng): lưu Doc vào **thư mục hồ sơ HĐLĐ của người đó** trên Drive, không để ở "Quy trinh làm việc". Cơ chế thưởng diễn giải bằng công thức, câu chữ rõ ràng; **không cần ví dụ minh họa** – người dùng chốt 02/12/2026.
 - Tiêu chí tuyển dụng (khi cần soạn văn bản tuyển dụng): lấy từ văn bản nội bộ còn hiệu lực (VD TB 203/2026 điều kiện GV) trước, tin tuyển dụng công khai sau; tin cũ mâu thuẫn văn bản nội bộ → theo văn bản nội bộ và báo người dùng.
 - Ngày trong tuần: tính kỹ (VD 01/01/2027 = Thứ Sáu).
 - **Lịch làm việc/học (người dùng chốt 21/11/2026)**: CBNV làm buổi sáng Thứ Bảy; học viên không học Thứ Bảy. Khi lễ rơi vào Thứ Sáu mà công ty cho nghỉ luôn sáng Thứ Bảy → buổi đó tính vào phép năm, ai hết phép thì nghỉ không lương; không áp dụng cho NV part-time/HĐDV. Học viên: đi học lại Thứ Hai.
