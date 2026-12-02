@@ -14,7 +14,7 @@ description: Khởi tạo một dự án (thư mục agent) mới theo chuẩn B
 H:\ai-agent\
 ├── CLAUDE.md                     ← quy tắc chung toàn workspace
 ├── .claude/skills/               ← CHỈ skill dùng chung nhiều dự án
-├── set-up-agent/                 ← tri thức gốc + bản gốc skill cho Antigravity
+├── set-up-agent/                 ← tri thức nền (GEMINI.md, docs/)
 └── P<số>-<ten-du-an>/            ← mỗi dự án một thư mục
     ├── CLAUDE.md                 ← agent này làm gì (theo mẫu mục 3)
     ├── .claude/skills/           ← skill riêng của dự án
@@ -43,8 +43,7 @@ H:\ai-agent\
 ### 1.3 Skill đặt ở đâu
 - Chỉ dự án đó dùng → `P<số>-…/.claude/skills/<ten-skill>/SKILL.md`.
 - Nhiều dự án dùng → `H:\ai-agent\.claude\skills\<ten-skill>\SKILL.md`.
-- Luôn chép thêm một bản sang `set-up-agent/.agents/skills/<ten-skill>/` để Antigravity dùng chung.
-- Skill có dữ liệu mật (tên người, tỷ lệ vốn, mức phí, giá) → thêm cả hai đường dẫn vào `.gitignore` **trước** khi tạo file.
+- Skill có dữ liệu mật (tên người, tỷ lệ vốn, mức phí, giá) → thêm đường dẫn skill vào `.gitignore` **trước** khi tạo file.
 
 ## 2. Các bước khởi tạo dự án mới
 

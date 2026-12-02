@@ -27,10 +27,8 @@
 # (người dùng chốt 20/11/2026)
 set-up-agent/docs/BLA_KNOWLEDGE_BASE.md
 set-up-agent/README.md
-set-up-agent/.agents/skills/bla-hcns-pc-germany/
 P3-quan-tri-dieu-hanh/.claude/skills/bla-hcns-pc-germany/
 # Có khung giá phát hành cổ phần tăng vốn 2026
-set-up-agent/.agents/skills/bla-hcns-pc-quan-tri-dn/
 P3-quan-tri-dieu-hanh/.claude/skills/bla-hcns-pc-quan-tri-dn/
 
 # Cấu hình máy cá nhân của Claude Code

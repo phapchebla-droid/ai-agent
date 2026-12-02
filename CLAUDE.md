@@ -1,6 +1,6 @@
 # BLA LEGAL & COMPLIANCE HUB — HƯỚNG DẪN CHO CLAUDE
 
-Workspace dùng chung với Antigravity. **Nguồn gốc tri thức nằm trong `set-up-agent/`** — không sao chép nội dung ra đây, chỉ tham chiếu để hai hệ thống luôn đồng bộ.
+Tri thức nền (GEMINI.md, Knowledge Base, bản đồ tri thức) nằm trong `set-up-agent/` — chỉ tham chiếu, không sao chép ra đây. Từ 02/12/2026 không còn duy trì bản skill cho Antigravity: skill chỉ có một bản trong `.claude/skills/`.
 
 ## 1. Tài liệu nền (bắt buộc đọc)
 
@@ -31,7 +31,7 @@ Khi làm việc thuộc nhánh nào → đọc `CLAUDE.md` và SOP của nhánh 
 ## 2b. Chuẩn cấu trúc thư mục & tên skill (sếp giao, chốt 02/12/2026)
 
 - **Mỗi thư mục = một dự án**: `P<số>-<ten-du-an>/` gồm `CLAUDE.md` (agent làm gì, chức năng, nhiệm vụ, cấu trúc thư mục) + `.claude/skills/` + `mau/` + `nhat-ky/` + `dau-ra/`.
-- **Skill đặt trong `.claude/skills/`**: skill riêng → trong dự án; skill dùng chung → `.claude/skills/` ở gốc. Bản cho Antigravity: `set-up-agent/.agents/skills/`.
+- **Skill đặt trong `.claude/skills/`**: skill riêng → trong dự án; skill dùng chung → `.claude/skills/` ở gốc. Mỗi skill chỉ có **một bản** (không còn bản Antigravity – chốt 02/12/2026).
 - **Tên skill `bla-[phòng ban]-[việc]`**: Pháp chế `bla-hcns-pc-` · HCNS `bla-hcns-` · Marketing `bla-mkt-` · Hợp tác quốc tế `bla-sas-` · Đào tạo `bla-aca-` · Tuyển sinh `bla-sale-`. `name:` trong SKILL.md trùng tên thư mục.
 - **Tạo dự án/skill mới** → dùng skill `bla-hcns-pc-khoi-tao-du-an` (có mẫu `CLAUDE.md`). Gõ `/init` trong thư mục dự án cũng được, sau đó Claude chỉnh lại theo mẫu.
 
@@ -50,11 +50,11 @@ Khi làm việc thuộc nhánh nào → đọc `CLAUDE.md` và SOP của nhánh 
 | Quản trị & điều hành | `bla-hcns-pc-quan-tri-dn` | `P3-quan-tri-dieu-hanh/.claude/skills/` | QĐ ban hành quy trình, HĐQT/ĐHĐCĐ, tăng vốn, ĐKKD |
 | BLA Germany & quốc tế | `bla-hcns-pc-germany` | `P3-quan-tri-dieu-hanh/.claude/skills/` | GmbH, chuyển nhượng vốn, mô hình BLA–AVT, TELC |
 
-> Bản gốc skill cho Antigravity: `set-up-agent/.agents/skills/<ten-skill>/`. Khi sửa skill, sửa cả hai bản (hoặc nhờ Claude đồng bộ). Skill của dự án chỉ tự hiện khi mở phiên trong thư mục dự án đó (hoặc khi làm việc với file trong đó).
+> Sửa skill: sửa thẳng `SKILL.md` tại vị trí ở bảng trên (hoặc nhờ Claude sửa), mở phiên mới để nạp lại. Skill của dự án chỉ tự hiện khi mở phiên trong thư mục dự án đó (hoặc khi làm việc với file trong đó).
 
 ## 4. Tài khoản Google
 
-- Claude kết nối Google Workspace (Drive, Docs, Sheets, Calendar, Gmail) bằng tài khoản **phapche.bla@gmail.com**. Theo người dùng xác nhận (19/11/2026), tài khoản này có quyền truy cập toàn bộ thư mục Drive nêu trong GEMINI.md/Knowledge Base (README ghi contact@bla.vn là tài khoản bên Antigravity).
+- Claude kết nối Google Workspace (Drive, Docs, Sheets, Calendar, Gmail) bằng tài khoản **phapche.bla@gmail.com**. Theo người dùng xác nhận (19/11/2026), tài khoản này có quyền truy cập toàn bộ thư mục Drive nêu trong GEMINI.md/Knowledge Base.
 
 ## 5. Nguồn dữ liệu nhân sự
 
