@@ -83,7 +83,13 @@ Hợp đồng sau khi tạo phải được lưu trữ đúng thư mục tại:
 
 *Trong mỗi thư mục phòng ban: Tạo thư mục riêng cho nhân sự theo cú pháp `[Họ và tên] - [Vị trí]`.*
 
-Bản scan đã ký: `01. Hợp đồng lao động của nhân viên` › `02. Bản scan lưu trữ` (`1aN19RlF5z-1TYp8ArZyRUIJ8qRHEe4SV`) › thư mục phòng ban (VD `10. BLA Tech`) › `[Họ và tên]`. PC tự tải scan. **Ô "Link scan hợp đồng" trên HĐ điện tử HRM = link thư mục scan của nhân sự** (không gắn thư mục soạn thảo, không gắn link file – PC chốt 03/12/2026).
+Bản scan đã ký: `01. Hợp đồng lao động của nhân viên` › `02. Bản scan lưu trữ` (`1aN19RlF5z-1TYp8ArZyRUIJ8qRHEe4SV`) › thư mục phòng ban › `[Mã NV] [Họ và tên]`. PC tự tải scan.
+
+**Chuẩn thư mục scan (sắp xếp lại 03/12/2026):**
+- Phòng ban (theo phòng cấp 1 trên HRM; các Ban con gộp vào phòng mẹ): `01. Ban lãnh đạo` · `02. Phòng MKT&TT` · `03. Phòng Tài chính - Kế toán` · `04. Ban Trợ lý` · `05. Phòng Đào tạo` · `06. Phòng HTQT` (gồm Ban Đối ngoại, Ban Tư vấn) · `07. Phòng HCNS` (gồm Ban Pháp chế & KSNB, Ban IT, Ban HC-NS) · `08. Phòng CTHV` · `09. Phòng Tuyển sinh` (gồm Ban TS 1–4) · `10. Chi nhánh Hồ Chí Minh` · `11. Chi nhánh Đà Nẵng` · `12. BLA Tech`.
+- Trong mỗi phòng: `00. Nhân sự nghỉ việc` (nhân sự nghỉ → chuyển thư mục của họ vào đây) + mỗi nhân sự 1 thư mục `BLA-0xxx Nguyễn Văn A`. Nhân sự có HĐ với cả 2 pháp nhân giữ thư mục con `HĐ với BLA` / `HĐ với BLA Academy`.
+- Tên file: `[Loại VB] [lần N] [(pháp nhân)] - [Họ tên].pdf`, VD `HĐLĐ lần 2 - Nguyễn Văn A.pdf`, `HĐLĐ KXĐTH (BLA Academy) - Nguyễn Văn A.pdf`, `QĐ chấm dứt HĐLĐ + Đơn xin nghỉ (BLA) - Nguyễn Văn A.pdf`, `CKBM - …`, `HĐTV lần 1 - …`, `HĐDV lần 1 - …`, `Phụ lục HĐLĐ - …`, `QĐ bổ nhiệm số 236.26 - …`. Số lần đếm riêng theo loại HĐ và pháp nhân. Viết đầy đủ chứng chỉ: `Chứng chỉ sư phạm - …` (không viết CCSP), `Chứng chỉ quản lý - …` (không viết CCQL).
+- Công cụ: Apps Script "Untitled project" (tài khoản phapche.bla) – `lapKeHoach` (chỉ đọc, ghi tab KeHoach) → `thucHien` (làm theo KeHoach, chạy lại được) → `ganLinkData` (tab LinkHRM). Bản lưu: `dau-ra/apps-script-sap-xep-scan.js` (chỉ máy). Sheet kiểm kê/kế hoạch: `1SRZIOfFPhiOvY7uThKCGE4QF-YEft83eCTRLFpkAoNw`. **Ô "Link scan hợp đồng" trên HĐ điện tử HRM = link thư mục scan của nhân sự** (không gắn thư mục soạn thảo, không gắn link file – PC chốt 03/12/2026).
 
 ### 3.4. Tiêu chí nghiệm thu hoàn thành (Definition of Done - DoD)
 1. **Hồ sơ HRM**: Nhân sự đã được cập nhật đầy đủ thông tin cá nhân, hồ sơ chức danh và sinh Mã nhân sự.
