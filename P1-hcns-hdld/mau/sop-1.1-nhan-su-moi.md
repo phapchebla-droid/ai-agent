@@ -10,7 +10,7 @@ Người dùng chốt ngày 19/11/2026. Áp dụng cho mỗi lần quét tự đ
 | Sheet phản hồi | `1cVomGHqKmhWB9Qwp5W9xShXEGwdj5kwfEYFazcH9vAo`, tab `Câu trả lời biểu mẫu 1` (đọc theo **tên cột ở dòng 1**, không theo vị trí cột – cột có thể bị chèn thêm khi sửa Form) |
 | Giao diện Form (20/11/2026) | Ảnh đầu logo BLA (`Header Form Thong tin nhan su moi - BLA.png` trên My Drive), màu đỏ BLA, 5 nhóm I–V, lời chào ở mô tả, thông báo sau khi nộp nhắc bộ hồ sơ giấy. **Không đổi tên câu hỏi** (tên câu hỏi = tên cột Sheet mà SOP đọc). |
 | HRM | https://tiengduc.bla.vn/hrm/employees?status=active (Claude in Chrome, phiên đăng nhập của người dùng) |
-| Thư mục lưu | `01. Bản soạn thảo` `1hcT-C6RxUBMTW9PANh8pEwGf2SWPjdfp` → thư mục phòng ban → `[Họ và tên] - [Vị trí]` |
+| Thư mục lưu | `01. Bản soạn thảo` `1hcT-C6RxUBMTW9PANh8pEwGf2SWPjdfp` → thư mục phòng ban → `[Mã NV] [Họ và tên]` (VD `BLA-0xxx Nguyễn Văn A`; chuẩn sắp xếp 03/12/2026) |
 | Todolist | `1pZZVTGRzqW6Txwb2Y2GgtJdL_KUwuLdJMDRk0ge2Iso`, tab có **sheetId `1882124751`** (một tab cho cả năm; tên tab có thể đổi – 20/11/2026 là `T11/2026`, trước đó `T1/2026`). Luôn tìm tab theo sheetId bằng `get_spreadsheet`, lấy tên hiện tại rồi mới đọc/ghi. |
 | Theo dõi đã xử lý | `../nhat-ky/1.1-theo-doi.md` |
 
@@ -55,18 +55,18 @@ Thư mục phòng ban (con của `01. Bản soạn thảo`):
 
 | Form | Thư mục Drive | ID |
 |---|---|---|
-| Địa điểm = BLA Hồ Chí Minh (ưu tiên hơn phòng ban) | Chi nhánh HCM | `15PNi5pKB8kqcDUyJ6UsWMGxnY9DFqqsm` |
+| Địa điểm = BLA Hồ Chí Minh (ưu tiên hơn phòng ban) | 10. Chi nhánh Hồ Chí Minh | `15PNi5pKB8kqcDUyJ6UsWMGxnY9DFqqsm` |
 | Địa điểm = BLA Đà Nẵng | Chi nhánh Đà Nẵng (chưa có → tạo mới trong `01. Bản soạn thảo`, rồi ghi ID vào đây) | — |
-| Phòng Đào tạo (toàn thời gian – HĐTV) | Phòng Đào tạo | `14dYQxruL3N7ACLcVGXy2b9VefTWYyQj2` |
+| Phòng Đào tạo (toàn thời gian – HĐTV) | 05. Phòng Đào tạo | `14dYQxruL3N7ACLcVGXy2b9VefTWYyQj2` |
 | Phòng Đào tạo (bán thời gian / online – HĐDV) | Phòng Đào tạo › `00A. Part time` | `1jyPBcXA4oWh_Yc2-PToYjPaNSwSaNakz` |
 | Phòng HCNS | Phòng HCNS | `1rClozZWZONjtSVPh_b_PaHbGrJtSHP4Z` |
 | Phòng HTQT | Phòng HTQT | `17BeD7GoEce14aHN5PnRtKjtDCmYTkOdE` |
-| Trợ lý BLĐ | Trợ lý BLĐ | `1QnSj4O0gC4D3gCdUrhHDxV6bDMHePC-P` |
+| Trợ lý BLĐ | 04. Ban Trợ lý | `1QnSj4O0gC4D3gCdUrhHDxV6bDMHePC-P` |
 | Phòng Tài chính - Kế toán | Phòng Tài chính - Kế toán | `1hgA11hwo2ig8t3remeTeOutBTrYOVWwH` |
 | Phòng Tuyển sinh | Phòng Tuyển sinh | `1jMjN3FozOOMR0nXIU3gnc_WRkxurALCn` |
 | Phòng Marketing & TT | Phòng MKT&TT | `1WqPPc17F3WEXMh6u4XNo2imJYQ6nI6bf` |
 | Phòng Công tác học viên | Phòng CTHV | `1Sscq4pIymQBrZUqofUZHJ1iMWB1tvi5f` |
-| BLA Tech | BLA Tech | `1C8eg1wEZ0uISJSmM9fNKMVlI4YJ0mee5` |
+| BLA Tech | 12. BLA Tech | `1C8eg1wEZ0uISJSmM9fNKMVlI4YJ0mee5` |
 
 ## 3b. Nhân sự BẢO VỆ – KHÔNG làm HĐ theo luồng này (người dùng chốt 01/12/2026)
 
@@ -84,7 +84,7 @@ Bảo vệ ký theo **dạng hồ sơ khác**; người dùng sẽ hướng dẫ
 
 | Bước | Cách làm |
 |---|---|
-| Bộ hồ sơ | **HĐDV giảng dạy + CKBM** (mẫu BLA Academy). Tên file `HĐDV - [Họ tên]`, `CKBM - [Họ tên]`; thư mục `[Họ và tên] - [Vị trí]` trong **`00A. Part time`** (`1jyPBcXA4oWh_Yc2-PToYjPaNSwSaNakz`, nằm trong thư mục Phòng Đào tạo) – người dùng chốt 20/11/2026 |
+| Bộ hồ sơ | **HĐDV giảng dạy + CKBM** (mẫu BLA Academy). Tên file `HĐDV - [Họ tên]`, `CKBM - [Họ tên]`; thư mục `[Mã NV] [Họ và tên]` (VD `BLA-0xxx Nguyễn Văn A`; chuẩn sắp xếp 03/12/2026) trong **`00A. Part time`** (`1jyPBcXA4oWh_Yc2-PToYjPaNSwSaNakz`, nằm trong thư mục Phòng Đào tạo) – người dùng chốt 20/11/2026 |
 | Mẫu HĐDV | `Mẫu HĐ dịch vụ giảng dạy (trống)` – Google Doc `1Mcb9VgDFyyORuftx-IBB9Yy9XkNJHZwC90PyH7ogZ4Q` (thư mục `00. Mẫu BLA Academy`). Là Google Doc nên dùng `copy_file` thẳng vào thư mục nhân sự, không cần tải về. **Không dùng** file `Mẫu HĐ dịch vụ giảng dạy` cũ (`1Q4LdZs2…`, có dữ liệu thật của một giáo viên) |
 | Chỗ trống HĐDV | `Số: ddmmyy-HĐDV/BLA-mã NV` (ddmmyy = ngày bắt đầu, mã NV = phần số) · "Hôm nay, ngày … tháng … năm 2026" = ngày bắt đầu · `Ông/Bà ……` = "Ông"/"Bà" + họ tên · Sinh ngày · CCCD: **số để trống**, điền Ngày cấp, Nơi cấp · Nơi ĐKHK thường trú · Nơi ở hiện tại · Điện thoại · Email · Tài khoản ngân hàng: **để trống** · 2.1 Thời hạn: **12 tháng**, từ ngày bắt đầu đến hết ngày (bắt đầu + 12 tháng − 1 ngày) · 3.1 Mức phí `……… VND/01 giờ` = mức phí/giờ |
 | Mức phí/giờ | Lấy từ cột `Mức lương chính thức` của Form (NLĐ ghi tự do: "250k", "250.000đ/giờ"…) → quy về số, viết `250,000` như mẫu. Mức thường gặp: **200,000 / 250,000 / 350,000**. Không đọc được hoặc khác 3 mức này → vẫn điền theo Form nhưng **ghi cảnh báo** Todolist. Không áp dụng kiểm tra 85% và lương BH |
@@ -95,7 +95,7 @@ Bảo vệ ký theo **dạng hồ sơ khác**; người dùng sẽ hướng dẫ
 | Todolist | `[1.1 – HĐDV] HĐDV + CKBM – [Họ tên] – Phòng Đào tạo – Mã NV – phí …/giờ – [link thư mục]` + cảnh báo nếu có |
 
 ## 4. Tạo bộ hồ sơ trên Drive
-1. Trong thư mục phòng ban, tạo thư mục `[Họ và tên] - [Vị trí]` (đã có thì dùng lại).
+1. Trong thư mục phòng ban, tạo thư mục `[Mã NV] [Họ và tên]` (VD `BLA-0xxx Nguyễn Văn A`; chuẩn sắp xếp 03/12/2026) (đã có thì dùng lại).
 2. Nhân bản 2 mẫu vào đó, **chuyển sang Google Docs**, đặt tên `HĐTV - [Họ và tên]` và `CKBM - [Họ và tên]`.
 3. Chỉ điền vào chỗ trống; **không sửa nội dung khác** của mẫu.
 

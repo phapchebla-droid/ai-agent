@@ -69,19 +69,20 @@ Hợp đồng sau khi tạo phải được lưu trữ đúng thư mục tại:
 `07. HỢP ĐỒNG LAO ĐỘNG` (`1mqd2Tq1Bg3rgoD-4vHQObd_h_tZRBilM`)  
 └── `01. Hợp đồng lao động của nhân viên` (`1l0M9_sHGibgQ5iLSaijG3uKPbv-YrjYS`)  
     └── `01. Bản soạn thảo` (`1hcT-C6RxUBMTW9PANh8pEwGf2SWPjdfp`)  
-        ├── `Ban lãnh đạo` (`1n07pGKWtkb2SfJeHsHpi2igOLFlMDO4y`)  
-        ├── `BLA Tech` (`1C8eg1wEZ0uISJSmM9fNKMVlI4YJ0mee5`)  
-        ├── `Chi nhánh HCM` (`15PNi5pKB8kqcDUyJ6UsWMGxnY9DFqqsm`)  
-        ├── `Phòng CTHV` (`1Sscq4pIymQBrZUqofUZHJ1iMWB1tvi5f`)  
-        ├── `Phòng HCNS` (`1rClozZWZONjtSVPh_b_PaHbGrJtSHP4Z`)  
-        ├── `Phòng HTQT` (`17BeD7GoEce14aHN5PnRtKjtDCmYTkOdE`)  
-        ├── `Phòng MKT&TT` (`1WqPPc17F3WEXMh6u4XNo2imJYQ6nI6bf`)  
-        ├── `Phòng Tuyển sinh` (`1jMjN3FozOOMR0nXIU3gnc_WRkxurALCn`)  
-        ├── `Phòng Tài chính - Kế toán` (`1hgA11hwo2ig8t3remeTeOutBTrYOVWwH`)  
-        ├── `Phòng Đào tạo` (`14dYQxruL3N7ACLcVGXy2b9VefTWYyQj2`)  
-        └── `Trợ lý BLĐ` (`1QnSj4O0gC4D3gCdUrhHDxV6bDMHePC-P`)  
+        ├── `01. Ban lãnh đạo` (`1n07pGKWtkb2SfJeHsHpi2igOLFlMDO4y`)  
+        ├── `02. Phòng MKT&TT` (`1WqPPc17F3WEXMh6u4XNo2imJYQ6nI6bf`)  
+        ├── `03. Phòng Tài chính - Kế toán` (`1hgA11hwo2ig8t3remeTeOutBTrYOVWwH`)  
+        ├── `04. Ban Trợ lý` (`1QnSj4O0gC4D3gCdUrhHDxV6bDMHePC-P`)  
+        ├── `05. Phòng Đào tạo` (`14dYQxruL3N7ACLcVGXy2b9VefTWYyQj2`) – có thư mục con `00A. Part time` (HĐDV giáo viên)  
+        ├── `06. Phòng HTQT` (`17BeD7GoEce14aHN5PnRtKjtDCmYTkOdE`)  
+        ├── `07. Phòng HCNS` (`1rClozZWZONjtSVPh_b_PaHbGrJtSHP4Z`)  
+        ├── `08. Phòng CTHV` (`1Sscq4pIymQBrZUqofUZHJ1iMWB1tvi5f`)  
+        ├── `09. Phòng Tuyển sinh` (`1jMjN3FozOOMR0nXIU3gnc_WRkxurALCn`)  
+        ├── `10. Chi nhánh Hồ Chí Minh` (`15PNi5pKB8kqcDUyJ6UsWMGxnY9DFqqsm`)  
+        ├── `11. Chi nhánh Đà Nẵng` (tạo 03/12/2026)  
+        └── `12. BLA Tech` (`1C8eg1wEZ0uISJSmM9fNKMVlI4YJ0mee5`)  
 
-*Trong mỗi thư mục phòng ban: Tạo thư mục riêng cho nhân sự theo cú pháp `[Họ và tên] - [Vị trí]`.*
+*Trong mỗi thư mục phòng ban (sắp xếp lại 03/12/2026, cùng chuẩn với thư mục scan): `00. Nhân sự nghỉ việc` + mỗi nhân sự 1 thư mục `[Mã NV] [Họ và tên]` (VD `BLA-0xxx Nguyễn Văn A`); tên file theo chuẩn bên dưới (bản soạn thảo là Google Docs/Word nên không có đuôi .pdf). Các thư mục gom cũ (VD "CÁC CÔ CŨ", "Thực tập sinh MKT") giữ nguyên; nhân sự bên trong được đổi tên, ai đã nghỉ thì chuyển vào 00. Công cụ: Apps Script `lapKeHoachST` → `thucHienST` (tab `KeHoachST`), bản lưu `dau-ra/apps-script-sap-xep-soan-thao.js`.*
 
 Bản scan đã ký: `01. Hợp đồng lao động của nhân viên` › `02. Bản scan lưu trữ` (`1aN19RlF5z-1TYp8ArZyRUIJ8qRHEe4SV`) › thư mục phòng ban › `[Mã NV] [Họ và tên]`. PC tự tải scan.
 
