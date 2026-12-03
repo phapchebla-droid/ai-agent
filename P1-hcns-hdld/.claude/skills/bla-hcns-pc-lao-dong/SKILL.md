@@ -83,6 +83,8 @@ Hợp đồng sau khi tạo phải được lưu trữ đúng thư mục tại:
 
 *Trong mỗi thư mục phòng ban: Tạo thư mục riêng cho nhân sự theo cú pháp `[Họ và tên] - [Vị trí]`.*
 
+Bản scan đã ký: `01. Hợp đồng lao động của nhân viên` › `02. Bản scan lưu trữ` (`1aN19RlF5z-1TYp8ArZyRUIJ8qRHEe4SV`) › thư mục phòng ban (VD `10. BLA Tech`) › `[Họ và tên]`. PC tự tải scan. **Ô "Link scan hợp đồng" trên HĐ điện tử HRM = link thư mục scan của nhân sự** (không gắn thư mục soạn thảo, không gắn link file – PC chốt 03/12/2026).
+
 ### 3.4. Tiêu chí nghiệm thu hoàn thành (Definition of Done - DoD)
 1. **Hồ sơ HRM**: Nhân sự đã được cập nhật đầy đủ thông tin cá nhân, hồ sơ chức danh và sinh Mã nhân sự.
 2. **Bộ hợp đồng Google Doc**: Đầy đủ các văn bản cần thiết (HĐLĐ + Phụ lục lương + Cam kết NDA + Cam kết đào tạo HOẶC HĐDV), đúng biểu mẫu pháp lý của tập đoàn, điền chính xác 100% dữ liệu.
