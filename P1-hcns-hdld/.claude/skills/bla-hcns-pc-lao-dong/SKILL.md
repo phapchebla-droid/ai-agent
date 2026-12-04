@@ -72,22 +72,21 @@ Hợp đồng sau khi tạo phải được lưu trữ đúng thư mục tại:
         ├── `01. Ban lãnh đạo` (`1n07pGKWtkb2SfJeHsHpi2igOLFlMDO4y`)  
         ├── `02. Phòng MKT&TT` (`1WqPPc17F3WEXMh6u4XNo2imJYQ6nI6bf`)  
         ├── `03. Phòng Tài chính - Kế toán` (`1hgA11hwo2ig8t3remeTeOutBTrYOVWwH`)  
-        ├── `04. Ban Trợ lý` (`1QnSj4O0gC4D3gCdUrhHDxV6bDMHePC-P`)  
-        ├── `05. Phòng Đào tạo` (`14dYQxruL3N7ACLcVGXy2b9VefTWYyQj2`) – có thư mục con `00A. Part time` (HĐDV giáo viên)  
-        ├── `06. Phòng HTQT` (`17BeD7GoEce14aHN5PnRtKjtDCmYTkOdE`)  
-        ├── `07. Phòng HCNS` (`1rClozZWZONjtSVPh_b_PaHbGrJtSHP4Z`)  
-        ├── `08. Phòng CTHV` (`1Sscq4pIymQBrZUqofUZHJ1iMWB1tvi5f`)  
-        ├── `09. Phòng Tuyển sinh` (`1jMjN3FozOOMR0nXIU3gnc_WRkxurALCn`)  
-        ├── `10. Chi nhánh Hồ Chí Minh` (`15PNi5pKB8kqcDUyJ6UsWMGxnY9DFqqsm`)  
-        ├── `11. Chi nhánh Đà Nẵng` (tạo 03/12/2026)  
-        └── `12. BLA Tech` (`1C8eg1wEZ0uISJSmM9fNKMVlI4YJ0mee5`)  
+        ├── `04. Phòng Đào tạo` (`14dYQxruL3N7ACLcVGXy2b9VefTWYyQj2`) – có thư mục con `00A. Part time` (HĐDV giáo viên)  
+        ├── `05. Phòng HTQT` (`17BeD7GoEce14aHN5PnRtKjtDCmYTkOdE`)  
+        ├── `06. Phòng HCNS` (`1rClozZWZONjtSVPh_b_PaHbGrJtSHP4Z`)  
+        ├── `07. Phòng CTHV` (`1Sscq4pIymQBrZUqofUZHJ1iMWB1tvi5f`)  
+        ├── `08. Phòng Tuyển sinh` (`1jMjN3FozOOMR0nXIU3gnc_WRkxurALCn`)  
+        ├── `09. Chi nhánh Hồ Chí Minh` (`15PNi5pKB8kqcDUyJ6UsWMGxnY9DFqqsm`)  
+        ├── `10. Chi nhánh Đà Nẵng` (tạo 03/12/2026)  
+        └── `11. BLA Tech` (`1C8eg1wEZ0uISJSmM9fNKMVlI4YJ0mee5`)  
 
 *Trong mỗi thư mục phòng ban (sắp xếp lại 03/12/2026, cùng chuẩn với thư mục scan): `00. Nhân sự nghỉ việc` + mỗi nhân sự 1 thư mục `[Mã NV] [Họ và tên]` (VD `BLA-0xxx Nguyễn Văn A`); tên file theo chuẩn bên dưới (bản soạn thảo là Google Docs/Word nên không có đuôi .pdf). Các thư mục gom cũ (VD "CÁC CÔ CŨ", "Thực tập sinh MKT") giữ nguyên; nhân sự bên trong được đổi tên, ai đã nghỉ thì chuyển vào 00. Công cụ: Apps Script `lapKeHoachST` → `thucHienST` (tab `KeHoachST`), bản lưu `dau-ra/apps-script-sap-xep-soan-thao.js`.*
 
 Bản scan đã ký: `01. Hợp đồng lao động của nhân viên` › `02. Bản scan lưu trữ` (`1aN19RlF5z-1TYp8ArZyRUIJ8qRHEe4SV`) › thư mục phòng ban › `[Mã NV] [Họ và tên]`. PC tự tải scan.
 
 **Chuẩn thư mục scan (sắp xếp lại 03/12/2026):**
-- Phòng ban (theo phòng cấp 1 trên HRM; các Ban con gộp vào phòng mẹ): `01. Ban lãnh đạo` · `02. Phòng MKT&TT` · `03. Phòng Tài chính - Kế toán` · `04. Ban Trợ lý` · `05. Phòng Đào tạo` · `06. Phòng HTQT` (gồm Ban Đối ngoại, Ban Tư vấn) · `07. Phòng HCNS` (gồm Ban Pháp chế & KSNB, Ban IT, Ban HC-NS) · `08. Phòng CTHV` · `09. Phòng Tuyển sinh` (gồm Ban TS 1–4) · `10. Chi nhánh Hồ Chí Minh` · `11. Chi nhánh Đà Nẵng` · `12. BLA Tech`.
+- Phòng ban (theo phòng cấp 1 trên HRM; các Ban con gộp vào phòng mẹ): `01. Ban lãnh đạo` · `02. Phòng MKT&TT` · `03. Phòng Tài chính - Kế toán` · `04. Phòng Đào tạo` · `05. Phòng HTQT` (gồm Ban Đối ngoại, Ban Tư vấn) · `06. Phòng HCNS` (gồm Ban Pháp chế & KSNB, Ban IT, Ban HC-NS) · `07. Phòng CTHV` · `08. Phòng Tuyển sinh` (gồm Ban TS 1–4) · `09. Chi nhánh Hồ Chí Minh` · `10. Chi nhánh Đà Nẵng` · `11. BLA Tech`.
 - Trong mỗi phòng: `00. Nhân sự nghỉ việc` (nhân sự nghỉ → chuyển thư mục của họ vào đây) + mỗi nhân sự 1 thư mục `BLA-0xxx Nguyễn Văn A`. Nhân sự có HĐ với cả 2 pháp nhân giữ thư mục con `HĐ với BLA` / `HĐ với BLA Academy`.
 - Tên file: `[Loại VB] [lần N] [(pháp nhân)] - [Họ tên].pdf`, VD `HĐLĐ lần 2 - Nguyễn Văn A.pdf`, `HĐLĐ KXĐTH (BLA Academy) - Nguyễn Văn A.pdf`, `QĐ chấm dứt HĐLĐ + Đơn xin nghỉ (BLA) - Nguyễn Văn A.pdf`, `CKBM - …`, `HĐTV lần 1 - …`, `HĐDV lần 1 - …`, `Phụ lục HĐLĐ - …`, `QĐ bổ nhiệm số 236.26 - …`. Số lần đếm riêng theo loại HĐ và pháp nhân. Viết đầy đủ chứng chỉ: `Chứng chỉ sư phạm - …` (không viết CCSP), `Chứng chỉ quản lý - …` (không viết CCQL).
 - Công cụ: Apps Script "Untitled project" (tài khoản phapche.bla) – `lapKeHoach` (chỉ đọc, ghi tab KeHoach) → `thucHien` (làm theo KeHoach, chạy lại được) → `ganLinkData` (tab LinkHRM). Bản lưu: `dau-ra/apps-script-sap-xep-scan.js` (chỉ máy). Sheet kiểm kê/kế hoạch: `1SRZIOfFPhiOvY7uThKCGE4QF-YEft83eCTRLFpkAoNw`. **Ô "Link scan hợp đồng" trên HĐ điện tử HRM = link thư mục scan của nhân sự** (không gắn thư mục soạn thảo, không gắn link file – PC chốt 03/12/2026).
