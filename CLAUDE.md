@@ -22,7 +22,7 @@ Bản đồ tri thức Pháp chế & HCNS (link Drive/ERP tới quy trình, văn
 
 | Nhánh | Thư mục | Session | Trạng thái |
 |---|---|---|---|
-| P1 · HCNS & HĐLĐ | `P1-hcns-hdld/` | 1.1 Nhân sự mới · 1.2 Tái ký · 1.3 QĐ nhân sự & báo cáo LĐ | 1.1, 1.2 tự động; 1.3 theo lệnh |
+| P1 · HCNS & HĐLĐ | `P1-hcns-hdld/` | 1.1 Nhân sự mới · 1.2 Tái ký · 1.3 QĐ nhân sự & báo cáo LĐ · 1.4 Báo cáo công việc · 1.5 HĐLĐ/HĐDV không theo mẫu | 1.1, 1.2 tự động; 1.3, 1.4, 1.5 theo lệnh |
 | P2 · Hợp đồng & đối tác | `P2-hop-dong-doi-tac/` | 2.1 Duyệt HĐ học viên CTR · 2.2 Rà soát HĐ kinh tế · 2.3 Chấm dứt, thanh lý | SOP khung, chờ chạy thử (21/11/2026) |
 | P3 · Quản trị & điều hành | `P3-quan-tri-dieu-hanh/` | 3.1 Văn bản BĐH · 3.2 Thủ tục hành chính & giấy phép · 3.3 Báo cáo định kỳ & KTKS · 3.4 BLA Germany | 3.1 đã chạy thử; 3.2, 3.3, 3.4 SOP khung, chờ chạy thử |
 
@@ -41,7 +41,7 @@ Khi làm việc thuộc nhánh nào → đọc `CLAUDE.md` và SOP của nhánh 
 |---|---|---|---|
 | Khởi tạo dự án | `bla-hcns-pc-khoi-tao-du-an` | `.claude/skills/` (chung) | Tạo dự án/agent mới, tạo skill mới đúng chuẩn |
 | Thẩm định hợp đồng | `bla-hcns-pc-tham-dinh-hd` | `.claude/skills/` (chung) | Rà soát 5 bước, lập Legal Review Memo |
-| HCNS & lao động | `bla-hcns-pc-lao-dong` | `P1-hcns-hdld/.claude/skills/` | HĐLĐ, phụ lục lương, NDA, cam kết đào tạo, QĐ nhân sự (kiến thức chung) |
+| HCNS & lao động | `bla-hcns-pc-lao-dong` | `P1-hcns-hdld/.claude/skills/` | HĐLĐ, phụ lục lương, NDA, cam kết đào tạo, QĐ nhân sự (kiến thức chung); soạn HĐLĐ/HĐDV không theo mẫu (P1 · 1.5) |
 | Nhân sự mới (P1 · 1.1) | `bla-hcns-pc-nhan-su-moi` | `P1-hcns-hdld/.claude/skills/` | Form → HRM → HĐTV/HĐDV + CKBM → Drive → HĐ điện tử → Todolist (lịch 9h) |
 | Tái ký HĐ (P1 · 1.2) | `bla-hcns-pc-tai-ky-hdld` | `P1-hcns-hdld/.claude/skills/` | Lọc HĐ sắp hết hạn → review → HĐ mới / chấm dứt |
 | Duyệt HĐ học viên CTR (P2 · 2.1) | `bla-hcns-pc-duyet-hd-ctr` | `P2-hop-dong-doi-tac/.claude/skills/` | Quét hàng đợi "Chờ pháp chế rà" trên CTR |
