@@ -1,11 +1,11 @@
 # SOP 1.5 – Soạn HĐLĐ / HĐDV không theo mẫu
 
-> Trạng thái: **KHUNG – chờ trao đổi, chưa chạy thử** (dựng 04/12/2026).
+> Trạng thái: **ĐÃ CHỐT QUY TRÌNH – chờ chạy thử lần đầu** (dựng 04/12/2026; PC chốt 4 điểm cùng ngày).
 > Kích hoạt: **chỉ khi được giao** (theo lệnh) – không quét, không đặt lịch.
 > Skill dùng: `bla-hcns-pc-lao-dong` (kiến thức HĐLĐ chung); khi cần rà rủi ro sâu → `bla-hcns-pc-tham-dinh-hd`.
 
 ## 1. Mục tiêu
-Một số người lao động có thỏa thuận riêng nên HĐ không dùng được mẫu chuẩn của luồng 1.1/1.2 (VD: HĐLĐ có điều khoản lương/thưởng/thời giờ làm việc đặc thù, HĐ dịch vụ với chuyên gia/cộng tác viên có phạm vi, phí, nghiệm thu riêng). Claude soạn HĐ theo đúng thỏa thuận và **lưu trong thư mục của nhân sự đó**.
+Một số người lao động có thỏa thuận riêng nên HĐ không dùng được mẫu chuẩn của luồng 1.1/1.2 (VD: HĐLĐ có điều khoản lương/thưởng/thời giờ làm việc đặc thù, HĐ dịch vụ với chuyên gia/cộng tác viên có phạm vi, phí, nghiệm thu riêng). Claude soạn HĐ theo đúng thỏa thuận, **lưu trong thư mục của nhân sự đó** và tạo HĐ điện tử trên HRM.
 
 ## 2. Đầu vào (người giao cung cấp)
 
@@ -16,35 +16,30 @@ Một số người lao động có thỏa thuận riêng nên HĐ không dùng 
 | Nội dung thỏa thuận riêng | Có | Công việc/phạm vi, thời hạn, lương/phí, cách trả, thời giờ làm việc, địa điểm, điều khoản đặc biệt |
 | Tài liệu kèm theo | Không | Email/tin nhắn thỏa thuận, bản HĐ cũ, đề xuất của phòng ban |
 
-Thiếu thông tin bắt buộc → hỏi một lần, dạng bảng.
+Thiếu thông tin bắt buộc → hỏi một lần, dạng bảng. Đủ thông tin → làm luôn tới hết bước 6, không trình phương án trước.
 
 ## 3. Các bước
 
-| Bước | Việc | Ghi dữ liệu? |
-|---|---|---|
-| 1. Tra cứu | Tra HRM (`/hrm/employees?status=active`): mã NV, phòng ban cấp 1, chức danh, HĐ đang có. Xác định số lần HĐ theo loại và pháp nhân (để đặt tên file) | Không |
-| 2. Chọn khung | Lấy mẫu gần nhất trong `00. Mẫu Hợp đồng, Cam kết` (`1PdZHxQESOAVOd1GznM3hV0pTjlxAj5Vo`) làm khung (thông tin các bên, điều khoản chung) rồi viết lại phần thỏa thuận riêng. Không có mẫu gần → soạn mới | Không |
-| 3. Rà pháp lý | HĐLĐ: đủ nội dung bắt buộc tại Điều 21 BLLĐ 2019. HĐDV: theo Điều 513–521 BLDS 2015. **Cảnh báo HĐDV "trá hình"**: nếu có việc làm, trả công và chịu quản lý, điều hành thì vẫn bị coi là HĐLĐ (khoản 1 Điều 13 BLLĐ 2019) → báo rủi ro (BHXH, thuế TNCN). Điều khoản trái luật/bất lợi cho NLĐ dưới mức luật → báo, không tự sửa thỏa thuận | Không |
-| 4. Trình phương án | Trình trong chat: mẫu làm khung, các điều khoản thay đổi/thêm so với mẫu, rủi ro, tên file, thư mục lưu | Không |
-| 5. Tạo file | Khi PC đồng ý: tạo Google Docs **trực tiếp trên Drive** (không dựng Word rồi tải lên) trong `01. Bản soạn thảo` › phòng ban › `[Mã NV] [Họ và tên]`. Chưa có thư mục nhân sự → tạo theo chuẩn này | Có – xác nhận |
-| 6. Báo cáo | Gửi link file; ghi `nhat-ky/YYYY-MM-DD.md` (loại HĐ, link, điểm đặc thù đã soạn) | — |
+| Bước | Việc |
+|---|---|
+| 1. Tra cứu | Tra HRM (`/hrm/employees?status=active`): mã NV, phòng ban cấp 1, chức danh, HĐ đang có. Xác định số lần HĐ theo loại và pháp nhân (để đặt tên file) |
+| 2. Chọn khung | Lấy mẫu gần nhất trong `00. Mẫu Hợp đồng, Cam kết` (`1PdZHxQESOAVOd1GznM3hV0pTjlxAj5Vo`) làm khung (thông tin các bên, điều khoản chung). Phần thỏa thuận riêng: tra **kho điều khoản** `mau/kho-dieu-khoan-dac-thu.md` trước, có điều khoản phù hợp thì dùng lại, không có thì soạn mới |
+| 3. Rà pháp lý | HĐLĐ: đủ nội dung bắt buộc tại Điều 21 BLLĐ 2019. HĐDV: theo Điều 513–521 BLDS 2015. **Cảnh báo HĐDV "trá hình"**: có việc làm, trả công và chịu quản lý, điều hành thì vẫn bị coi là HĐLĐ (khoản 1 Điều 13 BLLĐ 2019) → rủi ro BHXH, thuế TNCN. Điều khoản trái luật/dưới mức luật cho NLĐ → vẫn soạn theo thỏa thuận nhưng **ghi rõ cảnh báo** khi báo cáo, không tự đổi thỏa thuận |
+| 4. Tạo file | Tạo Google Docs **trực tiếp trên Drive** (không dựng Word rồi tải lên) trong `01. Bản soạn thảo` › phòng ban › `[Mã NV] [Họ và tên]`. Chưa có thư mục nhân sự → tạo theo chuẩn mục 3.3 skill lao động. Kèm phụ lục lương / CKBM nếu thỏa thuận có |
+| 5. HĐ điện tử HRM | Tạo mới HĐ trên HRM như SOP 1.1 mục "Tạo mới HĐ": Mã HĐ = số HĐ trên file; Ngày ký = ngày bắt đầu; Trạng thái `Chờ ký / Chờ duyệt`; Loại HĐ, thời hạn, ngày bắt đầu/kết thúc theo HĐ; lương/phí theo thỏa thuận (gán cả ô lương ẩn của form `hrm-working-contract-store`, xem SOP 1.1 mục lỗi ô lương); Link scan = **thư mục SCAN của nhân sự** trong `02. Bản scan lưu trữ` › phòng ban › `[Mã NV] [Họ tên]` (chưa có → để trống, ghi chú "chờ thư mục scan"); Ghi chú = "AI tạo (luồng 1.5 – HĐ không theo mẫu). Pháp nhân: … Thư mục hồ sơ: <link soạn thảo>". Tạo xong mở `/hrm-working-contract/<id>` kiểm tra |
+| 6. Báo cáo & kho | Báo trong chat: link file, mã HĐ điện tử, các điều khoản khác mẫu, cảnh báo pháp lý (nếu có). Ghi `nhat-ky/YYYY-MM-DD.md`. Điều khoản mới soạn có thể dùng lại → thêm vào kho điều khoản (đã bỏ tên người, số tiền) |
 
+**Không ghi Todolist** cho luồng này (PC chốt 04/12/2026).
 **Không tự nhập**: số CCCD/hộ chiếu, MST cá nhân, số sổ BHXH, số tài khoản ngân hàng → để trống cho HCNS điền.
 
 ## 4. Đầu ra
-- File Google Docs trong thư mục soạn thảo của nhân sự, tên theo chuẩn mục 3.3 skill lao động (không đuôi .pdf), VD:
-  - `HĐLĐ lần 2 - Nguyễn Văn A`
-  - `HĐDV lần 1 (BLA Academy) - Nguyễn Văn A`
-- Kèm phụ lục lương / CKBM nếu thỏa thuận có (hỏi khi chưa rõ).
-- Danh sách điều khoản khác mẫu + rủi ro (trong chat và nhật ký).
+- File Google Docs trong thư mục soạn thảo của nhân sự, tên theo chuẩn mục 3.3 skill lao động (không đuôi .pdf), VD `HĐLĐ lần 2 - Nguyễn Văn A`, `HĐDV lần 1 (BLA Academy) - Nguyễn Văn A`.
+- HĐ điện tử trên HRM, trạng thái `Chờ ký / Chờ duyệt`.
+- Báo cáo trong chat + nhật ký; kho điều khoản được bổ sung (nếu có điều khoản mới).
 
-## 5. Quyền tự động & giới hạn
-- Không có ủy quyền tự động: áp dụng quy tắc 6.1 của `../../CLAUDE.md` – trình trước, tạo file khi được đồng ý.
+## 5. Ủy quyền (PC chốt 04/12/2026)
+Ngoại lệ cho quy tắc 6.1 "Xác nhận trước khi ghi" của `../../CLAUDE.md`, **chỉ trong luồng 1.5 và chỉ khi PC giao việc**:
+- Được làm luôn, không trình phương án trước: tạo thư mục nhân sự, tạo file HĐ (và phụ lục/CKBM kèm theo) trong `01. Bản soạn thảo`; tạo HĐ điện tử trên HRM; ghi kho điều khoản.
+- Giữ nguyên quy tắc 6.2–6.5: không gõ số giấy tờ/MST/BHXH/STK; không xóa; dữ liệu mật; HRM–Sheet lệch thì báo.
 - Không sửa file mẫu gốc; không đổi nội dung thỏa thuận đã chốt giữa công ty và NLĐ – chỉ cảnh báo.
-- Không xóa file/thư mục.
-
-## 6. Việc cần trao đổi trước khi chạy thử
-1. Khi giao việc có được tạo file luôn (bỏ bước 4 trình phương án) không?
-2. Có tạo HĐ điện tử trên HRM (như luồng 1.1) cho các HĐ này không?
-3. Có ghi một dòng Todolist (`[1.5] …`, trạng thái `AI đã làm - chờ kiểm tra`) không?
-4. Có cần lưu kho "điều khoản đặc thù hay dùng" để lần sau soạn nhanh hơn không?
+- Thao tác ngoài các bước trên (sửa hồ sơ nhân sự, tạo Lương trên HRM, sửa HĐ cũ…) → hỏi trước.

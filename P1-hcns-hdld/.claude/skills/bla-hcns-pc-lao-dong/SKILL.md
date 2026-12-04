@@ -103,7 +103,8 @@ Bản scan đã ký: `01. Hợp đồng lao động của nhân viên` › `02. 
 - HĐ dịch vụ giảng dạy (giáo viên bán thời gian/online, BLA Academy): tái ký không theo lộ trình trên – thời hạn và phí/giờ theo quyết định review Pháp chế nhập trên Sheet (SOP 1.2 mục 6c).
 
 ## 4a. HĐLĐ / HĐDV không theo mẫu (P1 · 1.5 – chỉ khi được giao)
-- Quy trình: `P1-hcns-hdld/mau/sop-1.5-hd-khong-theo-mau.md`. NLĐ có thỏa thuận riêng → lấy mẫu gần nhất làm khung, viết lại phần thỏa thuận riêng → rà (Điều 21 BLLĐ 2019 cho HĐLĐ; Điều 513–521 BLDS 2015 cho HĐDV; cảnh báo HĐDV có quản lý, điều hành, trả lương thì bị coi là HĐLĐ – khoản 1 Điều 13 BLLĐ 2019) → trình PC → tạo Google Docs trong thư mục `[Mã NV] [Họ tên]` của nhân sự (mục 3.3), đặt tên file theo chuẩn mục 3.3.
+- Quy trình: `P1-hcns-hdld/mau/sop-1.5-hd-khong-theo-mau.md`. NLĐ có thỏa thuận riêng → lấy mẫu gần nhất làm khung, viết lại phần thỏa thuận riêng → rà (Điều 21 BLLĐ 2019 cho HĐLĐ; Điều 513–521 BLDS 2015 cho HĐDV; cảnh báo HĐDV có quản lý, điều hành, trả lương thì bị coi là HĐLĐ – khoản 1 Điều 13 BLLĐ 2019) → tạo Google Docs trong thư mục `[Mã NV] [Họ tên]` của nhân sự (mục 3.3), đặt tên file theo chuẩn mục 3.3 → tạo HĐ điện tử HRM → báo trong chat. Giao là làm luôn (không trình trước), không ghi Todolist (PC chốt 04/12/2026).
+- Kho điều khoản đặc thù: `P1-hcns-hdld/mau/kho-dieu-khoan-dac-thu.md` – tra trước khi soạn, bổ sung sau khi soạn (bỏ tên người, số tiền).
 
 ## 5. Quyết định nhân sự & Báo cáo Nhà nước
 - Soạn thảo Quyết định khen thưởng (thưởng nóng tuyển sinh, thưởng đóng góp).
