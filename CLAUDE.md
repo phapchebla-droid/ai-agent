@@ -25,6 +25,7 @@ Bản đồ tri thức Pháp chế & HCNS (link Drive/ERP tới quy trình, văn
 | P1 · HCNS & HĐLĐ | `P1-hcns-hdld/` | 1.1 Nhân sự mới · 1.2 Tái ký · 1.3 QĐ nhân sự & báo cáo LĐ · 1.4 Báo cáo công việc · 1.5 HĐLĐ/HĐDV không theo mẫu | 1.1, 1.2 tự động; 1.3, 1.4, 1.5 theo lệnh |
 | P2 · Hợp đồng & đối tác | `P2-hop-dong-doi-tac/` | 2.1 Duyệt HĐ học viên CTR · 2.2 Rà soát HĐ kinh tế · 2.3 Chấm dứt, thanh lý | SOP khung, chờ chạy thử (21/11/2026) |
 | P3 · Quản trị & điều hành | `P3-quan-tri-dieu-hanh/` | 3.1 Văn bản BĐH · 3.2 Thủ tục hành chính & giấy phép · 3.3 Báo cáo định kỳ & KTKS · 3.4 BLA Germany | 3.1 đã chạy thử; 3.2, 3.3, 3.4 SOP khung, chờ chạy thử |
+| P4 · Quy định pháp luật & tư vấn pháp lý | `P4-tu-van-phap-ly/` | 4.1 Cập nhật & đánh giá tác động VBPL mới · 4.2 Tư vấn pháp lý theo yêu cầu · 4.3 Danh mục VBPL áp dụng (tủ luật) | SOP khung, chờ trao đổi (05/12/2026) |
 
 Khi làm việc thuộc nhánh nào → đọc `CLAUDE.md` và SOP của nhánh đó trước.
 
@@ -49,6 +50,7 @@ Khi làm việc thuộc nhánh nào → đọc `CLAUDE.md` và SOP của nhánh 
 | Văn bản điều hành BĐH (P3 · 3.1) | `bla-hcns-pc-van-ban-bdh` | `P3-quan-tri-dieu-hanh/.claude/skills/` | Soạn TB/QĐ/CV-BĐH → sổ 00C → tải scan lên HRM, đăng thông báo |
 | Quản trị & điều hành | `bla-hcns-pc-quan-tri-dn` | `P3-quan-tri-dieu-hanh/.claude/skills/` | QĐ ban hành quy trình, HĐQT/ĐHĐCĐ, tăng vốn, ĐKKD |
 | BLA Germany & quốc tế | `bla-hcns-pc-germany` | `P3-quan-tri-dieu-hanh/.claude/skills/` | GmbH, chuyển nhượng vốn, mô hình BLA–AVT, TELC |
+| Quy định pháp luật & tư vấn (P4) | `bla-hcns-pc-tu-van-phap-ly` | `P4-tu-van-phap-ly/.claude/skills/` | Cập nhật luật mới, đánh giá tác động, tư vấn pháp lý khung 6 phần, tra hiệu lực/tủ luật |
 
 > Sửa skill: sửa thẳng `SKILL.md` tại vị trí ở bảng trên (hoặc nhờ Claude sửa), mở phiên mới để nạp lại. Skill của dự án chỉ tự hiện khi mở phiên trong thư mục dự án đó (hoặc khi làm việc với file trong đó).
 
