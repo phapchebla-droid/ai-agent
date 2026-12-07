@@ -38,6 +38,13 @@ Hạn và cách nộp có thể đổi theo công văn từng kỳ → ghi vào 
    - HCM (phần mềm): người dùng tự đăng nhập; Claude chỉ hỗ trợ chuẩn bị số liệu nhập, không bấm nộp.
 7. **Lưu & cập nhật**: bản đã nộp (PDF) vào kho; ghi trạng thái "Đã nộp" + link vào tab `Năm YYYY` của Sheet Báo cáo định kỳ (xin xác nhận trước khi ghi); nhật ký `nhat-ky/YYYY-MM-DD.md`.
 
+## A1. Ghi nhận lần chạy đầu – kỳ cả năm 2026, Hà Nội (07/12/2026)
+- Căn cứ kỳ: CV 6843/SGDĐT-GDTTYTNN ngày 01/12/2026 (lưu trong thư mục `Năm 2026/Hà Nội`): chốt số liệu 01/01–30/11; đơn vị được cho phép trong kỳ tính từ ngày QĐ có hiệu lực; gửi PDF có ký, đóng dấu + biểu Excel/Word qua email chuyên viên Sở ghi trong CV, tiêu đề "[Tên đơn vị] - Báo cáo định kỳ năm YYYY".
+- Mẫu: PC chọn dùng **mẫu kỳ 6 tháng** (báo cáo M1 .docx + biểu Mẫu 1a/1b .xlsx) dù CV có link biểu mẫu mới. Mẫu 6 tháng của TTNN BLA nằm trong `Năm 2026/Hà Nội`; của BLA Academy nằm trong thư mục "Báo cáo đào tạo" `1xEMliu-dVBpsUTBJHZj_gMpCxFPjnYo4`.
+- **TTNN BLA (HN) ngừng hoạt động từ 04/05/2026** do hết hạn QĐ cho phép hoạt động 1063/QĐ-SGDĐT → số liệu cả năm = số liệu báo cáo 6 tháng (cả học viên và Mẫu 1b), mục 2.5 ghi rõ "từ 04/05/2026 hoạt động đào tạo chuyển sang TTNN BLA Academy". BLA Academy (QĐ 947/QĐ-UBND ngày 23/05/2026) lấy cột "Hà Nội sau 23/5" trong Sheet PĐT.
+- Cách tạo dự thảo trên Drive: tải .docx/.xlsx mẫu (Drive `download_file_content`) → chép vào `dau-ra/3.5/` (tên không dấu) → `create_file` với `base64Content = sha256:<hash>:<đường dẫn H:/…>` để chuyển sang Google Docs/Sheets → sửa bằng `replaceAllText` (Docs) và `update_values` (Sheets). Tham chiếu tới file trong thư mục tool-results **không gửi được**, phải chép vào thư mục làm việc trước.
+- Mẫu 1a: mỗi loại lớp 1 dòng (cột R "NN lớp …", cột S số học viên), dòng đầu chứa thông tin trung tâm.
+
 ## B. Quy tắc riêng
 - Số liệu học viên, giáo viên (họ tên, CCCD, lương) là **mật**: chỉ để trên Drive/`dau-ra/3.5/`, không đưa vào file đẩy GitHub.
 - Không viện dẫn mẫu/căn cứ khác ngoài TT 21/2018 khi chưa tra nguồn chính thức; ghi "chưa xác minh".
