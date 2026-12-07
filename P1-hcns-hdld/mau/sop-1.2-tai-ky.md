@@ -167,6 +167,16 @@ Todolist: `[1.2] Đã gửi TB review [sau thử việc | tái ký] – [Họ t�
    - **Kèm TB không tiếp tục ký HĐLĐ** (PC chốt 27/11/2026 – TB trước, HĐTV sau): nhân bản mẫu TB mục 6b vào cùng thư mục, tên `TB chấm dứt HĐLĐ do hết hạn - [Họ tên]`; ngoài các chỗ thay như 6b, sửa lời văn: "không tiếp tục giao kết HĐLĐ mới **đối với vị trí [cũ]**"; thêm đoạn "Sau khi HĐLĐ nêu trên chấm dứt, Công ty và Ông/Bà thống nhất giao kết Hợp đồng thử việc đối với vị trí [mới], thời gian thử việc 60 ngày kể từ ngày [bắt đầu]…"; bàn giao công việc vị trí cũ chậm nhất ngày hết hạn; câu thanh toán bỏ "hoàn tất thủ tục BHXH"; lời chúc "tại vị trí công việc mới". Todolist nhắc PC rà lời văn.
    - Todolist ghi lưu ý: thử việc với người đang là NLĐ của Công ty – chưa xác minh.
 
+## 5a. Quy tắc làm tròn tháng thời hạn HĐ (người dùng chốt 07/12/2026)
+Áp dụng cho **mọi HĐ ký mới hoặc tái ký** (HĐLĐ XĐTH 12/24 tháng, HĐDV, HĐ không theo mẫu 1.5) – **trừ HĐ thử việc** (giữ đúng thời gian thử việc theo luật, VD 60 ngày) và HĐLĐ KXĐTH (không có ngày kết thúc).
+1. Tính ngày kết thúc thô = ngày bắt đầu + N tháng − 1 ngày.
+2. Làm tròn: ngày thô từ **15 trở đi** → **ngày cuối của tháng đó**; ngày thô **trước 15** → **ngày cuối của tháng trước**.
+   - VD: 14/12/2026 – 13/12/2027 → kết thúc **30/11/2027** · 26/12/2026 – 25/12/2027 → **31/12/2027** · 02/01/2027 – 01/01/2028 → **31/12/2027** · 21/12/2026 – 20/12/2027 → **31/12/2027**.
+3. Ngày bắt đầu giữ nguyên (không làm tròn); ô "Loại HĐ" vẫn ghi "xác định thời hạn 12/24 tháng".
+4. PC ghi ngày kết thúc cụ thể (cột X "đến dd/mm/yyyy", hoặc trong lệnh giao việc) → theo đúng PC.
+5. HRM: chọn Thời hạn theo N (12/24/…), rồi **sửa tay `end_date`** = ngày đã làm tròn; mở lại trang chi tiết HĐ kiểm tra.
+6. Lưu ý pháp lý (chưa xác minh): HĐLĐ XĐTH tối đa 36 tháng (khoản 1 Điều 20 BLLĐ 2019) → HĐ 36 tháng mà làm tròn lên sẽ vượt 36 tháng → làm tròn xuống (cuối tháng trước) và ghi Todolist cho PC.
+
 ## 6. Tạo HĐ mới (như 1.1, không có CKBM)
 1. Pháp nhân, thư mục: như mục 3 SOP 1.1. Mẫu: XĐTH hoặc KXĐTH theo cột U (hoặc R nếu U = "Theo đề xuất"). **U/R là HĐDV → làm theo mục 6c**, không dùng mục này.
 2. Nhân bản mẫu → Google Docs (cách làm như 6a SOP 1.1), tên `HĐLĐ XĐTH [12|24] tháng - [Họ tên]` / `HĐLĐ KXĐTH - [Họ tên]`. Chỉ điền chỗ trống. Mẫu XĐTH/KXĐTH gồm **HĐ + Phụ lục lương** trong cùng file.
@@ -178,7 +188,7 @@ Todolist: `[1.2] Đã gửi TB review [sau thử việc | tái ký] – [Họ t�
 | Bảng NLĐ: Người lao động / Sinh ngày / Thường trú / Địa chỉ hiện tại / Điện thoại, Email | Từ hồ sơ HRM (Academy: "Ông/Bà ……" → Ông hoặc Bà + họ tên) |
 | Số CCCD, **Tài khoản ngân hàng** | **Để trống** – HCNS điền |
 | 1.1 Loại Hợp đồng | Giữ "xác định thời hạn 12 tháng" hoặc sửa "24 tháng"; KXĐTH theo mẫu riêng |
-| 1.2 Thời gian "Từ ngày … đến hết ngày …" | Ngày bắt đầu → (bắt đầu + 12/24 tháng − 1 ngày) |
+| 1.2 Thời gian "Từ ngày … đến hết ngày …" | Ngày bắt đầu → ngày kết thúc **làm tròn tháng theo mục 5a** (bắt đầu + 12/24 tháng − 1 ngày, rồi làm tròn) |
 | 1.4 Chức danh / 1.5 Bộ phận | Vị trí / Phòng ban (HRM) |
 | 3.1.1 "Mức lương cơ bản: 5.400.000" (HĐ) và "Mức lương cơ bản" (PL) | Mức BH (2a SOP 1.1) + bằng chữ; quản lý → 6.000.000 |
 | PL – "Căn cứ HĐLĐ số … ký ngày … giữa … và Ông/Bà …", "HĐLĐ số …" (các chỗ trong Điều 2) | Số HĐ mới + ngày ký + họ tên |
@@ -193,7 +203,7 @@ Todolist: `[1.2] Đã gửi TB review [sau thử việc | tái ký] – [Họ t�
    - **Ô "Số CCCD … cấp ngày: ………. tại: ……" và "……… Email: ………" trong bảng: `replaceAllText` KHÔNG khớp** → dùng `deleteContentRange` + `insertText` theo vị trí ký tự (tính offset trong ô). Phần số CCCD (6 ký tự "…" đầu) giữ nguyên để HCNS điền.
    - SĐT trên Form có thể mất số 0 đầu → thêm "0".
 4. HRM → Tạo mới HĐ: danh sách nhân sự (`/hrm/employees?status=active&page=N`, tìm dòng có mã NV – **không lọc bằng SĐT trên URL**) → link "Tạo mới HĐ" trên dòng đó → hộp "Thêm mới HĐ nhân viên …" (form `hrm-working-contract-store`).
-   - Mã HĐ = số HĐ mới; Ngày ký = Ngày bắt đầu = ngày bắt đầu HĐ mới; Trạng thái `Chờ ký / Chờ duyệt`; Loại = `Chính thức`; Thời hạn `12`/`24`/`0` (không xác định) → ngày kết thúc tự tính; Link scan = **link thư mục SCAN của nhân sự** trong `02. Bản scan lưu trữ` (`1aN19RlF5z-1TYp8ArZyRUIJ8qRHEe4SV`) › [phòng ban, VD `04. Phòng Đào tạo`] › `[Mã NV] [Họ tên]` (VD `BLA-0xxx Nguyễn Văn A`; chưa có thì tạo; chuẩn đặt tên: skill bla-hcns-pc-lao-dong mục 3.3) – KHÔNG gắn thư mục soạn thảo, không gắn link từng file (PC chốt 03/12/2026); chưa có thư mục scan → để trống, ghi chú "chờ thư mục scan", gắn khi PC báo đã ký; Ghi chú "AI tạo tự động (luồng 1.2) … Pháp nhân … Thư mục …".
+   - Mã HĐ = số HĐ mới; Ngày ký = Ngày bắt đầu = ngày bắt đầu HĐ mới; Trạng thái `Chờ ký / Chờ duyệt`; Loại = `Chính thức`; Thời hạn `12`/`24`/`0` (không xác định) → ngày kết thúc tự tính, rồi **sửa tay `end_date` theo mục 5a** (làm tròn tháng); Link scan = **link thư mục SCAN của nhân sự** trong `02. Bản scan lưu trữ` (`1aN19RlF5z-1TYp8ArZyRUIJ8qRHEe4SV`) › [phòng ban, VD `04. Phòng Đào tạo`] › `[Mã NV] [Họ tên]` (VD `BLA-0xxx Nguyễn Văn A`; chưa có thì tạo; chuẩn đặt tên: skill bla-hcns-pc-lao-dong mục 3.3) – KHÔNG gắn thư mục soạn thảo, không gắn link từng file (PC chốt 03/12/2026); chưa có thư mục scan → để trống, ghi chú "chờ thư mục scan", gắn khi PC báo đã ký; Ghi chú "AI tạo tự động (luồng 1.2) … Pháp nhân … Thư mục …".
    - Lương: Lương cơ bản = mức BH · Lương KPI = lương hiệu quả · Phụ cấp = 0 · Lương đóng BH = mức BH → Tổng thu nhập chính thức tự cộng. **Các ô hiển thị không tự đồng bộ sang ô ẩn** (`salary_basic`, `salary_kpi`, `allowance_total`, `salary_insurance`, `salary_official`, `salary_probation`) → gán trực tiếp giá trị số (không dấu chấm) cho ô ẩn trước khi bấm "Thêm mới".
    - Sau khi tạo: mở `/hrm-working-contract/<id>` kiểm tra. **"Lương đóng BHXH" hiện 0 dù đã gửi** (HRM chưa nhận trường này) → ghi Todolist nhờ HCNS kiểm tra. Tạo mới lương: AI làm luôn theo SOP 1.1 mục 6a (đã có quyền từ 27/11/2026) – cơ bản = tổng thu nhập mới (HĐTV: lương thử việc), KPI 0, BH = mức BH, phụ cấp 0, hiệu lực = ngày bắt đầu HĐ mới.
 5. Sheet: AA = link thư mục, Z = `3. AI đã làm HĐ – chờ kiểm tra`. Todolist: `[1.2] HĐLĐ … – [Họ tên] – [Phòng] – Mã NV – [link]`.
@@ -206,7 +216,7 @@ Todolist: `[1.2] Đã gửi TB review [sau thử việc | tái ký] – [Họ t�
 |---|---|
 | Mẫu & tên file | `Mẫu HĐ dịch vụ giảng dạy (trống)` Google Doc `1Mcb9VgDFyyORuftx-IBB9Yy9XkNJHZwC90PyH7ogZ4Q` → `copy_file` vào thư mục nhân sự trong **Phòng Đào tạo › `00A. Part time`** (`1jyPBcXA4oWh_Yc2-PToYjPaNSwSaNakz`), thư mục con `[Họ và tên] - [Vị trí]` (đã có thì dùng lại). Tên `HĐDV - [Họ tên] - tái ký [dd.mm.yyyy]`. Pháp nhân luôn BLA Academy. **Không** ký lại CKBM |
 | Ngày bắt đầu | Cột W; trống = ngày hết hạn HĐDV cũ + 1 |
-| Ngày kết thúc | Cột X: số tháng N → bắt đầu + N tháng − 1 ngày; "đến dd/mm/yyyy" → đúng ngày đó. X ghi khó hiểu → hỏi PC, không đoán |
+| Ngày kết thúc | Cột X: số tháng N → bắt đầu + N tháng − 1 ngày, rồi **làm tròn tháng theo mục 5a**; "đến dd/mm/yyyy" → đúng ngày đó. X ghi khó hiểu → hỏi PC, không đoán |
 | Chỗ trống | Như SOP 1.1 mục 3a: `Số: ddmmyy-HĐDV/BLA-mã NV` (ddmmyy = ngày bắt đầu mới) · "Hôm nay, ngày … tháng … năm 2026" = ngày bắt đầu mới (sửa cả năm) · Ông/Bà + họ tên · Sinh ngày · CCCD: **số để trống**, điền Ngày cấp, Nơi cấp · Thường trú · Nơi ở hiện tại · Điện thoại · Email · Tài khoản ngân hàng: **để trống** · **2.1 "từ ngày …… đến hết ngày ……"** = ngày bắt đầu / kết thúc ở trên · **3.1 Mức phí `……… VND/01 giờ`** = cột V (trống = phí cũ trên HRM), viết dạng `xxx,000` như mẫu |
 | Nguồn thông tin cá nhân | Hồ sơ HRM; thiếu thì lấy file HĐDV cũ trong thư mục nhân sự; vẫn thiếu → để "……" và ghi Todolist |
 | HRM – Tạo mới HĐ | Như SOP 1.1 mục 3a: Mã HĐ = số HĐDV mới · Ngày ký = Ngày bắt đầu · `Chờ ký / Chờ duyệt` · Loại `Chính thức` · Thời hạn: chọn `1/2/12/24/36` tháng nếu trùng N, không trùng → chọn giá trị gần nhất rồi **sửa tay Ngày kết thúc** cho đúng, ghi rõ ở Ghi chú · Link scan = **link thư mục SCAN của nhân sự** trong `02. Bản scan lưu trữ` (`1aN19RlF5z-1TYp8ArZyRUIJ8qRHEe4SV`) › [phòng ban, VD `04. Phòng Đào tạo`] › `[Mã NV] [Họ tên]` (VD `BLA-0xxx Nguyễn Văn A`; chưa có thì tạo; chuẩn đặt tên: skill bla-hcns-pc-lao-dong mục 3.3) – KHÔNG gắn thư mục soạn thảo, không gắn link từng file (PC chốt 03/12/2026); chưa có thư mục scan → để trống, ghi chú "chờ thư mục scan", gắn khi PC báo đã ký · Ô ẩn: `salary_basic` = `salary_official` = phí/giờ, các ô còn lại 0 · Ghi chú "AI tạo tự động (luồng 1.2 – tái ký HĐDV). Phí …/giờ. Thời hạn theo review PC: … Thư mục: <link>" |

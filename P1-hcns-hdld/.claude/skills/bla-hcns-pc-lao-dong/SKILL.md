@@ -21,7 +21,7 @@ Kỹ năng này hỗ trợ chuyên viên Pháp chế/HCNS BLA chuẩn hóa và t
    - Bộ luật Lao động số 45/2019/QH14.
    - Nghị định số 145/2020/NĐ-CP hướng dẫn Bộ luật Lao động.
 2. **Cơ cấu HĐLĐ chuẩn của BLA:**
-   - **Phần 1 - Hợp đồng lao động:** Thời hạn (Thử việc 1-2 tháng / Xác định thời hạn 12 tháng / Không xác định thời hạn). Ghi nhận mức lương cơ bản: **5.400.000 VNĐ/tháng** làm căn cứ trích nộp BHXH, BHYT, BHTN bắt buộc.
+   - **Phần 1 - Hợp đồng lao động:** Thời hạn (Thử việc 1-2 tháng / Xác định thời hạn 12 tháng / Không xác định thời hạn). **Ngày kết thúc HĐ ký mới/tái ký (trừ thử việc) làm tròn tháng** – ngày thô từ 15 → cuối tháng đó, trước 15 → cuối tháng trước (chốt 07/12/2026, chi tiết SOP 1.2 mục 5a). Ghi nhận mức lương cơ bản: **5.400.000 VNĐ/tháng** làm căn cứ trích nộp BHXH, BHYT, BHTN bắt buộc.
    - **Phần 2 - Phụ lục Hợp đồng (Phụ lục tiền lương):** Quy định tổng thu nhập thực nhận, bóc tách cụ thể: Lương cơ bản (5.400.000 VNĐ) + Lương hiệu quả công việc + Phụ cấp/thưởng doanh số.
    - Thời giờ làm việc: 44 giờ/tuần (Sáng 8:00 - 12:00, Chiều 13:00 - 17:00, nghỉ chiều Thứ 7 và Chủ nhật).
    - Kỳ trả lương: Ngày 10 hàng tháng.
