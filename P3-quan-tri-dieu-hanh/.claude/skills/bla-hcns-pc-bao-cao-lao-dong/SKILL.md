@@ -1,13 +1,21 @@
 ---
-name: bla-hcns-pc-bao-cao-su-dung-ld
-description: Quy trình trọn gói Báo cáo tình hình sử dụng lao động (LĐ-01, 6 tháng/lần, nộp Sở Nội vụ Hà Nội) cho BLA và BLA Academy – lập danh sách từ file BHXH + HRM, dựng file Excel theo mẫu 145 của cổng hces.vn (và mẫu cũ congvieclam.hanoi.gov.vn), nhập lên cổng, kiểm tra ô đỏ để người dùng ký/nộp. Dùng khi người dùng nhắn "báo cáo sử dụng lao động", "LĐ-01", "báo cáo 145", "nộp báo cáo lao động Hà Nội", "hces.vn", "tình hình sử dụng lao động", hoặc khi nhắc báo cáo LĐ-01 đến mốc.
+name: bla-hcns-pc-bao-cao-lao-dong
+description: Skill chung cho các báo cáo lao động định kỳ (nhóm LĐ-xx) nộp cơ quan nhà nước – hiện có module LĐ-01 Báo cáo tình hình sử dụng lao động (6 tháng/lần, Sở Nội vụ Hà Nội) cho BLA và BLA Academy; các báo cáo LĐ khác sẽ được nạp thêm khi đến kỳ. Module LĐ-01: – lập danh sách từ file BHXH + HRM, dựng file Excel theo mẫu 145 của cổng hces.vn (và mẫu cũ congvieclam.hanoi.gov.vn), nhập lên cổng, kiểm tra ô đỏ để người dùng ký/nộp. Dùng khi người dùng nhắn "báo cáo sử dụng lao động", "LĐ-01", "báo cáo 145", "nộp báo cáo lao động Hà Nội", "hces.vn", "tình hình sử dụng lao động", hoặc khi nhắc báo cáo LĐ-01 đến mốc.
 ---
 
-# Báo cáo tình hình sử dụng lao động (LĐ-01 · P3 · 3.3)
+# Báo cáo lao động định kỳ (nhóm LĐ-xx · P3 · 3.3)
 
 Kế thừa quy tắc `../../../CLAUDE.md` (P3) và gốc. Claude **chỉ nhập liệu**; **không ký, không bấm "Tiếp tục/Nộp", không nhập mật khẩu** – người dùng tự làm. Dữ liệu NLĐ (tên, CCCD, lương) là **mật**: không đưa ra dịch vụ ngoài, không ghi vào URL, không commit file Excel/nhật ký.
 
-## 1. Thông tin cố định
+## 0. Danh mục báo cáo lao động (nạp thêm khi đến kỳ)
+| Mã | Báo cáo | Trạng thái |
+|---|---|---|
+| LĐ-01 | Báo cáo tình hình sử dụng lao động (Sở Nội vụ HN, 6 tháng) | Đã có quy trình – mục 1–4 dưới đây |
+| LĐ-xx khác | Chờ người dùng nạp khi đến kỳ (đối chiếu Sheet "Báo cáo định kỳ - BLA") | Chưa có – khi nạp: thêm một module mới (mục 5, 6…) và một dòng vào bảng này |
+
+Quy tắc chung của cả nhóm: Claude chỉ nhập liệu/dựng file; người dùng ký, nộp; nhắc mốc 20/10/5/3 ngày do lượt quét 3.3 làm.
+
+## 1. Module LĐ-01 – thông tin cố định
 | Mục | Nội dung |
 |---|---|
 | Kỳ báo cáo / hạn | 6 tháng đầu (01/01–30/06) và 6 tháng cuối (01/07–31/12); hạn theo Sheet "Báo cáo định kỳ - BLA" (kỳ 6 tháng cuối 2026: 05/12/2026) |

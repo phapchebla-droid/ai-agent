@@ -37,7 +37,7 @@ Văn bản điều hành của Ban điều hành (TB/QĐ/CV-BĐH) và sổ văn 
 | QT.HCNS.PC.11 / PC.12 / PC.13 / PC.14 | Mở từ Bảng tổng hợp quy trình (PC.12 `1MZhj2DijL-j5gq3d_u9tHUCaWbbPXuuJ`, PC.13 `1JHSW4j1vZ1yYt25JB908k7oUykolDUc2`) |
 
 ## Thư mục cục bộ
-- `.claude/skills/` – skill riêng của dự án: `bla-hcns-pc-bao-cao-su-dung-ld` (3.3 · LĐ-01 báo cáo sử dụng lao động, cổng hces.vn), `bla-hcns-pc-germany`, `bla-hcns-pc-quan-tri-dn`, `bla-hcns-pc-van-ban-bdh`
+- `.claude/skills/` – skill riêng của dự án: `bla-hcns-pc-bao-cao-lao-dong` (3.3 · các báo cáo lao động LĐ-xx; hiện có LĐ-01 trên cổng hces.vn), `bla-hcns-pc-germany`, `bla-hcns-pc-quan-tri-dn`, `bla-hcns-pc-van-ban-bdh`
 - `mau/` – SOP, checklist; `mau/mau-goc/` – mẫu Word (không đẩy GitHub)
 - `dau-ra/` – dự thảo TB/QĐ/CV, tờ trình, hồ sơ (không đẩy GitHub)
 - `nhat-ky/` – nhật ký theo ngày `YYYY-MM-DD.md` (không đẩy GitHub)
