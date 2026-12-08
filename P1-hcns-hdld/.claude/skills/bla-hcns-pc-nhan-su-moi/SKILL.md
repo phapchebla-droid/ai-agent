@@ -44,7 +44,7 @@ Không cần hỏi từng lần, **chỉ trong phạm vi SOP**: thêm/cập nh�
    - Kiểm tra trùng (không dùng URL). Đã có → không thêm, chỉ cập nhật (đổi Kiểu NV qua biểu tượng "Cập nhật trạng thái Nhân viên").
    - Chưa có → "Thêm" → nhập SĐT: ô Mã người dùng trống = **chưa đăng ký** → nhánh `CHỜ HRM` (vẫn làm HĐ, để trống mã NV, báo Todolist nhờ NLĐ đăng ký).
    - Tên NV = họ tên trên Form (ghi đè tên tài khoản; lệch thì báo). Phòng ban, Kiểu NV theo bảng mục 3, CCCD giữ chỗ, giới tính, ngày sinh, ngày bắt đầu (ô ngày nhập ngày-tháng-năm).
-   - Hồ sơ cá nhân (`/hrm-employees/<id>/profile`): liên hệ khẩn cấp, địa chỉ, ngày/nơi cấp CCCD, **tình trạng hôn nhân** (cột Form; phản hồi cũ → `Khác`), học vấn. Không làm mục MST/ngân hàng/BHXH.
+   - Hồ sơ cá nhân (`/hrm-employees/<id>/profile`): **mục "Thông tin người thân" → Thêm mới** (tên + SĐT từ cột liên hệ khẩn cấp; quan hệ không rõ → `Người liên hệ khẩn cấp`), địa chỉ, ngày/nơi cấp CCCD, **tình trạng hôn nhân** (cột Form; phản hồi cũ → `Khác`), học vấn. Không làm mục MST/ngân hàng/BHXH.
 3. **Drive** (làm trước HĐ điện tử vì cần link): tạo thư mục `[Họ tên] - [Vị trí]` → nhân bản mẫu thành Google Docs (`HĐTV|HĐDV - [Họ tên]`, `CKBM - [Họ tên]`) → **chỉ điền chỗ trống**, không sửa nội dung mẫu → đọc lại kiểm tra.
    - Số văn bản `ddmmyy` = ngày bắt đầu, phần cuối = **phần số** mã NV (`BLA-0163` → `0163`).
    - HĐTV: thử việc 02 tháng; tổng thu nhập = lương thử việc; lương cơ bản = mức BH (**5.400.000**, vị trí từ Trưởng phòng trở lên **6.000.000**); thưởng hiệu quả = tổng − mức BH; kèm bằng chữ. Kiểm tra lương thử việc ≥ **85%** lương chính thức (Điều 26 BLLĐ 2019) – thiếu thì cảnh báo.
