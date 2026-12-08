@@ -24,8 +24,8 @@ Bản đồ tri thức Pháp chế & HCNS (link Drive/ERP tới quy trình, văn
 |---|---|---|---|
 | P1 · HCNS & HĐLĐ | `P1-hcns-hdld/` | 1.1 Nhân sự mới · 1.2 Tái ký · 1.3 QĐ nhân sự & báo cáo LĐ · 1.4 Báo cáo công việc · 1.5 HĐLĐ/HĐDV không theo mẫu | 1.1, 1.2 tự động; 1.3, 1.4, 1.5 theo lệnh |
 | P2 · Hợp đồng & đối tác | `P2-hop-dong-doi-tac/` | 2.1 Duyệt HĐ học viên CTR · 2.2 Rà soát HĐ kinh tế · 2.3 Chấm dứt, thanh lý | SOP khung, chờ chạy thử (21/11/2026) |
-| P3 · Quản trị & điều hành | `P3-quan-tri-dieu-hanh/` | 3.1 Văn bản BĐH · 3.2 Thủ tục hành chính & giấy phép · 3.3 Báo cáo định kỳ & KTKS · 3.4 BLA Germany | 3.1 đã chạy thử; 3.2, 3.3, 3.4 SOP khung, chờ chạy thử |
-| P4 · Quy định pháp luật & tư vấn pháp lý | `P4-tu-van-phap-ly/` | 4.1 Cập nhật & đánh giá tác động VBPL mới · 4.2 Tư vấn pháp lý theo yêu cầu · 4.3 Danh mục VBPL áp dụng (tủ luật) | SOP khung, chờ trao đổi (05/12/2026) |
+| P3 · Quản trị & điều hành | `P3-quan-tri-dieu-hanh/` | 3.1 Văn bản BĐH · 3.2 Thủ tục hành chính & giấy phép · 3.3 Báo cáo định kỳ & KTKS · 3.4 BLA Germany · 3.5 Báo cáo trung tâm ngoại ngữ | 3.1 đã chạy thử; 3.2, 3.3, 3.4, 3.5 SOP khung, chờ chạy thử |
+| P4 · Quy định pháp luật & tư vấn pháp lý | `P4-tu-van-phap-ly/` | 4.1 Tin pháp luật tuần → duyệt → HRM, bản tin tháng · 4.2 Tư vấn pháp lý theo yêu cầu · 4.3 Danh mục VBPL áp dụng (tủ luật) | 4.1 tự động tổng hợp (tin T6 8h · bản tin ngày 1), đăng HRM theo lệnh; 4.2, 4.3 SOP khung |
 
 Khi làm việc thuộc nhánh nào → đọc `CLAUDE.md` và SOP của nhánh đó trước.
 
@@ -48,8 +48,11 @@ Khi làm việc thuộc nhánh nào → đọc `CLAUDE.md` và SOP của nhánh 
 | Duyệt HĐ học viên CTR (P2 · 2.1) | `bla-hcns-pc-duyet-hd-ctr` | `P2-hop-dong-doi-tac/.claude/skills/` | Quét hàng đợi "Chờ pháp chế rà" trên CTR |
 | Hợp đồng & đối tác | `bla-hcns-pc-hop-dong` | `P2-hop-dong-doi-tac/.claude/skills/` | Soạn/rà soát HĐ đào tạo, du học, thuê nhà, hợp tác, thanh lý |
 | Văn bản điều hành BĐH (P3 · 3.1) | `bla-hcns-pc-van-ban-bdh` | `P3-quan-tri-dieu-hanh/.claude/skills/` | Soạn TB/QĐ/CV-BĐH → sổ 00C → tải scan lên HRM, đăng thông báo |
+| Báo cáo lao động định kỳ (P3 · 3.3 · nhóm LĐ-xx) | `bla-hcns-pc-bao-cao-lao-dong` | `P3-quan-tri-dieu-hanh/.claude/skills/` | Lập danh sách từ BHXH + HRM → file mẫu 145 → nhập cổng hces.vn → người dùng ký/nộp |
 | Quản trị & điều hành | `bla-hcns-pc-quan-tri-dn` | `P3-quan-tri-dieu-hanh/.claude/skills/` | QĐ ban hành quy trình, HĐQT/ĐHĐCĐ, tăng vốn, ĐKKD |
 | BLA Germany & quốc tế | `bla-hcns-pc-germany` | `P3-quan-tri-dieu-hanh/.claude/skills/` | GmbH, chuyển nhượng vốn, mô hình BLA–AVT, TELC |
+| Tra cứu toàn hệ thống (chỉ đọc, mọi nhánh) | `bla-hcns-pc-tra-cuu-toan-he-thong` | `.claude/skills/` (chung) | Cần nhìn bao quát, đối chiếu chéo P1–P4, đánh giá tác động văn bản mới tới mọi mẫu/quy trình |
+| Tin pháp luật tuần (P4 · 4.1) | `bla-hcns-pc-tin-phap-luat-tuan` | `P4-tu-van-phap-ly/.claude/skills/` | PC duyệt tin → ảnh tổng hợp → đăng HRM (nháp rồi xuất bản) → gửi Zalo nhóm BLĐ và kế toán |
 | Quy định pháp luật & tư vấn (P4) | `bla-hcns-pc-tu-van-phap-ly` | `P4-tu-van-phap-ly/.claude/skills/` | Cập nhật luật mới, đánh giá tác động, tư vấn pháp lý khung 6 phần, tra hiệu lực/tủ luật |
 
 > Sửa skill: sửa thẳng `SKILL.md` tại vị trí ở bảng trên (hoặc nhờ Claude sửa), mở phiên mới để nạp lại. Skill của dự án chỉ tự hiện khi mở phiên trong thư mục dự án đó (hoặc khi làm việc với file trong đó).
@@ -73,6 +76,7 @@ Khi làm việc thuộc nhánh nào → đọc `CLAUDE.md` và SOP của nhánh 
 3. **Không xóa** nhân sự/hồ sơ; ưu tiên chuyển trạng thái (VD: "Nghỉ việc"). Xóa chỉ khi người dùng yêu cầu và xác nhận.
 4. Dữ liệu nhân sự, lương là **mật**: không đưa ra dịch vụ bên ngoài, không ghi vào URL.
 5. Khi HRM và Sheet mâu thuẫn: báo rõ từng điểm lệch, không tự sửa bên nào.
+6. **Ghi Todolist ngắn gọn** (người dùng chốt 08/12/2026, áp dụng mọi luồng): mỗi dòng tối đa 2 dòng chữ – dòng 1: `[luồng] việc – tên – phòng – mã NV/số – mốc ngày – link`; dòng 2 (nếu có): `Cần HCNS/PC: …` chỉ liệt kê việc người dùng phải làm, vài chữ mỗi việc. Không kể lại các bước đã làm, không ghi số HĐ điện tử/mã lương/lỗi HRM đã biết – chi tiết để ở `nhat-ky/`.
 
 ## 7. Sao lưu GitHub (tự động – người dùng chốt 20/11/2026)
 
