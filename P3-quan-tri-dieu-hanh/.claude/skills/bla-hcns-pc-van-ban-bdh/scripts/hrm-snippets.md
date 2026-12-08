@@ -21,9 +21,11 @@ inp.remove(); JSON.stringify(out)
 ```
 Kiểm tra: `fetch(url,{method:'HEAD',credentials:'omit'})` → 200, `application/pdf`.
 
-**Kiểm tra dung lượng TRƯỚC khi tải** (`ls -la`; người dùng chốt 01/12/2026). Ô đính kèm trên form HRM giới hạn 2 MB; đường tải CKEditor ở bước (b) vẫn nhận file lớn hơn (đã nhận 2,4 MB). Chọn cách nhanh, ít token nhất: ≤ 500 KB → tải thẳng; lớn hơn → cắt nhỏ như dưới (làm trên máy, không gửi file ra ngoài). Không dùng trang nén PDF trên mạng cho văn bản nội bộ có mức giá/nhân sự (dữ liệu mật) – nếu cần nén thì hỏi người dùng hoặc nhờ họ xuất lại scan chất lượng thấp hơn.
+**Kiểm tra dung lượng TRƯỚC khi tải** (`ls -la`; người dùng chốt 01/12/2026). Ô đính kèm trên form HRM giới hạn 2 MB; đường tải CKEditor ở bước (b) nhận tới **5 MB** (từ chối file 6,2 MB ngày 08/12/2026). Chọn cách nhanh, ít token nhất: ≤ 500 KB → tải thẳng; lớn hơn → cắt nhỏ như dưới (làm trên máy, không gửi file ra ngoài). Không dùng trang nén PDF trên mạng cho văn bản nội bộ có mức giá/nhân sự (dữ liệu mật) – nếu cần nén thì hỏi người dùng hoặc nhờ họ xuất lại scan chất lượng thấp hơn.
 
-**File lớn (> ~500 KB) làm Chrome rớt kết nối khi `file_upload`** (gặp 01/12/2026 với scan 2,4 MB): `split -b 250k -d <pdf> parts/q` → gán `inp.onchange=()=>{for(const f of inp.files) window.__parts.push(f); inp.value=""}` → `file_upload` từng phần, MỖI LẦN MỘT LỆNH (không gộp browser_batch) → `new File([new Blob(window.__parts)],"<tên>.pdf",{type:"application/pdf"})` → kiểm tra kích thước khớp, đầu `%PDF-`, cuối `%%EOF` → gửi như bước (b) → xóa thư mục parts.
+**PDF > 5 MB → nén ngay trong trình duyệt** (làm 08/12/2026, 6,2 MB → 2,9 MB, không gửi ra ngoài): ghép file từ các phần như dưới → đọc bytes thành chuỗi latin1 → tìm cây trang (/Pages, /Kids theo thứ tự) → lấy ảnh /DCTDecode của từng trang → createImageBitmap → OffscreenCanvas rộng 1500 px → convertToBlob jpeg 0,72 → dựng PDF tối giản (catalog, pages; mỗi trang: page A4 595×H + content q 595 0 0 H 0 0 cm /Im0 Do Q + ảnh DCTDecode; xref) → mở blob kiểm tra đủ trang, đọc rõ → tải lên như bước (b). Chỉ dùng cho bản scan (mỗi trang một ảnh JPEG).
+
+**File lớn (> ~500 KB) làm Chrome rớt kết nối khi `file_upload`** (gặp 01/12/2026 với scan 2,4 MB): `split -b 250k -d <pdf> parts/q` → gán `inp.onchange=()=>{for(const f of inp.files) window.__parts.push(f); inp.value=""}` → `file_upload` từng phần, gọi song song vẫn giữ đúng thứ tự (kiểm tra vài byte tại offset 1000 của từng phần), nếu Chrome rớt kết nối thì làm MỖI LẦN MỘT LỆNH → `new File([new Blob(window.__parts)],"<tên>.pdf",{type:"application/pdf"})` → kiểm tra kích thước khớp, đầu `%PDF-`, cuối `%%EOF` → gửi như bước (b) → xóa thư mục parts.
 
 ## 2. Điền form tạo bài (`/hrm-new-create`)
 ```js

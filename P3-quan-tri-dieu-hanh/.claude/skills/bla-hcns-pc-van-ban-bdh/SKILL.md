@@ -56,8 +56,8 @@ Chi tiết JS: `scripts/hrm-snippets.md`. Tóm tắt:
 2. **Tạo bài** tại `/hrm-new-create`: tiêu đề "Thông báo <số>/2026/TB-BĐH – <trích yếu>", Kiểu Thông báo, Đã xuất bản, Quan trọng, Ngày ban hành = ngày ký, mô tả ngắn 1–2 câu, nội dung = toàn văn TB (HTML, bảng có viền) + dòng "**Chi tiết Thông báo xem Tại đây**" gắn link PDF trên HRM, ảnh bìa logo, Gửi thông báo.
 3. **Người nhận** theo mục "Nơi nhận" của văn bản:
    - "Các phòng ban trong Công ty"/toàn thể CBNV → Toàn công ty.
-   - Phòng ban → tick cả **ban con**; **bài gửi Phòng Tuyển sinh luôn gửi kèm Ban Lãnh Đạo và Trợ lý Ban Lãnh Đạo**; bài tuyển sinh thêm Chi nhánh Đà Nẵng, Chi nhánh HCM.
-   - Mã `departments[]`: 1 BLĐ · 2 Trợ lý BLĐ · 3 HCNS (16 Ban HCNS) · 6 HTQT (18 Ban Đối ngoại, 20 Ban Tư vấn & Kết nối) · 7 CTHV · 8 TCKT · 9 MKT · 10 Tuyển sinh (11–14 Ban Tuyển sinh 1–4) · 15 Đào tạo · 23 CN Đà Nẵng · 24 CN HCM · 25 BLA_Tech (kiểm tra lại nhãn trên form nếu HRM đổi).
+   - Phòng ban → tick cả **ban con**; **bài gửi Phòng Tuyển sinh luôn gửi kèm Ban Lãnh Đạo** (và Trợ lý BLĐ nếu HRM còn mục này); bài tuyển sinh thêm Chi nhánh Đà Nẵng, Chi nhánh HCM.
+   - Mã `departments[]`: 1 BLĐ · 3 HCNS · 6 HTQT (18 Ban Đối ngoại, 20 Ban Tư vấn & Kết nối) · 8 TCKT · 9 MKT · 10 Tuyển sinh (11 Ban TS1, 13 Ban TS3) · 15 Đào tạo · 23 CN Đà Nẵng · 24 CN HCM · 25 BLA_Tech (HRM đổi 08/12/2026: đã bỏ 2 Trợ lý BLĐ, 7 CTHV, 12/14 Ban TS2/TS4, 16 Ban HCNS – văn bản ghi các đơn vị này thì bỏ qua, báo người dùng; luôn kiểm tra lại nhãn trên form).
 4. Bấm nút bằng JS `setTimeout(()=>btn.click(),50)`; sau đó mở `/hrm/news` kiểm tra MS bài, đối tượng, "Đã xuất bản", "Có" gửi thông báo **trước khi bấm lại** (tránh đăng trùng).
 5. Sửa bài đã đăng: `/hrm-news/<MS>/edit` → "Cập nhật bài viết". **Sửa bài KHÔNG gửi được thông báo** (kể cả bài nháp chuyển sang Đã xuất bản) → cần báo lại thì tạo bài mới, bài cũ chuyển Nháp. Trang sửa không có ô ảnh bìa. Cột gửi thông báo "Có" → "Đã gửi" sau 1–2 phút (hàng đợi).
 
