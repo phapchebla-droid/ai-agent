@@ -29,7 +29,7 @@ SOP và skill mâu thuẫn → theo SOP, rồi sửa skill cho khớp.
 | 2. Soạn | — | Chọn khung (mục 2) → sao chép vào đúng thư mục con trong thư mục soạn thảo → soạn nội dung → để trống số `     /2026/TB-BĐH` |
 | 3. Ghi sổ | Dự thảo xong | Thêm dòng 00C: B "Chờ duyệt", C tên (số trống), D, E, F tóm tắt, G link Doc, H ghi chú trao đổi, J/K hiệu lực → báo người dùng link + các điểm cần xác nhận/rủi ro |
 | 4. Ký – scan | Người dùng tự làm | Người dùng ghi số vào C, gắn scan cột L, đổi B → "Đã ký – chờ HRM" |
-| 5. Đăng HRM | Người dùng nhắn "đã có scan / gửi thông báo HRM" | Đối chiếu scan với dự thảo → **tải PDF lên HRM** → đăng bài **Đã xuất bản + Gửi thông báo ngay** (không làm nháp, trừ khi người dùng muốn xem trước) |
+| 5. Đăng HRM | Người dùng nhắn "đã có scan / gửi thông báo HRM" | Cột L 00C trống → **Claude tự lấy scan** trong máy 'H:\Thông báo, quyết định\đã ký\' (tên bắt đầu bằng số văn bản), tải lên thư mục scan Drive '1YYR1tFpMbg1KMndbXj9e6eetQRrnVn6Q' (create_file, file PDF giữ tên gốc), gắn link cột L, không hỏi lại (người dùng chốt 10/12/2026) → đối chiếu scan với dự thảo → **tải PDF lên HRM** → đăng bài **Đã xuất bản + Gửi thông báo ngay** (không làm nháp, trừ khi người dùng muốn xem trước) |
 | 6. Hoàn tất | Đăng xong | 00C: B "Hoàn tất", I ngày ký trên scan, M "ngày đăng · MS bài · đối tượng · link" → báo bảng kết quả |
 
 ## 2. Soạn dự thảo
