@@ -117,7 +117,7 @@ Bảo vệ ký theo **dạng hồ sơ khác**; người dùng sẽ hướng dẫ
 4. Ngày tháng luôn viết **dd/mm/yyyy**. Số tiền viết `x.xxx.xxx` và có bằng chữ.
 
 ## 5. Kiểm tra & báo cáo
-1. **Kiểm tra pháp lý**: lương thử việc phải ≥ 85% lương chính thức (Điều 26 BLLĐ 2019); thưởng hiệu quả < 0; thiếu/không đọc được dữ liệu → vẫn làm, nhưng ghi **cảnh báo** vào Todolist.
+1. **Kiểm tra pháp lý**: lương thử việc phải ≥ 85% lương chính thức (Điều 26 BLLĐ 2019); thưởng hiệu quả < 0; thiếu/không đọc được dữ liệu → vẫn làm, nhưng ghi **cảnh báo** vào Todolist. Bảng ký cuối mỗi văn bản trong bộ hồ sơ: **cá nhân bên trái, công ty bên phải** (skill `bla-hcns-pc-lao-dong` mục 2.4, PC chốt 10/12/2026).
 2. Ghi Todolist (tab sheetId `1882124751`, dòng trống đầu tiên sau dòng cuối có dữ liệu ở cột B–E – đọc lại ngay trước khi ghi vì session 1.2 cũng ghi vào tab này): Ngày = hôm nay · Mô tả **ngắn gọn, tối đa 2 dòng** (quy tắc 6.6 `../CLAUDE.md`, chốt 08/12/2026): `[1.1] HĐTV + CKBM – [Họ tên] – [Phòng] – [Mã NV] – TV [bắt đầu–kết thúc] – [link thư mục]` + xuống dòng `Cần HCNS: CCCD, STK[; việc khác vài chữ]`. Cảnh báo chỉ ghi việc người dùng phải xử lý; chi tiết (số HĐ điện tử, mã lương, lỗi HRM đã biết) ghi nhật ký, không ghi Todolist · Trạng thái = `AI đã làm - chờ kiểm tra`.
 3. Cập nhật `../nhat-ky/1.1-theo-doi.md` (bảng Đã xử lý, mục `Đã báo`, dòng `Lần quét gần nhất`) và nhật ký ngày `../nhat-ky/YYYY-MM-DD.md` – **chỉ khi có việc mới** (mục 1a).
 4. **Chỉ báo 1 lần** (người dùng chốt 01/12/2026): việc/cảnh báo đã ghi Todolist (CHỜ HRM, lỗi, lệch dữ liệu…) thì các lượt sau không ghi lại; chỉ ghi dòng mới khi có thay đổi thật (VD đã bổ sung HRM xong).

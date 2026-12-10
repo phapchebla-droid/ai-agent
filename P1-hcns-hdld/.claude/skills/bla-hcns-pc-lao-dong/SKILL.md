@@ -28,6 +28,7 @@ Kỹ năng này hỗ trợ chuyên viên Pháp chế/HCNS BLA chuẩn hóa và t
 3. **Thỏa thuận Cam kết chi phí đào tạo & Bảo mật (NDA):**
    - Áp dụng khi nhân sự được cử tham gia các khóa đào tạo nội bộ, đào tạo giáo viên tiếng Đức.
    - Cam kết thời gian phục vụ sau đào tạo; bồi hoàn chi phí đào tạo theo Điều 62 Bộ luật Lao động nếu chấm dứt hợp đồng trước hạn trái cam kết.
+4. **Vị trí chữ ký thống nhất trong cả bộ hồ sơ** (PC chốt 10/12/2026 – tránh ký nhầm bên): mọi văn bản (HĐTV, HĐLĐ, phụ lục, CKBM, HĐDV, CKBM-HĐDV, HĐ không theo mẫu…) đặt **cá nhân (NLĐ / Bên B – bên cung cấp dịch vụ) bên TRÁI**, **công ty (NSDLĐ / Bên A – bên sử dụng dịch vụ, ký và đóng dấu) bên PHẢI**. Soạn mới, sửa mẫu hay dùng HĐ người khác làm khung đều phải rà bảng ký cuối văn bản; lệch thì đổi lại trước khi lưu.
 
 ## 3. Quy trình chuẩn hóa Luồng Nhân sự mới (SOP Onboarding)
 

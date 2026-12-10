@@ -179,7 +179,7 @@ Todolist: `[1.2] Đã gửi TB review [sau thử việc | tái ký] – [Họ t�
 
 ## 6. Tạo HĐ mới (như 1.1, không có CKBM)
 1. Pháp nhân, thư mục: như mục 3 SOP 1.1. Mẫu: XĐTH hoặc KXĐTH theo cột U (hoặc R nếu U = "Theo đề xuất"). **U/R là HĐDV → làm theo mục 6c**, không dùng mục này.
-2. Nhân bản mẫu → Google Docs (cách làm như 6a SOP 1.1), tên `HĐLĐ XĐTH [12|24] tháng - [Họ tên]` / `HĐLĐ KXĐTH - [Họ tên]`. Chỉ điền chỗ trống. Mẫu XĐTH/KXĐTH gồm **HĐ + Phụ lục lương** trong cùng file.
+2. Nhân bản mẫu → Google Docs (cách làm như 6a SOP 1.1), tên `HĐLĐ XĐTH [12|24] tháng - [Họ tên]` / `HĐLĐ KXĐTH - [Họ tên]`. Chỉ điền chỗ trống. Mẫu XĐTH/KXĐTH gồm **HĐ + Phụ lục lương** trong cùng file. Bảng ký: **cá nhân bên trái, công ty bên phải** ở cả HĐ, phụ lục, HĐDV (skill lao động mục 2.4, PC chốt 10/12/2026).
 
 | Chỗ trống (HĐ và Phụ lục) | Giá trị |
 |---|---|
