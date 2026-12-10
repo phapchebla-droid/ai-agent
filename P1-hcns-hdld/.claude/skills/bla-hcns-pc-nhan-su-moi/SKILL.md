@@ -22,7 +22,7 @@ description: >-
 Không cần hỏi từng lần, **chỉ trong phạm vi SOP**: thêm/cập nhật nhân sự, hồ sơ, HĐ điện tử, Lương trên HRM; tạo thư mục, nhân bản mẫu, điền HĐ trong `01. Bản soạn thảo`; ghi Todolist. Ngoài SOP (sửa Form, sửa mẫu gốc, sửa Sheet phản hồi, xóa bất cứ gì) → **hỏi trước**.
 
 ## 2. Giới hạn cố định (không ngoại lệ)
-- **Không gõ** số CCCD/hộ chiếu, MST, số sổ BHXH, số tài khoản ngân hàng vào HRM hay HĐ → để trống, ghi Todolist nhờ HCNS. Ô CCCD bắt buộc trên HRM: ký tự giữ chỗ `0` (không dùng `.` – HRM báo trùng; chỉ CHỜ HCNS khi `0` cũng bị từ chối) – người dùng cho phép, đến khi IT gỡ bắt buộc.
+- **Không gõ** số CCCD/hộ chiếu, MST, số sổ BHXH, số tài khoản ngân hàng vào HRM hay HĐ → để trống, ghi Todolist nhờ HCNS. Ô CCCD bắt buộc trên HRM: ký tự giữ chỗ `0`, báo trùng thì thử `00`, `000` (không dùng `.`; chỉ CHỜ HCNS khi cả 3 đều bị từ chối) – người dùng cho phép, đến khi IT gỡ bắt buộc.
 - **Không đưa dữ liệu cá nhân lên URL** (kể cả ô lọc của HRM) → kiểm tra trùng bằng cách duyệt trang danh sách/`fetch` rồi tìm trong nội dung.
 - Không xóa; nhân sự sai/thừa → chuyển trạng thái, báo người dùng.
 - Đọc Sheet phản hồi **theo tên cột**, không theo vị trí. Không đổi tên câu hỏi Form.
