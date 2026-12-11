@@ -23,7 +23,7 @@ Bản đồ tri thức Pháp chế & HCNS (link Drive/ERP tới quy trình, văn
 | Nhánh | Thư mục | Session | Trạng thái |
 |---|---|---|---|
 | P1 · HCNS & HĐLĐ | `P1-hcns-hdld/` | 1.1 Nhân sự mới · 1.2 Tái ký · 1.3 QĐ nhân sự & báo cáo LĐ · 1.4 Báo cáo công việc · 1.5 HĐLĐ/HĐDV không theo mẫu | 1.1, 1.2 tự động; 1.3, 1.4, 1.5 theo lệnh |
-| P2 · Hợp đồng & đối tác | `P2-hop-dong-doi-tac/` | 2.1 Duyệt HĐ học viên CTR · 2.2 Rà soát HĐ kinh tế · 2.3 Chấm dứt, thanh lý | SOP khung, chờ chạy thử (21/11/2026) |
+| P2 · Hợp đồng & đối tác | `P2-hop-dong-doi-tac/` | 2.1 Duyệt HĐ học viên CTR · 2.2 Rà soát HĐ kinh tế · 2.3 Chấm dứt, thanh lý · 2.4 Soạn HĐ mẫu học viên & mẫu Word CTR | 2.1 theo lệnh; 2.4 đã chạy lần đầu (HĐ Visa 17, 12/2026); 2.2, 2.3 SOP khung |
 | P3 · Quản trị & điều hành | `P3-quan-tri-dieu-hanh/` | 3.1 Văn bản BĐH · 3.2 Thủ tục hành chính & giấy phép · 3.3 Báo cáo định kỳ & KTKS · 3.4 BLA Germany · 3.5 Báo cáo trung tâm ngoại ngữ | 3.1 đã chạy thử; 3.2, 3.3, 3.4, 3.5 SOP khung, chờ chạy thử |
 | P4 · Quy định pháp luật & tư vấn pháp lý | `P4-tu-van-phap-ly/` | 4.1 Tin pháp luật tuần → duyệt → HRM, bản tin tháng · 4.2 Tư vấn pháp lý theo yêu cầu · 4.3 Danh mục VBPL áp dụng (tủ luật) | 4.1 tự động tổng hợp (tin T6 8h · bản tin ngày 1), đăng HRM theo lệnh; 4.2, 4.3 SOP khung |
 
@@ -46,6 +46,7 @@ Khi làm việc thuộc nhánh nào → đọc `CLAUDE.md` và SOP của nhánh 
 | Nhân sự mới (P1 · 1.1) | `bla-hcns-pc-nhan-su-moi` | `P1-hcns-hdld/.claude/skills/` | Form → HRM → HĐTV/HĐDV + CKBM → Drive → HĐ điện tử → Todolist (lịch 9h) |
 | Tái ký HĐ (P1 · 1.2) | `bla-hcns-pc-tai-ky-hdld` | `P1-hcns-hdld/.claude/skills/` | Lọc HĐ sắp hết hạn → review → HĐ mới / chấm dứt |
 | Duyệt HĐ học viên CTR (P2 · 2.1) | `bla-hcns-pc-duyet-hd-ctr` | `P2-hop-dong-doi-tac/.claude/skills/` | Quét hàng đợi "Chờ pháp chế rà" trên CTR |
+| Soạn HĐ mẫu học viên (P2 · 2.4) | `bla-hcns-pc-soan-hd-mau` | `P2-hop-dong-doi-tac/.claude/skills/` | Soạn HĐ mẫu cho chương trình/gói mới trên Google Docs, phí & hoàn phí, gắn mã ô điền `${...}` để tải mẫu Word lên CTR |
 | Hợp đồng & đối tác | `bla-hcns-pc-hop-dong` | `P2-hop-dong-doi-tac/.claude/skills/` | Soạn/rà soát HĐ đào tạo, du học, thuê nhà, hợp tác, thanh lý |
 | Văn bản điều hành BĐH (P3 · 3.1) | `bla-hcns-pc-van-ban-bdh` | `P3-quan-tri-dieu-hanh/.claude/skills/` | Soạn TB/QĐ/CV-BĐH → sổ 00C → tải scan lên HRM, đăng thông báo |
 | Báo cáo lao động định kỳ (P3 · 3.3 · nhóm LĐ-xx) | `bla-hcns-pc-bao-cao-lao-dong` | `P3-quan-tri-dieu-hanh/.claude/skills/` | Lập danh sách từ BHXH + HRM → file mẫu 145 → nhập cổng hces.vn → người dùng ký/nộp |
