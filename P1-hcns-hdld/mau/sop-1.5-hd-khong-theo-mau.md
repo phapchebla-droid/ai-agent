@@ -29,17 +29,17 @@ Thiếu thông tin bắt buộc → hỏi một lần, dạng bảng. Đủ thô
 | 5. HĐ điện tử HRM | Tạo mới HĐ trên HRM như SOP 1.1 mục "Tạo mới HĐ": Mã HĐ = số HĐ trên file; Ngày ký = ngày bắt đầu; Trạng thái `Chờ ký / Chờ duyệt`; Loại HĐ, thời hạn, ngày bắt đầu/kết thúc theo HĐ (ngày kết thúc **làm tròn tháng** theo SOP 1.2 mục 5a, trừ thử việc hoặc khi thỏa thuận riêng ghi ngày cụ thể); lương/phí theo thỏa thuận (gán cả ô lương ẩn của form `hrm-working-contract-store`, xem SOP 1.1 mục lỗi ô lương); Link scan = **thư mục SCAN của nhân sự** trong `02. Bản scan lưu trữ` › phòng ban › `[Mã NV] [Họ tên]` (chưa có → để trống, ghi chú "chờ thư mục scan"); Ghi chú = "AI tạo (luồng 1.5 – HĐ không theo mẫu). Pháp nhân: … Thư mục hồ sơ: <link soạn thảo>". Tạo xong mở `/hrm-working-contract/<id>` kiểm tra |
 | 6. Báo cáo & kho | Báo trong chat: link file, mã HĐ điện tử, các điều khoản khác mẫu, cảnh báo pháp lý (nếu có). Ghi `nhat-ky/YYYY-MM-DD.md`. Điều khoản mới soạn có thể dùng lại → thêm vào kho điều khoản (đã bỏ tên người, số tiền) |
 
-**Không ghi Todolist** cho luồng này (PC chốt 04/12/2026).
+**Làm đủ các bước như luồng 1.1** (skill `bla-hcns-pc-nhan-su-moi`, PC chốt 11/12/2026 – không coi 1.5 là trường hợp đặc biệt nữa): ngoài HĐ + HĐ điện tử còn phải **tạo Lương** trên HRM (cơ bản = lương/phí theo HĐ, hiệu lực = ngày bắt đầu), **rà hồ sơ HRM** (địa chỉ, ngày/nơi cấp CCCD, hôn nhân, học vấn, người thân – lấy từ HĐ/Form, thiếu thì ghi "Cần HCNS"), tạo **thư mục scan** và **ghi Todolist** ngắn gọn 2 dòng theo quy tắc 6.6 (`[1.5] … – Họ tên – Phòng – Mã NV – thời hạn, mức phí/lương – link thư mục` + `Cần HCNS: …`), trạng thái `AI đã làm - chờ kiểm tra`. Khi PC báo **đã ký** → chuyển HĐ điện tử sang `Đang hiệu lực`.
 **Không tự nhập**: số CCCD/hộ chiếu, MST cá nhân, số sổ BHXH, số tài khoản ngân hàng → để trống cho HCNS điền.
 
 ## 4. Đầu ra
 - File Google Docs trong thư mục soạn thảo của nhân sự, tên theo chuẩn mục 3.3 skill lao động (không đuôi .pdf), VD `HĐLĐ lần 2 - Nguyễn Văn A`, `HĐDV lần 1 (BLA Academy) - Nguyễn Văn A`.
-- HĐ điện tử trên HRM, trạng thái `Chờ ký / Chờ duyệt`.
+- HĐ điện tử trên HRM, trạng thái `Chờ ký / Chờ duyệt` (PC báo đã ký → `Đang hiệu lực`); Lương trên HRM; thư mục scan; dòng Todolist.
 - Báo cáo trong chat + nhật ký; kho điều khoản được bổ sung (nếu có điều khoản mới).
 
 ## 5. Ủy quyền (PC chốt 04/12/2026)
 Ngoại lệ cho quy tắc 6.1 "Xác nhận trước khi ghi" của `../../CLAUDE.md`, **chỉ trong luồng 1.5 và chỉ khi PC giao việc**:
-- Được làm luôn, không trình phương án trước: tạo thư mục nhân sự, tạo file HĐ (và phụ lục/CKBM kèm theo) trong `01. Bản soạn thảo`; tạo HĐ điện tử trên HRM; ghi kho điều khoản.
+- Được làm luôn, không trình phương án trước: tạo thư mục nhân sự, tạo file HĐ (và phụ lục/CKBM kèm theo) trong `01. Bản soạn thảo`; tạo HĐ điện tử, Lương, cập nhật hồ sơ/người thân trên HRM; tạo thư mục scan; ghi Todolist; ghi kho điều khoản.
 - Giữ nguyên quy tắc 6.2–6.5: không gõ số giấy tờ/MST/BHXH/STK; không xóa; dữ liệu mật; HRM–Sheet lệch thì báo.
 - Không sửa file mẫu gốc; không đổi nội dung thỏa thuận đã chốt giữa công ty và NLĐ – chỉ cảnh báo.
-- Thao tác ngoài các bước trên (sửa hồ sơ nhân sự, tạo Lương trên HRM, sửa HĐ cũ…) → hỏi trước.
+- Thao tác ngoài các bước trên (sửa HĐ cũ đã ký, đổi phòng ban/kiểu NV…) → hỏi trước.

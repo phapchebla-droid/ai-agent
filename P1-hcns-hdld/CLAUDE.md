@@ -12,7 +12,7 @@ Pháp lý lao động và hồ sơ nhân sự: HĐLĐ, HĐDV giảng dạy, ph�
 | 1.2 | Tái ký HĐ hết hạn | Lọc HĐ sắp hết hạn (HĐLĐ 30 ngày, thử việc 15 ngày) → TB review trên HRM → ghi Sheet theo dõi → PC điền kết quả → HĐ mới (không CKBM) / chuyển 1.3 nếu không tái ký | **Tự động 9h45 thứ Hai–thứ Bảy** (SOP: `mau/sop-1.2-tai-ky.md`); ủy quyền tự chạy sau khi PC duyệt chạy thử |
 | 1.3 | QĐ nhân sự & báo cáo LĐ | QĐ khen thưởng, kỷ luật, chấm dứt; báo cáo lao động, BHTN | Theo lệnh |
 | 1.4 | Báo cáo công việc Pháp chế | Tuần: mục B trên Sheet BC tuần Phòng HCNS (trước 12h thứ Bảy) · Tháng: phần Pháp chế trên Canva TP HCNS gửi | Theo lệnh – SOP khung, chờ trao đổi (SOP: `mau/sop-1.4-bao-cao-cong-viec.md`) |
-| 1.5 | HĐLĐ / HĐDV không theo mẫu | NLĐ có thỏa thuận riêng → soạn HĐ theo thỏa thuận (mẫu chuẩn làm khung + kho điều khoản `mau/kho-dieu-khoan-dac-thu.md`) → rà pháp lý → lưu Google Docs trong thư mục `[Mã NV] [Họ tên]` của nhân sự (`01. Bản soạn thảo` › phòng ban) → HĐ điện tử HRM → báo trong chat (không ghi Todolist) | Theo lệnh – chỉ khi được giao, giao là làm luôn; chờ chạy thử lần đầu (SOP: `mau/sop-1.5-hd-khong-theo-mau.md`) |
+| 1.5 | HĐLĐ / HĐDV không theo mẫu | NLĐ có thỏa thuận riêng → soạn HĐ theo thỏa thuận (mẫu chuẩn làm khung + kho điều khoản `mau/kho-dieu-khoan-dac-thu.md`) → rà pháp lý → lưu Google Docs trong thư mục `[Mã NV] [Họ tên]` của nhân sự (`01. Bản soạn thảo` › phòng ban) → HĐ điện tử + Lương + hồ sơ HRM → thư mục scan → Todolist (làm đủ như 1.1, PC chốt 11/12/2026) | Theo lệnh – chỉ khi được giao, giao là làm luôn; chờ chạy thử lần đầu (SOP: `mau/sop-1.5-hd-khong-theo-mau.md`) |
 
 ## Ủy quyền tự động – luồng 1.1 (người dùng chốt 19/11/2026)
 Ngoại lệ cho quy tắc 6.1 "Xác nhận trước khi ghi" của `../CLAUDE.md`, **chỉ trong luồng 1.1** và chỉ các thao tác theo `mau/sop-1.1-nhan-su-moi.md`:
@@ -22,7 +22,7 @@ Ngoại lệ cho quy tắc 6.1 "Xác nhận trước khi ghi" của `../CLAUDE.m
 - Thao tác ngoài SOP (sửa Form, sửa mẫu, sửa Sheet phản hồi…) vẫn phải hỏi trước.
 
 ## Ủy quyền – luồng 1.5 (người dùng chốt 04/12/2026)
-Ngoại lệ cho quy tắc 6.1, **chỉ khi PC giao việc luồng 1.5**: được làm luôn, không trình phương án trước – tạo thư mục nhân sự, tạo file HĐ (kèm phụ lục/CKBM nếu có) trong `01. Bản soạn thảo`, tạo HĐ điện tử trên HRM, ghi kho điều khoản. Không ghi Todolist. Giữ nguyên quy tắc 6.2–6.5; thao tác ngoài SOP 1.5 vẫn hỏi trước.
+Ngoại lệ cho quy tắc 6.1, **chỉ khi PC giao việc luồng 1.5**: được làm luôn, không trình phương án trước – tạo thư mục nhân sự, tạo file HĐ (kèm phụ lục/CKBM nếu có) trong `01. Bản soạn thảo`, tạo HĐ điện tử, Lương, cập nhật hồ sơ/người thân trên HRM, tạo thư mục scan, ghi Todolist, ghi kho điều khoản (làm đủ như 1.1 – PC chốt 11/12/2026). Giữ nguyên quy tắc 6.2–6.5; thao tác ngoài SOP 1.5 vẫn hỏi trước.
 
 ## Nguồn dữ liệu
 - HRM: https://tiengduc.bla.vn/hrm/employees?status=active
