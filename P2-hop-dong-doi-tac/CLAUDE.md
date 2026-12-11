@@ -11,7 +11,7 @@ Mọi hợp đồng **không phải HĐLĐ/HĐDV giảng dạy** (những loại
 |---|---|---|---|
 | 2.1 | Duyệt HĐ học viên trên CTR | Quét hàng đợi "Chờ pháp chế rà" → đối chiếu checklist → "Đã rà" HĐ đạt / đề xuất Trả lại kèm ghi chú | **Theo lệnh** ("quét 2.1"), skill `bla-hcns-pc-duyet-hd-ctr`. **Được tự bấm "Đã rà"** cho HĐ đạt toàn bộ checklist (chốt 26/11/2026; lượt chạy thử đầu 3–5 HĐ vẫn trình trước). "Trả lại" chỉ đề xuất. SOP: `mau/sop-2.1-duyet-hd-hoc-vien-ctr.md` |
 | 2.2 | Rà soát / soạn HĐ kinh tế | Nhận dự thảo hoặc yêu cầu → thẩm định 5 bước → Legal Review Memo + bản sửa đổi đề xuất (QT.HCNS.PC.10) | Theo lệnh (SOP: `mau/sop-2.2-ra-soat-hd-kinh-te.md`) |
-| 2.3 | Chấm dứt, thanh lý & tranh chấp | Đánh giá căn cứ chấm dứt → công văn/biên bản thanh lý → theo dõi phản hồi, công nợ, cọc | Theo lệnh (SOP: `mau/sop-2.3-cham-dut-thanh-ly.md`) |
+| 2.3 | Chấm dứt, thanh lý & tranh chấp | Đánh giá căn cứ chấm dứt → công văn/biên bản thanh lý → theo dõi phản hồi, công nợ, cọc | Theo lệnh (SOP: `mau/sop-2.3-cham-dut-thanh-ly.md`). **Tranh chấp HĐ học viên** (gia đình không đồng ý phương án thanh lý → PC soạn TB phản hồi / TB vi phạm & bảo lưu quyền): skill `bla-hcns-pc-tranh-chap-hoc-vien`, SOP phần B |
 | 2.4 | Soạn HĐ mẫu học viên & mẫu Word CTR | Copy form mẫu trên Drive → soạn HĐ cho chương trình/gói mới (phí, hoàn phí, xác nhận rủi ro) → vòng góp ý PC/sếp → PC chốt → gắn mã ô điền `${...}` để tải mẫu lên CTR | Theo lệnh, skill `bla-hcns-pc-soan-hd-mau`. Lưu mẫu, sửa chính sách trên CTR: người dùng làm/cho phép. SOP: `mau/sop-2.4-soan-hd-mau-hoc-vien.md` |
 ## Quy tắc riêng của nhánh
 1. **Không ký, không cam kết thay BLA.** Claude chỉ rà soát, dự thảo, đề xuất; người có thẩm quyền quyết định (Điều lệ, ma trận RACIS – xem bản đồ tri thức mục 2).
@@ -33,7 +33,7 @@ Mọi hợp đồng **không phải HĐLĐ/HĐDV giảng dạy** (những loại
 | Văn bản đang áp dụng (chính sách giá, hoàn phí, đại lý…) | Sổ 00C `1m2YQ62J50BTCUyPP0SSyTeB3ptZYVfBdZHZCFulhDTs` |
 
 ## Thư mục cục bộ
-- `.claude/skills/` – skill riêng của dự án: `bla-hcns-pc-duyet-hd-ctr`, `bla-hcns-pc-hop-dong`, `bla-hcns-pc-soan-hd-mau`
+- `.claude/skills/` – skill riêng của dự án: `bla-hcns-pc-duyet-hd-ctr`, `bla-hcns-pc-hop-dong`, `bla-hcns-pc-soan-hd-mau`, `bla-hcns-pc-tranh-chap-hoc-vien`
 - `mau/` – SOP, checklist; `mau/mau-goc/` – mẫu Word tải từ Drive (không đẩy GitHub)
 - `dau-ra/` – Legal Review Memo, dự thảo, công văn xuất ra (không đẩy GitHub)
 - `nhat-ky/` – nhật ký theo ngày `YYYY-MM-DD.md` (không đẩy GitHub)
