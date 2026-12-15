@@ -52,7 +52,11 @@ Ghi trên Sheet cũ `1CF-…` (người dùng chốt 01/12/2026): tab **"Giấy 
 
 **C2. Giấy phép đã cấp & hiệu lực**: Pháp nhân · Tên giấy phép/GCN · Số · Ngày cấp · Cơ quan cấp · Hiệu lực đến (hoặc "Không thời hạn") · Điều kiện duy trì / báo cáo kèm theo · Link bản scan · Lần thay đổi gần nhất.
 
-- Nhắc gia hạn: mốc 20/10/5/3 ngày trước hạn (như SOP 3.3) → Calendar phapche + Todolist; chỉ tạo khi được đồng ý.
+- **Nhắc hạn hiệu lực (người dùng chốt 15/12/2026)** – giấy phép hiệu lực dài nên KHÔNG quét hằng ngày, không gộp vào lượt 8h30 của 3.3:
+  1. **Calendar phapche**: mỗi giấy phép/nhiệm kỳ có hạn thật → 2 sự kiện một lần, trước **6 tháng** và trước **3 tháng** (khác mốc 20/10/5/3 ngày của báo cáo định kỳ). Hạn đổi (gia hạn, bầu lại) → sửa sự kiện. Chỉ tạo khi được đồng ý.
+  2. **Sheet**: cột "Hạn (ngày)" ghi `=DATE(y,m,d)` + cột "Còn lại (ngày)", tô vàng ≤ 365 ngày, đỏ ≤ 90 ngày.
+  3. **Rà soát hàng quý** (đầu quý: 1/1, 1/4, 1/7, 1/10): liệt kê giấy phép/nhiệm kỳ có hạn rơi trong quý đó → ghi Todolist; quý không có hạn thì không báo gì.
+  Phạm vi theo dõi hạn: các dòng có hạn thật (không tính "Không thời hạn"); nhiệm kỳ HĐQT & Chủ tịch HĐQT (5 năm từ 24/11/2026 → 24/11/2031; căn cứ Luật DN chưa xác minh) cũng ghi vào tab này.
 - Nghĩa vụ báo cáo gắn với giấy phép → chuyển sang lịch SOP 3.3, không theo dõi trùng.
 
 ## D. Đầu ra & bảo mật
@@ -65,4 +69,4 @@ Ghi trên Sheet cũ `1CF-…` (người dùng chốt 01/12/2026): tab **"Giấy 
 3. Lần chạy đầu: kiểm kê kho `00. Giấy phép hoạt động` + ổ H để lập bảng C2 (giấy phép đang có, hạn hiệu lực)?
 4. Bản làm việc tiếp tục để ở ổ H, hay chuyển dần lên thư mục thủ tục trên Drive (02)?
 5. Có thủ tục nào đang dở cần làm ngay không (VD: giải thể BLA Holdings, chuyển địa điểm Đà Nẵng, nghiệm thu PCCC)?
-6. Nhắc hạn hiệu lực giấy phép: gộp vào lượt quét tự động 8h30 của 3.3, hay theo lệnh?
+6. ~~Nhắc hạn hiệu lực giấy phép~~ → đã chốt 15/12/2026: Calendar 6 tháng + 3 tháng, cột còn lại trên Sheet, rà soát hàng quý (xem mục C).
