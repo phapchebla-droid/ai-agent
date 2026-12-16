@@ -83,6 +83,8 @@ Số điều có thể khác ở HĐ khác → **đối chiếu lại trên HĐ 
 | PL3 | Nội quy đào tạo (nghỉ quá 20%, thôi học khi vi phạm liên tục) | Vi phạm học tập |
 | Đời HĐ cũ hơn | PL1 mục 2.2 "Bên B tự ý kết thúc → không hoàn"; Điều 9.5 (thay cho 9.4) | Kiểm tra trên HĐ |
 
+**⚠ HĐ "Tư vấn du học nghề" đời 03–05/2024** (PL1 Phần 2 mục 2.1): BLA cam kết hoàn phí nếu **không xin được visa sau 01 năm kể từ ngày cấp ghi trên bằng tiếng gốc** – bản 03/2024 hoàn **100%**, bản 05/2024 hoàn **trừ phí đợt 1**. Điều khoản **không có** điều kiện "Bên B không vi phạm"; ngoại lệ duy nhất là quyền yêu cầu đổi nghề khi hồ sơ khó xin. Lập luận chặn: Điều 4.1 (không có visa do Bên B không hợp tác → miễn trừ, không hoàn) + Điều 5.1 – chỉ đứng được khi **có bằng chứng** không hợp tác (ngày nhắc, kênh nhắc). Luôn tính mốc "01 năm" so với ngày đơn và ước mức rủi ro tối đa trước khi khuyên sếp giữ mức hỗ trợ thấp.
+
 ## 6. Các bước làm
 1. **Đọc HĐ scan** (Drive `read_file_content`): số HĐ, ngày ký, người giám hộ, mục phí, các điều ở mục 5, điều kiện của điều khoản HV viện dẫn.
 2. **Tra hồ sơ học viên** (Claude in Chrome, tab mới, `get_page_text`): lớp, trạng thái HĐ/hồ sơ du học, **danh sách lớp** (bấm mở mục "Lớp học", "Thi Telc"), nhận xét/điểm danh (test PV, nghỉ không phép, ngày nộp đơn). Mục "Chứng chỉ" trên hệ thống có thể trống dù HV đã đỗ → hỏi người dùng, không tự kết luận. Đóng tab khi xong.
