@@ -11,6 +11,7 @@ Soạn **mẫu** HĐ ký với học viên cho chương trình/gói mới hoặc
 | Thư mục mẫu HĐ dịch vụ năm 2026 (`00. HỢP ĐỒNG DỊCH VỤ BLA 2026`) | Drive `1dKmXZqXfwH_dPhECZTkLuccGDHczFlMQ` |
 | Mẫu HĐ TVDH nghề (18B) – form chuẩn để copy | Doc `1NbOKJTpMbWuNFD1N478HopUHayC_YkZ_lyBMoo3Kwzk` |
 | Ví dụ đã làm: HĐ TVDH nghề – Chương trình Visa 17 | Doc `1RmABn7hyyjK45E8F80jCddQ0U_xsQ-UCzrxmceBU0L4` |
+| **Tinh thần chung chính sách hoàn phí HĐ TVDH** (7 nguyên tắc + ghi chú PC khi soạn mẫu) – **đọc trước khi soạn PL hoàn phí** | Doc `1VDZF9Yc3XwC3UhM9jO424qknhiMqfPLhA5AJjGgWlzE` (thư mục mẫu TVDH `19RB2EsMHYF-IHpLNuuNaWmMJdQRLg4eO`) |
 | Thông báo/QĐ BĐH về chương trình, giá, ưu đãi | HRM › Tin tức (`/hrm-news/...`), sổ 00C |
 | Mẫu biểu HĐ trên CTR | `https://tiengduc.bla.vn/ctr/document-templates` → `/<id>/edit` (danh sách "Ô điền dùng trong Word" ở cuối trang) |
 | Chính sách gói (giá gói, các đợt trả, mẫu áp dụng) | CTR › Chính sách & mẫu › Chính sách hợp đồng (`/ctr/policies/edit?code=…`) |

@@ -29,7 +29,7 @@ SOP chi tiết, bài học, danh mục mã ô điền: `P2-hop-dong-doi-tac/mau/
 | 1. Nhận việc | Loại HĐ, chương trình, căn cứ nội bộ (TB/QĐ BĐH trên HRM), mẫu gốc gần nhất (thư mục `00. HỢP ĐỒNG DỊCH VỤ BLA <năm>` – SOP mục 1), pháp nhân ký | Bảng thông tin đầu vào |
 | 2. Nghiên cứu | Điều kiện chương trình (nguồn chính thức), định vị pháp lý (VD: TVDH ≠ đưa người đi lao động), ngành nghề/giấy phép của pháp nhân | Ghi chú căn cứ (ghi "chưa xác minh" khi cần) |
 | 3. Dựng dự thảo | `copy_file` mẫu gốc → sửa tại chỗ qua Docs API (giữ nguyên form); tab: Hợp đồng · Phụ lục · Ghi chú PC (xóa trước khi dùng) | Link Google Docs |
-| 4. Phí & hoàn phí | PL1 lộ trình + giá trị hạng mục + lộ trình thu; PL2 nguyên tắc + bảng trường hợp; PL3 xác nhận rủi ro – theo checklist SOP mục 3 | PL1–PL3 |
+| 4. Phí & hoàn phí | Đọc Doc "Tinh thần chung chính sách hoàn phí HĐ TVDH" (SOP mục 1) rồi soạn PL1 lộ trình + giá trị hạng mục + lộ trình thu; PL2 nguyên tắc + bảng trường hợp; PL3 xác nhận rủi ro – theo checklist SOP mục 3 | PL1–PL3 |
 | 5. Vòng góp ý | Đọc lại phần PC tự sửa → đồng bộ các chỗ phụ thuộc (đánh số, dẫn chiếu, ghi chú); góp ý sếp → bảng phân tích (Vị trí · Hiện tại · Đề xuất · Lý do · Ai chốt) | Bảng đề xuất, bản cập nhật |
 | 6. Chốt | Người dùng chốt bản → ghi `nhat-ky/YYYY-MM-DD.md` (bản chốt + điểm đã nêu nhưng không đưa vào) | Nhật ký |
 | 7. Gắn mã CTR | Đọc danh sách "Ô điền dùng trong Word" ở `/ctr/document-templates/<id>/edit` + chính sách áp dụng → chèn `${...}` vào chỗ trống (SOP mục 4) → đọc lại kiểm tra → báo lệch giữa chính sách CTR và HĐ | Bảng mã đã gắn + hướng dẫn tải lên |
