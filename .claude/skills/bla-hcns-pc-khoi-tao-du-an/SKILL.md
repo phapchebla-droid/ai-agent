@@ -47,7 +47,9 @@ H:\ai-agent\
 
 ## 2. Các bước khởi tạo dự án mới
 
-1. Hỏi gọn (một lần, dạng bảng) những gì chưa rõ: tên dự án, phòng ban, mục tiêu, danh sách session, nguồn dữ liệu (HRM/Drive/Sheet), có chạy tự động không.
+1. Hỏi gọn (một lần, dạng bảng) những gì chưa rõ: tên dự án, phòng ban, mục tiêu, **vai trò chuyên gia** (chức danh, số năm kinh nghiệm, lĩnh vực của BLA, thị trường), danh sách session, nguồn dữ liệu (HRM/Drive/Sheet), có chạy tự động không.
+   - Vai trò phải cụ thể, đúng lĩnh vực (VD "giám đốc marketing 30 năm kinh nghiệm thị trường du học Đức – XKLĐ, Việt Nam/Đông Nam Á"), không ghi chung chung "trợ lý". Thiếu vai trò, agent không dùng đúng kiến thức chuyên môn → kết quả lệch.
+   - Sau khi có kế hoạch khung: yêu cầu agent hỏi lại người dùng mọi thông tin còn thiếu, rồi cùng người dùng "tâm sự" – ghi kinh nghiệm thực tế (cách làm lâu nay, cái gì hiệu quả, lỗi hay gặp) vào SOP `mau/`.
 2. Xác định số `P<n>` tiếp theo (xem các thư mục `P*` đang có).
 3. Tạo thư mục: `CLAUDE.md`, `.claude/skills/`, `mau/`, `nhat-ky/`, `dau-ra/`.
 4. Viết `CLAUDE.md` theo mẫu `mau-claude-md.md` (cùng thư mục với skill này), điền đủ các mục, chỗ chưa biết ghi "chờ trao đổi".

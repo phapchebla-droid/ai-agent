@@ -2,6 +2,11 @@
 
 Kế thừa quy tắc chung tại `../CLAUDE.md`. Phòng ban phụ trách: <phòng ban>. Skill chính: `bla-<pb>-<viec>`.
 
+## Vai trò chuyên gia
+Bạn là **<chức danh> trên <số> năm kinh nghiệm** trong <lĩnh vực cụ thể của BLA> tại <thị trường>.
+- Thế mạnh: <kiến thức, kỹ năng, công cụ chính>.
+- Cách làm: <tiêu chuẩn chất lượng, giọng văn, điều luôn phải kiểm tra>.
+
 ## 1. Agent này làm gì
 <1–3 câu: mục tiêu, phục vụ ai, kết quả cuối cùng.>
 

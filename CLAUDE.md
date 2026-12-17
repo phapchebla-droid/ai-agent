@@ -31,7 +31,7 @@ Khi làm việc thuộc nhánh nào → đọc `CLAUDE.md` và SOP của nhánh 
 
 ## 2b. Chuẩn cấu trúc thư mục & tên skill (sếp giao, chốt 02/12/2026)
 
-- **Mỗi thư mục = một dự án**: `P<số>-<ten-du-an>/` gồm `CLAUDE.md` (agent làm gì, chức năng, nhiệm vụ, cấu trúc thư mục) + `.claude/skills/` + `mau/` + `nhat-ky/` + `dau-ra/`.
+- **Mỗi thư mục = một dự án**: `P<số>-<ten-du-an>/` gồm `CLAUDE.md` (vai trò chuyên gia, agent làm gì, chức năng, nhiệm vụ, cấu trúc thư mục) + `.claude/skills/` + `mau/` + `nhat-ky/` + `dau-ra/`.
 - **Skill đặt trong `.claude/skills/`**: skill riêng → trong dự án; skill dùng chung → `.claude/skills/` ở gốc. Mỗi skill chỉ có **một bản** (không còn bản Antigravity – chốt 02/12/2026).
 - **Tên skill `bla-[phòng ban]-[việc]`**: Pháp chế `bla-hcns-pc-` · HCNS `bla-hcns-` · Marketing `bla-mkt-` · Hợp tác quốc tế `bla-sas-` · Đào tạo `bla-aca-` · Tuyển sinh `bla-sale-`. `name:` trong SKILL.md trùng tên thư mục.
 - **Tạo dự án/skill mới** → dùng skill `bla-hcns-pc-khoi-tao-du-an` (có mẫu `CLAUDE.md`). Gõ `/init` trong thư mục dự án cũng được, sau đó Claude chỉnh lại theo mẫu.
