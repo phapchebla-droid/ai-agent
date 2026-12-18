@@ -167,6 +167,13 @@ Todolist: `[1.2] Đã gửi TB review [sau thử việc | tái ký] – [Họ t�
    - **Kèm TB không tiếp tục ký HĐLĐ** (PC chốt 27/11/2026 – TB trước, HĐTV sau): nhân bản mẫu TB mục 6b vào cùng thư mục, tên `TB chấm dứt HĐLĐ do hết hạn - [Họ tên]`; ngoài các chỗ thay như 6b, sửa lời văn: "không tiếp tục giao kết HĐLĐ mới **đối với vị trí [cũ]**"; thêm đoạn "Sau khi HĐLĐ nêu trên chấm dứt, Công ty và Ông/Bà thống nhất giao kết Hợp đồng thử việc đối với vị trí [mới], thời gian thử việc 60 ngày kể từ ngày [bắt đầu]…"; bàn giao công việc vị trí cũ chậm nhất ngày hết hạn; câu thanh toán bỏ "hoàn tất thủ tục BHXH"; lời chúc "tại vị trí công việc mới". Todolist nhắc PC rà lời văn.
    - Todolist ghi lưu ý: thử việc với người đang là NLĐ của Công ty – chưa xác minh.
 
+## 5b. Mốc đánh giá đặc biệt – HĐ không có ngày hết hạn (người dùng chốt 18/12/2026)
+Lọc HĐ sắp hết hạn trên HRM **không bắt được** các cam kết đánh giá lại gắn với HĐ KXĐTH hoặc đơn đề xuất (VD: NLĐ xin làm tiếp, xuống bậc, đánh giá lại đến một ngày; không đạt thì thôi việc). Cách theo dõi:
+1. Khi PC nhắc "ghi nhớ/đánh giá lại vào ngày …" hoặc khi soạn HĐ kèm đơn đề xuất có mốc đánh giá → **ghi ngay 1 dòng vào Sheet theo dõi** (tab `Theo dõi tái ký (AI)`): N = `Đánh giá lại theo đơn đề xuất`, L = "Đánh giá lại hết dd/mm/yyyy", P = ngày mốc, S = tóm tắt cam kết + link văn bản, Z = `1. Chờ kết quả đánh giá`. Không chỉ nhớ trong chat.
+2. Mỗi lượt 9h45, bước C đọc thêm các dòng N = `Đánh giá lại…` có Z = 1: còn ≤ 15 ngày đến P → ghi Todolist nhắc PC tổ chức đánh giá (1 lần); còn ≤ 5 ngày mà T trống → nhắc lần 2; quá P mà T trống → Z = `2. Quá hạn review`, nhắc.
+3. PC điền T: `Đạt – giữ HĐ` → Z = 5; `Không đạt – chấm dứt` → soạn văn bản chấm dứt theo thỏa thuận (căn cứ đơn đề xuất; không dùng TB chấm dứt do hết hạn), ngày chấm dứt theo cam kết.
+4. Lưu ý pháp lý (chưa xác minh): đơn "tự nguyện thôi việc nếu không đạt" ký trước nên được chốt lại bằng **biên bản thỏa thuận chấm dứt** (khoản 3 Điều 34 BLLĐ 2019) tại thời điểm đánh giá, kèm kết quả đánh giá bằng văn bản; tránh coi đơn ký trước là đơn phương nghỉ việc (HĐ KXĐTH phải báo trước 45 ngày).
+
 ## 5a. Quy tắc làm tròn tháng thời hạn HĐ (người dùng chốt 07/12/2026)
 Áp dụng cho **mọi HĐ ký mới hoặc tái ký** (HĐLĐ XĐTH 12/24 tháng, HĐDV, HĐ không theo mẫu 1.5) – **trừ HĐ thử việc** (giữ đúng thời gian thử việc theo luật, VD 60 ngày) và HĐLĐ KXĐTH (không có ngày kết thúc).
 1. Tính ngày kết thúc thô = ngày bắt đầu + N tháng − 1 ngày.

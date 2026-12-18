@@ -62,6 +62,7 @@ T kết quả review · U loại HĐ chốt · V tổng thu nhập mới (HĐDV:
 | HĐLĐ XĐTH/KXĐTH + phụ lục lương | 6 | Lương cơ bản = mức BH (SOP 1.1 mục 2a); lương hiệu quả = tổng − mức BH; pháp nhân BLA/BLA Academy theo phòng ban; **không** ký lại CKBM |
 | HĐDV tái ký | 6c | Mẫu HĐDV trống (Google Doc, `copy_file`); thời hạn từ cột X; phí từ cột V; lưu ở Phòng Đào tạo › `00A. Part time` hoặc thư mục HĐDV cũ |
 | TB chấm dứt do hết hạn | 6b | Nhân bản mẫu đã ban hành (không sửa bản gốc); ngày = ngày soạn; số VB và số CCCD để trống; HĐDV đổi thuật ngữ, bỏ câu lương/BHXH |
+| Mốc đánh giá đặc biệt (HĐ KXĐTH, đơn đề xuất làm tiếp/đánh giá lại) | 5b | HRM không có ngày hết hạn → **ghi ngay dòng Sheet** (N = "Đánh giá lại theo đơn đề xuất", P = ngày mốc); mỗi lượt nhắc PC khi còn ≤ 15 và ≤ 5 ngày; không đạt → biên bản thỏa thuận chấm dứt |
 | Ngày kết thúc HĐ mới | 5a | **Làm tròn tháng** (chốt 07/12/2026): ngày thô (bắt đầu + N tháng − 1 ngày) từ 15 → cuối tháng đó, trước 15 → cuối tháng trước. Trừ HĐ thử việc. PC ghi ngày cụ thể thì theo PC |
 | HĐ điện tử trên HRM | 6 (bước 4), 6c | Tìm dòng nhân sự theo mã NV (**không** lọc SĐT trên URL); gán trực tiếp ô ẩn lương; thời hạn không có trong danh sách → chọn gần nhất rồi sửa tay ngày kết thúc |
 
