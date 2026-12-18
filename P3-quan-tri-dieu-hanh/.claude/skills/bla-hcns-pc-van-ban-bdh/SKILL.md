@@ -44,6 +44,7 @@ SOP và skill mâu thuẫn → theo SOP, rồi sửa skill cho khớp.
    - PowerShell 5.1 không phân biệt hoa thường tên biến (`$p` = `$P`) → đặt tên biến khác hẳn nhau. Chạy script bằng `powershell -NoProfile -ExecutionPolicy Bypass -File …` (máy chặn chạy script).
    - Không xóa được trọn đoạn nằm ngay trước một bảng (lỗi "Invalid deletion range") → chừa lại ký tự xuống dòng cuối (xóa đến end−1).
    - Xóa tab thừa (VD tab Phụ lục của văn bản gốc) bằng `{"deleteTab":{"tabId":"t.xxx"}}`; `replaceAllText` nên kèm `tabsCriteria`.
+   - Thêm tab phụ lục (VD phụ lục mật từng người): **không dùng `addDocumentTab`**, vì tab tạo mới không có header logo và lề trên bằng 0. Hãy nhân bản tab văn bản chính trên giao diện Docs (Claude in Chrome: menu ⋮ của tab → Duplicate; API không có lệnh nhân bản tab), xóa thân bài (`deleteContentRange` 1→end−1), chèn nội dung, rồi đổi tên bằng `updateDocumentTabProperties` (người dùng chốt 18/12/2026).
    - QĐ sửa đổi, bổ sung: chép QĐ gốc làm khung (giữ người ký), căn cứ thêm QĐ gốc, điều cuối ghi "là bộ phận không tách rời của QĐ số …; nội dung khác giữ nguyên", có điều khoản chuyển tiếp cho hợp đồng đã ký.
 
 ### 2a. Ảnh truyền thông cho TB quan trọng (người dùng yêu cầu 28/11/2026)
