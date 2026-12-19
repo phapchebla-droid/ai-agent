@@ -30,7 +30,34 @@ Người dùng chốt ngày 19/11/2026. Áp dụng cho mỗi lần quét tự đ
 2. Điền: **Tên NV** = Họ và tên trên Form · **Phòng ban** = theo Form · **Cấp bậc, Vị trí**: để trống · **Kiểu NV** = `Nhân sự thử việc`.
 3. Nhận biết **chưa đăng ký tài khoản**: nhập SĐT mà hệ thống không hiện thông tin (tên…), hoặc bấm tạo bị báo lỗi không tạo được → chuyển sang mục 6.
 4. Tạo thành công → ghi lại **Mã nhân sự** (VD `BLA-0150`).
-5. Bổ sung trên hồ sơ HRM các trường có trong Form: thông tin cá nhân; trường HRM không bắt buộc và Form không có thì bỏ trống.
+5. **Điền đủ hồ sơ trên trang sửa `/hrm-employees/<id>/edit`** (PC chốt 19/12/2026 – trước đây chỉ điền hộp "Thêm mới" + mục profile nên HRM vẫn báo "Thiếu N thông tin"). Mở trang, điền **mọi trường có nguồn** theo mục 2b, bấm "Lưu thông tin", rồi xem lại số "Thiếu … thông tin" ở trang danh sách và ghi vào nhật ký. Sau đó vẫn làm mục "Thông tin người thân" ở `/profile` (mục 6a).
+
+### 2b. Bảng điền trang `/edit` (tên ô = `name` trong form)
+| Ô HRM | Nguồn / cách điền |
+|---|---|
+| `name`, `email`, `phone`, `gender`, `dob`, `hired_at` | Form (họ tên theo Form, ghi đè tên tài khoản); `hired_at` = Ngày bắt đầu |
+| `company_email` | Email công ty nếu đã cấp; chưa có → để trống |
+| `attendance_code` (Mã chấm công) | HCNS cấp theo máy chấm công → để trống, **Cần HCNS** |
+| `department_id`, `status` | Phòng ban theo Form · `Đang làm việc` |
+| `workplace_id` (Pháp nhân ký HĐ) | Theo mục 3: `Công ty cổ phần Tập đoàn giáo dục BLA` / `Công ty cổ phần BLA Academy`; Địa điểm HCM → `… BLA - Chi nhánh HCM`; Đà Nẵng → `… BLA - Địa điểm kinh doanh Đà Nẵng` |
+| `agency_id` (Địa điểm làm việc) | Làm việc Online → `BLA Online`; BLA Academy tại Hà Nội → `BLA Academy trụ sở Hà Nội`; BLA tại Hà Nội → `BLA Chi Nhánh Hà Nội`; HCM → `BLA Academy Thành phố Hồ Chí Minh` / `BLA TP. Hồ Chí Minh`; Đà Nẵng → `BLA Đà Nẵng` |
+| `address`, `permanent_address` | Địa chỉ thường trú (Form) |
+| `current_address` | Địa chỉ tạm trú; trống/"không có" → như thường trú |
+| `personal_id` | Ký tự giữ chỗ (`0`/`00`/`000`) – **không gõ số thật** |
+| `id_issued_date`, `id_issued_place` | Ngày cấp, nơi cấp CCCD (Form; viết đủ tên cơ quan) |
+| `tax_code`, `social_insurance_number`, `health_insurance_number`, `bank_account` | **Không nhập** (quy tắc 6.2) → Cần HCNS |
+| `bank_account_name` | Họ tên NLĐ viết hoa (HCNS đối chiếu khi nhập STK) |
+| `bank_branch` | Phần "Tên ngân hàng – Chi nhánh" trong cột STK của Form (bỏ phần số tài khoản) |
+| `marital_status` | Form (`Độc thân`/`Đã kết hôn`/…; phản hồi cũ không có → `Khác`) |
+| `manager_id` + `direct_manager` (chữ) | Trưởng phòng/ban trực tiếp của phòng ban trên HRM; ô chữ `direct_manager` ghi cùng tên. Không xác định được → để trống, Cần HCNS |
+| `education_level` | Trình độ cao nhất (VD `Đại học`, `Thạc sĩ`, `Abitur`) |
+| `certificates_list` | Trường – chuyên ngành + chứng chỉ ngoại ngữ/nghiệp vụ nêu trong Form |
+| `id_card_count` / `id_card_notarized` | Số file CCCD nộp qua Form (thường `1`) / `Không` (bản chụp, chưa công chứng) |
+| `resume_count`, `resume_original`, `diploma_count`, `diploma_notarized` | Hồ sơ giấy – Form không có → để trống, HCNS điền khi nhận bản giấy |
+| `work_schedule[0..6]` (Lịch làm việc) | **Toàn thời gian tại văn phòng**: bật T2–T7 (`[1]`…`[6]`), 08:00–17:00, nghỉ trưa 12:00–13:00, tắt CN (`[0]`) – theo hồ sơ đầy đủ đang có trên HRM. **Bán thời gian/Online (HĐDV)**: không có lịch cố định → để trống |
+| `leave_balance`, `terminated_at` | Giữ mặc định / để trống |
+
+Ô chọn (select) gán theo **chữ hiển thị** rồi phát sự kiện `change`; lưu bằng nút "Lưu thông tin" (trang tải lại). Sau khi lưu, các ô còn trống thuộc phần **Cần HCNS** gộp vào dòng 2 Todolist bằng vài chữ: `mã chấm công, MST/BHXH/STK, hồ sơ giấy`.
 6. **Hợp đồng điện tử**: loại = Thử việc; mức lương = **Mức lương chính thức** (100%); ngày bắt đầu = Ngày bắt đầu việc; thời hạn 02 tháng.
 7. **Lương**: Lương cơ bản = **Mức lương thử việc** · Lương KPI = 0 · Lương đóng bảo hiểm = **mức BH** (mục 2a) · Tổng phụ cấp = 0.
 
