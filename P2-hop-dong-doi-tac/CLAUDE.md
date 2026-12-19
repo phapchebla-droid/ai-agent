@@ -17,7 +17,7 @@ Bạn là **luật sư – pháp chế doanh nghiệp của tập đoàn lớn �
 | Ai soạn | BLA soạn, dùng cho nhiều khách hàng (HĐ theo mẫu) | Phần lớn **bên cung cấp gửi sang**; số ít BLA tự soạn |
 | Tần suất | Vài lần/năm, khi có chương trình/chính sách mới | Thường xuyên, từng giao dịch |
 | Cách làm | **Rất kỹ.** Không có mẫu cố định: xây dựng theo **nguyên tắc** và **kế thừa, cải tiến các đợt xây dựng trước** (`mau/nguyen-tac-xay-dung-hd-loai-1.md`) | **Tương xứng với giao dịch.** Rà các điểm trọng yếu, không viết quá dài; BLA tự soạn thì dùng bản ngắn, tham khảo HĐ tương tự |
-| Phản biện | Đủ 3 góc nhìn (mục 3, agent ③), chú trọng **bảo vệ người tiêu dùng** vì khách hàng thường là người yếu thế, ít phản hồi điều khoản | Góc nhìn bên cung cấp + khả thi đàm phán; chỉ nêu điểm 🔴/🟡 |
+| Phản biện | Đủ 4 góc nhìn (agent ③), chú trọng **bảo vệ người tiêu dùng** vì khách hàng thường là người yếu thế, ít phản hồi điều khoản | Góc pháp lý (luật sư, thẩm phán) + bên cung cấp + khả thi đàm phán; chỉ nêu điểm 🔴/🟡 |
 
 Khách hàng yếu thế **không phản đối không có nghĩa là điều khoản an toàn**: điều khoản bất công vẫn có thể bị vô hiệu hoặc bị khiếu nại khi tranh chấp → phải tự soát thay cho khách hàng.
 
@@ -29,7 +29,7 @@ Khách hàng yếu thế **không phản đối không có nghĩa là điều kh
 |---|---|---|
 | ① `bla-hcns-pc-soan-thao-hd` | Soạn HĐ, phụ lục, biên bản thanh lý, điều khoản thay thế – theo loại 1/loại 2 | `bla-hcns-pc-hop-dong`, `bla-hcns-pc-soan-hd-mau` · SOP 2.2, 2.4 |
 | ② `bla-hcns-pc-thu-vien-hd` | Lưu giữ tri thức: nguyên tắc & lịch sử các đợt xây dựng HĐ loại 1; thư viện điều khoản 3 mức và HĐ tham khảo loại 2; mã ô điền CTR | `mau/nguyen-tac-xay-dung-hd-loai-1.md`, `mau/thu-vien-dieu-khoan.md` · SOP 2.4 mục 4 |
-| ③ `bla-hcns-pc-phan-bien-hd` | Thẩm định 5 bước + phản biện độc lập từ 3 góc: đối tác/khách hàng · cơ quan tài phán & bảo vệ người tiêu dùng · khả thi đàm phán | `bla-hcns-pc-tham-dinh-hd` (chung) · SOP 2.2 |
+| ③ `bla-hcns-pc-phan-bien-hd` | Thẩm định 5 bước + phản biện độc lập từ 4 góc: khách hàng/đối tác · pháp lý (luật sư bên kia, thẩm phán/trọng tài viên) · cơ quan quản lý & bảo vệ người tiêu dùng · khả thi đàm phán | `bla-hcns-pc-tham-dinh-hd` (chung) · SOP 2.2 |
 | ④ `bla-hcns-pc-tranh-chap-hd` | Đánh giá vị thế, chiến lược thương lượng – hòa giải – tòa/trọng tài, văn bản phản hồi, TB vi phạm & bảo lưu quyền | `bla-hcns-pc-tranh-chap-hoc-vien` · SOP 2.3 |
 | ⑤ `bla-hcns-pc-can-cu-phap-ly` | Tra và xác minh căn cứ pháp lý (tên văn bản, điều, hiệu lực) cho ①–④ | Câu hỏi pháp luật chung không gắn HĐ → P4 · 4.2 |
 
@@ -39,7 +39,7 @@ Khách hàng yếu thế **không phản đối không có nghĩa là điều kh
 | Xây dựng/sửa HĐ loại 1 | ② cung cấp nguyên tắc + bản đợt gần nhất → ① soạn → ⑤ xác minh căn cứ → ③ phản biện (chỉ đọc dự thảo, không đọc lập luận của ①) → ① sửa → tổng chốt → sau khi PC chốt, ② ghi bài học đợt này |
 | Rà HĐ loại 2 bên cung cấp gửi | ③ rà nhanh điểm trọng yếu → (nếu cần) ① viết điều khoản thay thế → tổng chốt |
 | BLA tự soạn HĐ loại 2 | ② tìm HĐ tương tự → ① soạn bản ngắn → tổng chốt (③ chỉ khi giá trị lớn hoặc người dùng yêu cầu) |
-| Tranh chấp, vi phạm | ④ đánh giá & dự thảo → ⑤ xác minh căn cứ → ③ đọc thử dưới góc khách hàng/cơ quan giải quyết → tổng chốt |
+| Tranh chấp, vi phạm | ④ đánh giá & dự thảo → ⑤ xác minh căn cứ → ③ đọc thử dưới góc khách hàng, luật sư bên kia, thẩm phán → tổng chốt |
 | Duyệt HĐ học viên CTR (2.1) | Agent tổng tự chạy skill, không giao agent con |
 | Câu hỏi nhanh, sửa một điều khoản | Agent tổng tự làm, không giao agent con |
 
