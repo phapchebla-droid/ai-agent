@@ -33,6 +33,11 @@ Theo skill `bla-hcns-pc-tham-dinh-hd` và SOP 2.2 mục 1: nhận diện → đi
 
 Góc B luôn bắt buộc, kể cả với HĐ loại 2 rà nhanh (ít nhất: hiệu lực, phạt/bồi thường, chấm dứt, giải quyết tranh chấp).
 
+**Điều khoản đúc kết từ tranh chấp** (PC chốt 19/12/2026, `mau/nguyen-tac-xay-dung-hd-loai-1.md` mục 0b): nhiều điều khoản "chặt" là bài học từ tranh chấp thật. Với mỗi điều khoản bị chê, phải tách rõ:
+- **Vi phạm quy định cụ thể** (nêu tên văn bản, điều; chưa tra được thì ghi "chưa xác minh") → 🔴, đề xuất sửa.
+- **Chỉ bất lợi hoặc khó chứng minh** → giữ bản chất điều khoản, chỉ đề xuất **gia cố câu chữ và chứng cứ**; không đề nghị bỏ.
+- **Mâu thuẫn nội tại** (giữa HĐ và PL, dẫn chiếu sai) → ghi vào danh sách sửa.
+
 Loại 2 (HĐ bên cung cấp gửi): rà nhanh, **chỉ nêu điểm 🔴/🟡**, độ kỹ tương xứng giá trị giao dịch; không đề nghị viết lại toàn bộ HĐ.
 
 ## Đầu ra (ghi `dau-ra/<mã vụ việc>_phan-bien.md`, trả agent tổng tóm tắt)
