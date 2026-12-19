@@ -23,7 +23,7 @@ Bản đồ tri thức Pháp chế & HCNS (link Drive/ERP tới quy trình, văn
 | Nhánh | Thư mục | Session | Trạng thái |
 |---|---|---|---|
 | P1 · HCNS & HĐLĐ | `P1-hcns-hdld/` | 1.1 Nhân sự mới · 1.2 Tái ký · 1.3 QĐ nhân sự & báo cáo LĐ · 1.4 Báo cáo công việc · 1.5 HĐLĐ/HĐDV không theo mẫu | 1.1, 1.2 tự động; 1.3, 1.4, 1.5 theo lệnh |
-| P2 · Hợp đồng & đối tác | `P2-hop-dong-doi-tac/` | 2.1 Duyệt HĐ học viên CTR · 2.2 Rà soát HĐ kinh tế · 2.3 Chấm dứt, thanh lý · 2.4 Soạn HĐ mẫu học viên & mẫu Word CTR | 2.1 theo lệnh; 2.4 đã chạy lần đầu (HĐ Visa 17, 12/2026); 2.3 tranh chấp HĐ học viên đã chạy thật (12/2026), phần HĐ kinh tế còn khung; 2.2 SOP khung |
+| P2 · Pháp chế hợp đồng (agent tổng + 5 agent con trong `.claude/agents/`, tái cấu trúc 19/12/2026) | `P2-hop-dong-doi-tac/` | 2.1 Duyệt HĐ học viên CTR · 2.2 Rà soát/soạn HĐ · 2.3 Chấm dứt, thanh lý & tranh chấp · 2.4 Xây dựng HĐ loại 1 & mẫu Word CTR | Agent con: ① soạn thảo · ② thư viện HĐ · ③ phản biện độc lập · ④ tranh chấp · ⑤ căn cứ pháp lý (chỉ nạp khi mở phiên trong thư mục P2); 2.1 theo lệnh; 2.4 đã chạy lần đầu (HĐ Visa 17, 12/2026); 2.3 tranh chấp HĐ học viên đã chạy thật (12/2026), phần HĐ kinh tế còn khung; 2.2 SOP khung |
 | P3 · Quản trị & điều hành | `P3-quan-tri-dieu-hanh/` | 3.1 Văn bản BĐH · 3.2 Thủ tục hành chính & giấy phép · 3.3 Báo cáo định kỳ & KTKS · 3.4 BLA Germany · 3.5 Báo cáo trung tâm ngoại ngữ | 3.1 đã chạy thử; 3.2, 3.3, 3.4, 3.5 SOP khung, chờ chạy thử |
 | P4 · Quy định pháp luật & tư vấn pháp lý | `P4-tu-van-phap-ly/` | 4.1 Tin pháp luật tuần → duyệt → HRM, bản tin tháng · 4.2 Tư vấn pháp lý theo yêu cầu · 4.3 Danh mục VBPL áp dụng (tủ luật) | 4.1 tự động tổng hợp (tin T6 8h · bản tin ngày 1), đăng HRM theo lệnh; 4.2, 4.3 SOP khung |
 
