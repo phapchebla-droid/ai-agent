@@ -11,13 +11,13 @@ Ký hiệu: **[Thực tế]** = BLA đang làm trong các HĐ đã ký · **[Đ�
 | Quy trình nội bộ | QT.HCNS.PC.10 (Doc `1x7gAq_ZmxHZ3IvroQ9rVvTN6CwCdMLqr`): PC soạn/rà 04 giờ LV → Kế toán kiểm tra nghĩa vụ tài chính, thuế 04 giờ LV → TB PC & KSTT duyệt 04 giờ LV → nhận bản cứng → PC kiểm tra, ký nháy → BGĐ ký → gửi đối tác → nghiệm thu, thanh lý → lưu, cập nhật BM.HCNS.PC.02. Áp dụng cho HĐ kinh tế **không theo mẫu sẵn có**. **Quy trình không có ngưỡng giá trị** để phân rà kỹ/rà nhanh |
 | Thư mục HĐ đã làm (bản Word) | Máy PC: `H:\Hợp đồng kinh tế\` (khoảng 40 thư mục theo giao dịch + `Đã ký\`); Drive: 06. HĐ kinh tế `1raSQI4Cj_bin-bVqo3D6x33_D7sjEeRQ` |
 
-## 1. Mức rà theo giao dịch – [Đề xuất, chờ PC chốt ngưỡng]
+## 1. Mức rà theo tính chất giao dịch (PC chốt 21/12/2026: không đặt ngưỡng giá trị)
 | Mức | Khi nào | Làm gì |
 |---|---|---|
 | **Nhanh** | Mua bán hàng hóa thông dụng, giao một lần, thanh toán sau khi nhận hàng | Soát 8 điểm ở mục 2; chỉ nêu 🔴/🟡 |
 | **Vừa** | Có tạm ứng; có thi công/lắp đặt; dịch vụ kéo dài; có SHTT/dữ liệu (IT, MKT, video, in giáo trình) | 8 điểm + điều khoản chuyên đề (mục 4) |
 | **Kỹ** | Thuê nhà/mặt bằng, xây dựng, cải tạo lớn, hợp tác, HĐ nguyên tắc dài hạn, giá trị lớn | Thẩm định 5 bước (SOP 2.2) – gần như loại 1 |
-Ngưỡng giá trị chuyển mức: **chờ PC cho số** (QT.PC.10 chưa quy định).
+Mức rà xác định theo **tính chất giao dịch**, không theo ngưỡng giá trị. Agent tổng tự chọn mức và nêu lý do trong phiếu giao việc; PC có thể yêu cầu rà kỹ hơn bất kỳ lúc nào.
 
 ## 2. Tám điểm luôn soát (HĐ bên cung cấp gửi)
 Rút từ các HĐ BLA đã ký/sửa (mẫu "1.Mẫu Hợp đồng Kinh tế - BLA" trong thư mục mua bồn nước; HĐ mua camera, máy tính, bàn ghế 2025–2026). **[Thực tế] – PC xác nhận/bổ sung.**
