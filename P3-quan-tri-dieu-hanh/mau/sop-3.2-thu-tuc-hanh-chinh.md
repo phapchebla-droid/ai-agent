@@ -1,5 +1,7 @@
 # SOP 3.2 · THỦ TỤC HÀNH CHÍNH & GIẤY PHÉP
 
+> ⚠️ **ĐÃ CHUYỂN SANG P5 (22/12/2026)** – làm theo `../../P5-thu-tuc-hanh-chinh/CLAUDE.md` và SOP 5.1–5.5. File này chỉ giữ làm lịch sử, không cập nhật tiếp.
+
 Trạng thái: **KHUNG – chờ trao đổi & chạy thử** (tạo 01/12/2026). Skill: `bla-hcns-pc-quan-tri-dn` (ĐKKD, giấy phép); phối hợp `bla-hcns-pc-germany` (thủ tục Đức), `bla-hcns-pc-lao-dong` (giấy phép lao động).
 Quy trình gốc: **QT.HCNS.PC.13 – Thực hiện thủ tục, hồ sơ pháp lý** (Doc `1JHSW4j1vZ1yYt25JB908k7oUykolDUc2`). Bản đồ kho chi tiết: `../set-up-agent/docs/BLA_TRI_THUC_PHAP_CHE_HCNS.md` mục 3.
 

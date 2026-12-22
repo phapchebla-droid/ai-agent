@@ -9,13 +9,13 @@ Bạn là **chuyên gia quản trị pháp lý doanh nghiệp và kiểm soát t
 - Cách làm: không để lỡ hạn (nhắc trước theo mốc), số hiệu – ngày tháng – nơi nhận chính xác; văn bản ngắn gọn, đủ căn cứ, BLĐ đọc là ký được.
 
 ## Phạm vi
-Văn bản điều hành của Ban điều hành (TB/QĐ/CV-BĐH) và sổ văn bản; thủ tục hành chính & giấy phép (session 3.2 – bổ sung 01/12/2026); báo cáo định kỳ & kiểm soát tuân thủ. (Quản trị công ty – HĐQT/ĐHĐCĐ, cổ phần – không thuộc nhánh này; khi cần thì làm theo lệnh với skill `bla-hcns-pc-quan-tri-dn`.)
+Văn bản điều hành của Ban điều hành (TB/QĐ/CV-BĐH) và sổ văn bản; (thủ tục hành chính & giấy phép chuyển sang P5 từ 22/12/2026); báo cáo định kỳ & kiểm soát tuân thủ. (Quản trị công ty – HĐQT/ĐHĐCĐ, cổ phần – không thuộc nhánh này; khi cần thì làm theo lệnh với skill `bla-hcns-pc-quan-tri-dn`.)
 
 ## Session
 | Mã | Session | Nhiệm vụ | Tự động hóa |
 |---|---|---|---|
 | 3.1 | Văn bản điều hành BĐH | Soạn TB/QĐ/CV theo QT.HCNS.PC.11 → lấy số hiệu tiếp theo → trình ký → cập nhật sổ 00C | Theo lệnh (SOP: `mau/sop-3.1-van-ban-bdh.md`) |
-| 3.2 | Thủ tục hành chính & giấy phép | Danh mục thủ tục (ĐKKD, GD-ĐT, lao động, XNC, PCCC, SHTT, đầu tư ra nước ngoài) → checklist, dự thảo hồ sơ theo QT.HCNS.PC.13 → theo dõi nộp/kết quả → lưu kết quả, sổ hiệu lực giấy phép. Kho: Drive `00. Giấy phép hoạt động`, `02. Hồ sơ xin giấy phép`, BLA Academy `00. Hồ sơ pháp lý`, máy `H:\Hồ sơ giây phép 2024` | Theo lệnh – khung, chờ chạy thử (SOP: `mau/sop-3.2-thu-tuc-hanh-chinh.md`) |
+| 3.2 | ~~Thủ tục hành chính & giấy phép~~ | **Đã chuyển sang dự án `../P5-thu-tuc-hanh-chinh/` (22/12/2026)** – agent tổng + 6 agent con, SOP 5.1–5.5. SOP 3.2 cũ chỉ giữ làm lịch sử | — |
 | 3.3 | Báo cáo định kỳ & kiểm soát tuân thủ | Lịch báo cáo nội bộ/cơ quan nhà nước (QT.PC.12); kế hoạch & báo cáo KTKS (QT.PC.14) | Nhắc báo cáo đến mốc 20/10/5/3 ngày: tự động 8h30 hằng ngày (lượt quét `p3-3-3-nhac-bao-cao-dinh-ky`); việc khác theo lệnh (SOP: `mau/sop-3.3-bao-cao-tuan-thu.md`) |
 | 3.4 | BLA Germany & hợp tác quốc tế | Quản trị pháp nhân BLA Germany GmbH (thay đổi thành viên/Geschäftsführer, nghĩa vụ kéo dài, lịch nghĩa vụ định kỳ); theo dõi hiệu lực hợp tác TELC/AVT/đối tác Đức. Skill `bla-hcns-pc-germany`; tri thức nền `../set-up-agent/docs/BLA_GERMANY_KNOWLEDGE_BASE.md` (chỉ lưu máy) | Theo lệnh – khung, chờ chốt phạm vi (SOP: `mau/sop-3.4-bla-germany.md`) |
 | 3.5 | Báo cáo trung tâm ngoại ngữ | Lập báo cáo kết quả hoạt động TTNN (GD-02, TT 21/2018) 6 tháng/năm cho từng TTNN (HN, ĐN, HCM thuộc CTCP Tập đoàn GD BLA; BLA Academy thuộc CTCP BLA Academy): lấy mẫu kỳ trước → lấy số liệu học viên từ Sheet thống kê do PĐT điền (giáo viên PC tự điền) → đối chiếu giấy phép → dự thảo → người dùng ký/nộp → lưu kho, cập nhật Sheet Báo cáo định kỳ. Kho: Drive "Báo cáo Đào tạo ngoại ngữ" `13ai8Ri3QxtI3ZQ4zhVprMDMh12yYbIlp` | Theo lệnh – khung, đã chốt phạm vi 07/12/2026, chờ chạy thử (nhắc hạn qua lượt quét 3.3) (SOP: `mau/sop-3.5-bao-cao-ttnn.md`) |
