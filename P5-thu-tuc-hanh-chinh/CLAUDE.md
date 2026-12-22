@@ -91,7 +91,7 @@ P5-thu-tuc-hanh-chinh/
 ```
 
 ## 8. Câu hỏi cần chốt trước khi chạy thử
-1. Phạm vi pháp nhân: Tập đoàn + BLA Academy, hay cả 6 pháp nhân?
+1. ~~Phạm vi pháp nhân~~ → **chốt 22/12/2026: cả 6 pháp nhân** (Tập đoàn, BLA Academy, BLA Holdings, BLA Tech, Đại học Đại Nam, BLA Germany – phía Đức phối hợp P3 · 3.4) và pháp nhân thành lập mới.
 2. Danh mục A1–A8 (`mau/danh-muc-thu-tuc.md`) có cần bỏ/thêm nhóm? Thủ tục nào làm thẻ trước?
 3. Thủ tục đang dở cần làm ngay để chạy thử lần đầu?
 4. Bản làm việc tiếp tục ở ổ H hay chuyển dần lên Drive 02?
