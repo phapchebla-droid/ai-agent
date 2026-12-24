@@ -73,6 +73,9 @@ Soạn **mẫu** HĐ ký với học viên cho chương trình/gói mới hoặc
 - Đọc lại: liệt kê các mã đã gắn, xác nhận không còn "………" chờ điền (trừ chỗ cố ý để chữ).
 - Mở chính sách áp dụng mẫu trên CTR, đối chiếu giá gói, số đợt, tên đợt với HĐ → báo lệch (không tự sửa).
 - Người dùng: Google Docs → Tệp → Tải xuống → .docx → kiểm tra đủ các phụ lục (Docs nhiều tab) → CTR mẫu `<id>` → chọn file → **Lưu mẫu** → xem "Ô điền tìm thấy" → "Xem trước bằng dữ liệu mẫu".
+- Xuất riêng một tab của Docs: mở `https://docs.google.com/document/d/<id>/export?format=docx&tab=<tabId>` bằng Chrome của người dùng (không kéo theo các tab khác). Khi người dùng yêu cầu Claude tải lên: điền sẵn, hỏi xác nhận rồi mới lưu.
+- In thử: `/ctr/document-templates/<id>/preview?contract_id=<ID HĐ cùng pháp nhân>` – dữ liệu mẫu để trống phần pháp nhân, phải thử với HĐ thật mới thấy Bên A và tài khoản.
+- **Tạo chính sách mới (cập nhật 24/12/2026)**: `/ctr/policies` → Thêm chính sách. Mã không đổi được sau khi lưu. Giá, lịch trả, hoa hồng **lấy từ CRM**: phải có sản phẩm CRM trùng mã chính sách và giá đang áp dụng thì mới bật được. Tài khoản Pháp chế không có quyền CRM (403) → lưu chính sách ở trạng thái tắt, chuyển người có quyền CRM đặt giá.
 
 ## 5. Giới hạn
 - Không tự Lưu mẫu, không sửa chính sách/giá gói trên CTR, không gửi HĐ cho học viên.
